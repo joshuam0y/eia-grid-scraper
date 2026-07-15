@@ -1,0 +1,18 @@
+# Secrets -- never commit this
+.env
+
+# Python junk
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS junk
+.DS_Store
+
+# Logs from scheduled runs
+pull.log
+
+# Uncomment if you'd rather NOT track the data output in git
+# (left tracked by default since it's the actual point of the project)
+# eia_grid_data.csv

@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run EIA grid pull",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/eia_grid_pull.py",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}

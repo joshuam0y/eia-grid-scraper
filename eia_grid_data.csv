@@ -1,0 +1,3179 @@
+period_utc,region_code,region_name,fuel_code,fuel_name,generation_mwh
+2026-07-01T15,ISNE,ISO New England,BAT,Battery storage,11
+2026-07-01T15,ISNE,ISO New England,NG,Natural Gas,8661
+2026-07-01T15,ISNE,ISO New England,NUC,Nuclear,3612
+2026-07-01T15,ISNE,ISO New England,OIL,Petroleum,146
+2026-07-01T15,ISNE,ISO New England,OTH,Other,618
+2026-07-01T15,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-01T15,ISNE,ISO New England,SNB,Solar with integrated battery storage,6
+2026-07-01T15,ISNE,ISO New England,SUN,Solar,858
+2026-07-01T15,ISNE,ISO New England,WAT,Hydro,878
+2026-07-01T15,ISNE,ISO New England,WND,Wind,465
+2026-07-01T16,ISNE,ISO New England,BAT,Battery storage,10
+2026-07-01T16,ISNE,ISO New England,NG,Natural Gas,9206
+2026-07-01T16,ISNE,ISO New England,NUC,Nuclear,3594
+2026-07-01T16,ISNE,ISO New England,OIL,Petroleum,159
+2026-07-01T16,ISNE,ISO New England,OTH,Other,610
+2026-07-01T16,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-01T16,ISNE,ISO New England,SNB,Solar with integrated battery storage,8
+2026-07-01T16,ISNE,ISO New England,SUN,Solar,1014
+2026-07-01T16,ISNE,ISO New England,WAT,Hydro,868
+2026-07-01T16,ISNE,ISO New England,WND,Wind,440
+2026-07-01T17,ISNE,ISO New England,BAT,Battery storage,1
+2026-07-01T17,ISNE,ISO New England,NG,Natural Gas,9966
+2026-07-01T17,ISNE,ISO New England,NUC,Nuclear,3588
+2026-07-01T17,ISNE,ISO New England,OIL,Petroleum,162
+2026-07-01T17,ISNE,ISO New England,OTH,Other,611
+2026-07-01T17,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-01T17,ISNE,ISO New England,SNB,Solar with integrated battery storage,8
+2026-07-01T17,ISNE,ISO New England,SUN,Solar,1011
+2026-07-01T17,ISNE,ISO New England,WAT,Hydro,856
+2026-07-01T17,ISNE,ISO New England,WND,Wind,425
+2026-07-01T18,ISNE,ISO New England,BAT,Battery storage,11
+2026-07-01T18,ISNE,ISO New England,NG,Natural Gas,11247
+2026-07-01T18,ISNE,ISO New England,NUC,Nuclear,3577
+2026-07-01T18,ISNE,ISO New England,OIL,Petroleum,241
+2026-07-01T18,ISNE,ISO New England,OTH,Other,606
+2026-07-01T18,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-01T18,ISNE,ISO New England,SNB,Solar with integrated battery storage,9
+2026-07-01T18,ISNE,ISO New England,SUN,Solar,1012
+2026-07-01T18,ISNE,ISO New England,WAT,Hydro,888
+2026-07-01T18,ISNE,ISO New England,WND,Wind,439
+2026-07-01T19,ISNE,ISO New England,BAT,Battery storage,5
+2026-07-01T19,ISNE,ISO New England,NG,Natural Gas,11669
+2026-07-01T19,ISNE,ISO New England,NUC,Nuclear,3540
+2026-07-01T19,ISNE,ISO New England,OIL,Petroleum,351
+2026-07-01T19,ISNE,ISO New England,OTH,Other,602
+2026-07-01T19,ISNE,ISO New England,PS,Pumped storage,190
+2026-07-01T19,ISNE,ISO New England,SNB,Solar with integrated battery storage,7
+2026-07-01T19,ISNE,ISO New England,SUN,Solar,970
+2026-07-01T19,ISNE,ISO New England,WAT,Hydro,881
+2026-07-01T19,ISNE,ISO New England,WND,Wind,461
+2026-07-01T20,ISNE,ISO New England,BAT,Battery storage,19
+2026-07-01T20,ISNE,ISO New England,NG,Natural Gas,12395
+2026-07-01T20,ISNE,ISO New England,NUC,Nuclear,3554
+2026-07-01T20,ISNE,ISO New England,OIL,Petroleum,348
+2026-07-01T20,ISNE,ISO New England,OTH,Other,599
+2026-07-01T20,ISNE,ISO New England,PS,Pumped storage,792
+2026-07-01T20,ISNE,ISO New England,SNB,Solar with integrated battery storage,7
+2026-07-01T20,ISNE,ISO New England,SUN,Solar,859
+2026-07-01T20,ISNE,ISO New England,WAT,Hydro,968
+2026-07-01T20,ISNE,ISO New England,WND,Wind,500
+2026-07-01T21,ISNE,ISO New England,BAT,Battery storage,81
+2026-07-01T21,ISNE,ISO New England,NG,Natural Gas,13515
+2026-07-01T21,ISNE,ISO New England,NUC,Nuclear,3524
+2026-07-01T21,ISNE,ISO New England,OIL,Petroleum,428
+2026-07-01T21,ISNE,ISO New England,OTH,Other,628
+2026-07-01T21,ISNE,ISO New England,PS,Pumped storage,1076
+2026-07-01T21,ISNE,ISO New England,SNB,Solar with integrated battery storage,6
+2026-07-01T21,ISNE,ISO New England,SUN,Solar,691
+2026-07-01T21,ISNE,ISO New England,WAT,Hydro,1143
+2026-07-01T21,ISNE,ISO New England,WND,Wind,547
+2026-07-01T22,ISNE,ISO New England,BAT,Battery storage,141
+2026-07-01T22,ISNE,ISO New England,NG,Natural Gas,13799
+2026-07-01T22,ISNE,ISO New England,NUC,Nuclear,3506
+2026-07-01T22,ISNE,ISO New England,OIL,Petroleum,806
+2026-07-01T22,ISNE,ISO New England,OTH,Other,623
+2026-07-01T22,ISNE,ISO New England,PS,Pumped storage,1815
+2026-07-01T22,ISNE,ISO New England,SNB,Solar with integrated battery storage,3
+2026-07-01T22,ISNE,ISO New England,SUN,Solar,503
+2026-07-01T22,ISNE,ISO New England,WAT,Hydro,1149
+2026-07-01T22,ISNE,ISO New England,WND,Wind,603
+2026-07-01T23,ISNE,ISO New England,BAT,Battery storage,263
+2026-07-01T23,ISNE,ISO New England,NG,Natural Gas,13958
+2026-07-01T23,ISNE,ISO New England,NUC,Nuclear,3494
+2026-07-01T23,ISNE,ISO New England,OIL,Petroleum,1196
+2026-07-01T23,ISNE,ISO New England,OTH,Other,627
+2026-07-01T23,ISNE,ISO New England,PS,Pumped storage,1786
+2026-07-01T23,ISNE,ISO New England,SNB,Solar with integrated battery storage,2
+2026-07-01T23,ISNE,ISO New England,SUN,Solar,252
+2026-07-01T23,ISNE,ISO New England,WAT,Hydro,1128
+2026-07-01T23,ISNE,ISO New England,WND,Wind,637
+2026-07-02T00,ISNE,ISO New England,BAT,Battery storage,207
+2026-07-02T00,ISNE,ISO New England,NG,Natural Gas,13871
+2026-07-02T00,ISNE,ISO New England,NUC,Nuclear,3493
+2026-07-02T00,ISNE,ISO New England,OIL,Petroleum,1230
+2026-07-02T00,ISNE,ISO New England,OTH,Other,630
+2026-07-02T00,ISNE,ISO New England,PS,Pumped storage,1815
+2026-07-02T00,ISNE,ISO New England,SNB,Solar with integrated battery storage,3
+2026-07-02T00,ISNE,ISO New England,SUN,Solar,68
+2026-07-02T00,ISNE,ISO New England,WAT,Hydro,1134
+2026-07-02T00,ISNE,ISO New England,WND,Wind,775
+2026-07-02T01,ISNE,ISO New England,BAT,Battery storage,31
+2026-07-02T01,ISNE,ISO New England,NG,Natural Gas,14180
+2026-07-02T01,ISNE,ISO New England,NUC,Nuclear,3510
+2026-07-02T01,ISNE,ISO New England,OIL,Petroleum,946
+2026-07-02T01,ISNE,ISO New England,OTH,Other,630
+2026-07-02T01,ISNE,ISO New England,PS,Pumped storage,1523
+2026-07-02T01,ISNE,ISO New England,SNB,Solar with integrated battery storage,3
+2026-07-02T01,ISNE,ISO New England,SUN,Solar,6
+2026-07-02T01,ISNE,ISO New England,WAT,Hydro,1181
+2026-07-02T01,ISNE,ISO New England,WND,Wind,761
+2026-07-02T02,ISNE,ISO New England,BAT,Battery storage,13
+2026-07-02T02,ISNE,ISO New England,NG,Natural Gas,14020
+2026-07-02T02,ISNE,ISO New England,NUC,Nuclear,3530
+2026-07-02T02,ISNE,ISO New England,OIL,Petroleum,672
+2026-07-02T02,ISNE,ISO New England,OTH,Other,629
+2026-07-02T02,ISNE,ISO New England,PS,Pumped storage,462
+2026-07-02T02,ISNE,ISO New England,SNB,Solar with integrated battery storage,3
+2026-07-02T02,ISNE,ISO New England,SUN,Solar,1
+2026-07-02T02,ISNE,ISO New England,WAT,Hydro,1076
+2026-07-02T02,ISNE,ISO New England,WND,Wind,878
+2026-07-02T03,ISNE,ISO New England,BAT,Battery storage,11
+2026-07-02T03,ISNE,ISO New England,NG,Natural Gas,13323
+2026-07-02T03,ISNE,ISO New England,NUC,Nuclear,3522
+2026-07-02T03,ISNE,ISO New England,OIL,Petroleum,450
+2026-07-02T03,ISNE,ISO New England,OTH,Other,625
+2026-07-02T03,ISNE,ISO New England,PS,Pumped storage,137
+2026-07-02T03,ISNE,ISO New England,SNB,Solar with integrated battery storage,3
+2026-07-02T03,ISNE,ISO New England,SUN,Solar,1
+2026-07-02T03,ISNE,ISO New England,WAT,Hydro,890
+2026-07-02T03,ISNE,ISO New England,WND,Wind,1032
+2026-07-02T04,ISNE,ISO New England,BAT,Battery storage,3
+2026-07-02T04,ISNE,ISO New England,NG,Natural Gas,12446
+2026-07-02T04,ISNE,ISO New England,NUC,Nuclear,3527
+2026-07-02T04,ISNE,ISO New England,OIL,Petroleum,353
+2026-07-02T04,ISNE,ISO New England,OTH,Other,633
+2026-07-02T04,ISNE,ISO New England,PS,Pumped storage,23
+2026-07-02T04,ISNE,ISO New England,SNB,Solar with integrated battery storage,3
+2026-07-02T04,ISNE,ISO New England,SUN,Solar,1
+2026-07-02T04,ISNE,ISO New England,WAT,Hydro,802
+2026-07-02T04,ISNE,ISO New England,WND,Wind,1017
+2026-07-02T05,ISNE,ISO New England,BAT,Battery storage,7
+2026-07-02T05,ISNE,ISO New England,NG,Natural Gas,12081
+2026-07-02T05,ISNE,ISO New England,NUC,Nuclear,3552
+2026-07-02T05,ISNE,ISO New England,OIL,Petroleum,349
+2026-07-02T05,ISNE,ISO New England,OTH,Other,634
+2026-07-02T05,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-02T05,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-02T05,ISNE,ISO New England,SUN,Solar,1
+2026-07-02T05,ISNE,ISO New England,WAT,Hydro,706
+2026-07-02T05,ISNE,ISO New England,WND,Wind,1046
+2026-07-02T06,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-02T06,ISNE,ISO New England,NG,Natural Gas,11712
+2026-07-02T06,ISNE,ISO New England,NUC,Nuclear,3554
+2026-07-02T06,ISNE,ISO New England,OIL,Petroleum,349
+2026-07-02T06,ISNE,ISO New England,OTH,Other,630
+2026-07-02T06,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-02T06,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-02T06,ISNE,ISO New England,SUN,Solar,1
+2026-07-02T06,ISNE,ISO New England,WAT,Hydro,697
+2026-07-02T06,ISNE,ISO New England,WND,Wind,1016
+2026-07-02T07,ISNE,ISO New England,BAT,Battery storage,1
+2026-07-02T07,ISNE,ISO New England,NG,Natural Gas,10694
+2026-07-02T07,ISNE,ISO New England,NUC,Nuclear,3565
+2026-07-02T07,ISNE,ISO New England,OIL,Petroleum,349
+2026-07-02T07,ISNE,ISO New England,OTH,Other,626
+2026-07-02T07,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-02T07,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-02T07,ISNE,ISO New England,SUN,Solar,1
+2026-07-02T07,ISNE,ISO New England,WAT,Hydro,695
+2026-07-02T07,ISNE,ISO New England,WND,Wind,1011
+2026-07-02T08,ISNE,ISO New England,BAT,Battery storage,13
+2026-07-02T08,ISNE,ISO New England,NG,Natural Gas,9839
+2026-07-02T08,ISNE,ISO New England,NUC,Nuclear,3575
+2026-07-02T08,ISNE,ISO New England,OIL,Petroleum,349
+2026-07-02T08,ISNE,ISO New England,OTH,Other,620
+2026-07-02T08,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-02T08,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-02T08,ISNE,ISO New England,SUN,Solar,1
+2026-07-02T08,ISNE,ISO New England,WAT,Hydro,698
+2026-07-02T08,ISNE,ISO New England,WND,Wind,1190
+2026-07-02T09,ISNE,ISO New England,BAT,Battery storage,8
+2026-07-02T09,ISNE,ISO New England,NG,Natural Gas,9717
+2026-07-02T09,ISNE,ISO New England,NUC,Nuclear,3582
+2026-07-02T09,ISNE,ISO New England,OIL,Petroleum,351
+2026-07-02T09,ISNE,ISO New England,OTH,Other,623
+2026-07-02T09,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-02T09,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-02T09,ISNE,ISO New England,SUN,Solar,1
+2026-07-02T09,ISNE,ISO New England,WAT,Hydro,694
+2026-07-02T09,ISNE,ISO New England,WND,Wind,1155
+2026-07-02T10,ISNE,ISO New England,BAT,Battery storage,9
+2026-07-02T10,ISNE,ISO New England,NG,Natural Gas,9943
+2026-07-02T10,ISNE,ISO New England,NUC,Nuclear,3585
+2026-07-02T10,ISNE,ISO New England,OIL,Petroleum,350
+2026-07-02T10,ISNE,ISO New England,OTH,Other,620
+2026-07-02T10,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-02T10,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-02T10,ISNE,ISO New England,SUN,Solar,8
+2026-07-02T10,ISNE,ISO New England,WAT,Hydro,746
+2026-07-02T10,ISNE,ISO New England,WND,Wind,1154
+2026-07-02T11,ISNE,ISO New England,BAT,Battery storage,6
+2026-07-02T11,ISNE,ISO New England,NG,Natural Gas,10527
+2026-07-02T11,ISNE,ISO New England,NUC,Nuclear,3575
+2026-07-02T11,ISNE,ISO New England,OIL,Petroleum,363
+2026-07-02T11,ISNE,ISO New England,OTH,Other,618
+2026-07-02T11,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-02T11,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-02T11,ISNE,ISO New England,SUN,Solar,86
+2026-07-02T11,ISNE,ISO New England,WAT,Hydro,748
+2026-07-02T11,ISNE,ISO New England,WND,Wind,1159
+2026-07-02T12,ISNE,ISO New England,BAT,Battery storage,5
+2026-07-02T12,ISNE,ISO New England,NG,Natural Gas,11232
+2026-07-02T12,ISNE,ISO New England,NUC,Nuclear,3567
+2026-07-02T12,ISNE,ISO New England,OIL,Petroleum,394
+2026-07-02T12,ISNE,ISO New England,OTH,Other,609
+2026-07-02T12,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-02T12,ISNE,ISO New England,SNB,Solar with integrated battery storage,2
+2026-07-02T12,ISNE,ISO New England,SUN,Solar,301
+2026-07-02T12,ISNE,ISO New England,WAT,Hydro,768
+2026-07-02T12,ISNE,ISO New England,WND,Wind,974
+2026-07-02T13,ISNE,ISO New England,BAT,Battery storage,5
+2026-07-02T13,ISNE,ISO New England,NG,Natural Gas,11258
+2026-07-02T13,ISNE,ISO New England,NUC,Nuclear,3550
+2026-07-02T13,ISNE,ISO New England,OIL,Petroleum,415
+2026-07-02T13,ISNE,ISO New England,OTH,Other,603
+2026-07-02T13,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-02T13,ISNE,ISO New England,SNB,Solar with integrated battery storage,4
+2026-07-02T13,ISNE,ISO New England,SUN,Solar,517
+2026-07-02T13,ISNE,ISO New England,WAT,Hydro,789
+2026-07-02T13,ISNE,ISO New England,WND,Wind,777
+2026-07-02T14,ISNE,ISO New England,BAT,Battery storage,10
+2026-07-02T14,ISNE,ISO New England,NG,Natural Gas,11262
+2026-07-02T14,ISNE,ISO New England,NUC,Nuclear,3563
+2026-07-02T14,ISNE,ISO New England,OIL,Petroleum,419
+2026-07-02T14,ISNE,ISO New England,OTH,Other,606
+2026-07-02T14,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-02T14,ISNE,ISO New England,SNB,Solar with integrated battery storage,6
+2026-07-02T14,ISNE,ISO New England,SUN,Solar,755
+2026-07-02T14,ISNE,ISO New England,WAT,Hydro,808
+2026-07-02T14,ISNE,ISO New England,WND,Wind,647
+2026-07-02T15,ISNE,ISO New England,BAT,Battery storage,9
+2026-07-02T15,ISNE,ISO New England,NG,Natural Gas,11299
+2026-07-02T15,ISNE,ISO New England,NUC,Nuclear,3553
+2026-07-02T15,ISNE,ISO New England,OIL,Petroleum,463
+2026-07-02T15,ISNE,ISO New England,OTH,Other,607
+2026-07-02T15,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-02T15,ISNE,ISO New England,SNB,Solar with integrated battery storage,7
+2026-07-02T15,ISNE,ISO New England,SUN,Solar,912
+2026-07-02T15,ISNE,ISO New England,WAT,Hydro,850
+2026-07-02T15,ISNE,ISO New England,WND,Wind,616
+2026-07-02T16,ISNE,ISO New England,BAT,Battery storage,6
+2026-07-02T16,ISNE,ISO New England,NG,Natural Gas,12237
+2026-07-02T16,ISNE,ISO New England,NUC,Nuclear,3555
+2026-07-02T16,ISNE,ISO New England,OIL,Petroleum,462
+2026-07-02T16,ISNE,ISO New England,OTH,Other,620
+2026-07-02T16,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-02T16,ISNE,ISO New England,SNB,Solar with integrated battery storage,7
+2026-07-02T16,ISNE,ISO New England,SUN,Solar,990
+2026-07-02T16,ISNE,ISO New England,WAT,Hydro,867
+2026-07-02T16,ISNE,ISO New England,WND,Wind,602
+2026-07-02T17,ISNE,ISO New England,BAT,Battery storage,2
+2026-07-02T17,ISNE,ISO New England,NG,Natural Gas,13147
+2026-07-02T17,ISNE,ISO New England,NUC,Nuclear,3524
+2026-07-02T17,ISNE,ISO New England,OIL,Petroleum,548
+2026-07-02T17,ISNE,ISO New England,OTH,Other,628
+2026-07-02T17,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-02T17,ISNE,ISO New England,SNB,Solar with integrated battery storage,8
+2026-07-02T17,ISNE,ISO New England,SUN,Solar,992
+2026-07-02T17,ISNE,ISO New England,WAT,Hydro,928
+2026-07-02T17,ISNE,ISO New England,WND,Wind,631
+2026-07-02T18,ISNE,ISO New England,BAT,Battery storage,6
+2026-07-02T18,ISNE,ISO New England,NG,Natural Gas,13199
+2026-07-02T18,ISNE,ISO New England,NUC,Nuclear,3520
+2026-07-02T18,ISNE,ISO New England,OIL,Petroleum,631
+2026-07-02T18,ISNE,ISO New England,OTH,Other,615
+2026-07-02T18,ISNE,ISO New England,PS,Pumped storage,36
+2026-07-02T18,ISNE,ISO New England,SNB,Solar with integrated battery storage,8
+2026-07-02T18,ISNE,ISO New England,SUN,Solar,949
+2026-07-02T18,ISNE,ISO New England,WAT,Hydro,980
+2026-07-02T18,ISNE,ISO New England,WND,Wind,655
+2026-07-02T19,ISNE,ISO New England,BAT,Battery storage,1
+2026-07-02T19,ISNE,ISO New England,NG,Natural Gas,13049
+2026-07-02T19,ISNE,ISO New England,NUC,Nuclear,3504
+2026-07-02T19,ISNE,ISO New England,OIL,Petroleum,734
+2026-07-02T19,ISNE,ISO New England,OTH,Other,607
+2026-07-02T19,ISNE,ISO New England,PS,Pumped storage,708
+2026-07-02T19,ISNE,ISO New England,SNB,Solar with integrated battery storage,8
+2026-07-02T19,ISNE,ISO New England,SUN,Solar,920
+2026-07-02T19,ISNE,ISO New England,WAT,Hydro,1025
+2026-07-02T19,ISNE,ISO New England,WND,Wind,699
+2026-07-02T20,ISNE,ISO New England,BAT,Battery storage,7
+2026-07-02T20,ISNE,ISO New England,NG,Natural Gas,12985
+2026-07-02T20,ISNE,ISO New England,NUC,Nuclear,3508
+2026-07-02T20,ISNE,ISO New England,OIL,Petroleum,865
+2026-07-02T20,ISNE,ISO New England,OTH,Other,592
+2026-07-02T20,ISNE,ISO New England,PS,Pumped storage,1157
+2026-07-02T20,ISNE,ISO New England,SNB,Solar with integrated battery storage,6
+2026-07-02T20,ISNE,ISO New England,SUN,Solar,849
+2026-07-02T20,ISNE,ISO New England,WAT,Hydro,1061
+2026-07-02T20,ISNE,ISO New England,WND,Wind,720
+2026-07-02T21,ISNE,ISO New England,BAT,Battery storage,51
+2026-07-02T21,ISNE,ISO New England,NG,Natural Gas,13683
+2026-07-02T21,ISNE,ISO New England,NUC,Nuclear,3483
+2026-07-02T21,ISNE,ISO New England,OIL,Petroleum,1179
+2026-07-02T21,ISNE,ISO New England,OTH,Other,591
+2026-07-02T21,ISNE,ISO New England,PS,Pumped storage,1240
+2026-07-02T21,ISNE,ISO New England,SNB,Solar with integrated battery storage,6
+2026-07-02T21,ISNE,ISO New England,SUN,Solar,709
+2026-07-02T21,ISNE,ISO New England,WAT,Hydro,1200
+2026-07-02T21,ISNE,ISO New England,WND,Wind,777
+2026-07-02T22,ISNE,ISO New England,BAT,Battery storage,41
+2026-07-02T22,ISNE,ISO New England,NG,Natural Gas,13773
+2026-07-02T22,ISNE,ISO New England,NUC,Nuclear,3448
+2026-07-02T22,ISNE,ISO New England,OIL,Petroleum,1943
+2026-07-02T22,ISNE,ISO New England,OTH,Other,585
+2026-07-02T22,ISNE,ISO New England,PS,Pumped storage,1675
+2026-07-02T22,ISNE,ISO New England,SNB,Solar with integrated battery storage,4
+2026-07-02T22,ISNE,ISO New England,SUN,Solar,530
+2026-07-02T22,ISNE,ISO New England,WAT,Hydro,1282
+2026-07-02T22,ISNE,ISO New England,WND,Wind,853
+2026-07-02T23,ISNE,ISO New England,BAT,Battery storage,224
+2026-07-02T23,ISNE,ISO New England,NG,Natural Gas,13510
+2026-07-02T23,ISNE,ISO New England,NUC,Nuclear,3484
+2026-07-02T23,ISNE,ISO New England,OIL,Petroleum,2436
+2026-07-02T23,ISNE,ISO New England,OTH,Other,612
+2026-07-02T23,ISNE,ISO New England,PS,Pumped storage,1725
+2026-07-02T23,ISNE,ISO New England,SNB,Solar with integrated battery storage,2
+2026-07-02T23,ISNE,ISO New England,SUN,Solar,259
+2026-07-02T23,ISNE,ISO New England,WAT,Hydro,1296
+2026-07-02T23,ISNE,ISO New England,WND,Wind,871
+2026-07-03T00,ISNE,ISO New England,BAT,Battery storage,174
+2026-07-03T00,ISNE,ISO New England,NG,Natural Gas,13386
+2026-07-03T00,ISNE,ISO New England,NUC,Nuclear,3482
+2026-07-03T00,ISNE,ISO New England,OIL,Petroleum,2280
+2026-07-03T00,ISNE,ISO New England,OTH,Other,628
+2026-07-03T00,ISNE,ISO New England,PS,Pumped storage,1748
+2026-07-03T00,ISNE,ISO New England,SNB,Solar with integrated battery storage,2
+2026-07-03T00,ISNE,ISO New England,SUN,Solar,88
+2026-07-03T00,ISNE,ISO New England,WAT,Hydro,1284
+2026-07-03T00,ISNE,ISO New England,WND,Wind,830
+2026-07-03T01,ISNE,ISO New England,BAT,Battery storage,12
+2026-07-03T01,ISNE,ISO New England,NG,Natural Gas,14253
+2026-07-03T01,ISNE,ISO New England,NUC,Nuclear,3494
+2026-07-03T01,ISNE,ISO New England,OIL,Petroleum,1359
+2026-07-03T01,ISNE,ISO New England,OTH,Other,620
+2026-07-03T01,ISNE,ISO New England,PS,Pumped storage,1608
+2026-07-03T01,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-03T01,ISNE,ISO New England,SUN,Solar,19
+2026-07-03T01,ISNE,ISO New England,WAT,Hydro,1241
+2026-07-03T01,ISNE,ISO New England,WND,Wind,877
+2026-07-03T02,ISNE,ISO New England,BAT,Battery storage,49
+2026-07-03T02,ISNE,ISO New England,NG,Natural Gas,14550
+2026-07-03T02,ISNE,ISO New England,NUC,Nuclear,3501
+2026-07-03T02,ISNE,ISO New England,OIL,Petroleum,946
+2026-07-03T02,ISNE,ISO New England,OTH,Other,623
+2026-07-03T02,ISNE,ISO New England,PS,Pumped storage,1036
+2026-07-03T02,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-03T02,ISNE,ISO New England,SUN,Solar,12
+2026-07-03T02,ISNE,ISO New England,WAT,Hydro,1145
+2026-07-03T02,ISNE,ISO New England,WND,Wind,1061
+2026-07-03T03,ISNE,ISO New England,BAT,Battery storage,84
+2026-07-03T03,ISNE,ISO New England,NG,Natural Gas,14005
+2026-07-03T03,ISNE,ISO New England,NUC,Nuclear,3419
+2026-07-03T03,ISNE,ISO New England,OIL,Petroleum,603
+2026-07-03T03,ISNE,ISO New England,OTH,Other,614
+2026-07-03T03,ISNE,ISO New England,PS,Pumped storage,419
+2026-07-03T03,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-03T03,ISNE,ISO New England,SUN,Solar,11
+2026-07-03T03,ISNE,ISO New England,WAT,Hydro,982
+2026-07-03T03,ISNE,ISO New England,WND,Wind,1009
+2026-07-03T04,ISNE,ISO New England,BAT,Battery storage,14
+2026-07-03T04,ISNE,ISO New England,NG,Natural Gas,12094
+2026-07-03T04,ISNE,ISO New England,NUC,Nuclear,3442
+2026-07-03T04,ISNE,ISO New England,OIL,Petroleum,483
+2026-07-03T04,ISNE,ISO New England,OTH,Other,614
+2026-07-03T04,ISNE,ISO New England,PS,Pumped storage,421
+2026-07-03T04,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-03T04,ISNE,ISO New England,SUN,Solar,11
+2026-07-03T04,ISNE,ISO New England,WAT,Hydro,797
+2026-07-03T04,ISNE,ISO New England,WND,Wind,984
+2026-07-03T05,ISNE,ISO New England,BAT,Battery storage,11
+2026-07-03T05,ISNE,ISO New England,NG,Natural Gas,11982
+2026-07-03T05,ISNE,ISO New England,NUC,Nuclear,3532
+2026-07-03T05,ISNE,ISO New England,OIL,Petroleum,435
+2026-07-03T05,ISNE,ISO New England,OTH,Other,622
+2026-07-03T05,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-03T05,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-03T05,ISNE,ISO New England,SUN,Solar,12
+2026-07-03T05,ISNE,ISO New England,WAT,Hydro,745
+2026-07-03T05,ISNE,ISO New England,WND,Wind,1077
+2026-07-03T06,ISNE,ISO New England,BAT,Battery storage,2
+2026-07-03T06,ISNE,ISO New England,NG,Natural Gas,11213
+2026-07-03T06,ISNE,ISO New England,NUC,Nuclear,3539
+2026-07-03T06,ISNE,ISO New England,OIL,Petroleum,396
+2026-07-03T06,ISNE,ISO New England,OTH,Other,627
+2026-07-03T06,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-03T06,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-03T06,ISNE,ISO New England,SUN,Solar,12
+2026-07-03T06,ISNE,ISO New England,WAT,Hydro,729
+2026-07-03T06,ISNE,ISO New England,WND,Wind,1121
+2026-07-03T07,ISNE,ISO New England,BAT,Battery storage,2
+2026-07-03T07,ISNE,ISO New England,NG,Natural Gas,10617
+2026-07-03T07,ISNE,ISO New England,NUC,Nuclear,3549
+2026-07-03T07,ISNE,ISO New England,OIL,Petroleum,359
+2026-07-03T07,ISNE,ISO New England,OTH,Other,623
+2026-07-03T07,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-03T07,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-03T07,ISNE,ISO New England,SUN,Solar,12
+2026-07-03T07,ISNE,ISO New England,WAT,Hydro,702
+2026-07-03T07,ISNE,ISO New England,WND,Wind,1205
+2026-07-03T08,ISNE,ISO New England,BAT,Battery storage,2
+2026-07-03T08,ISNE,ISO New England,NG,Natural Gas,10557
+2026-07-03T08,ISNE,ISO New England,NUC,Nuclear,3557
+2026-07-03T08,ISNE,ISO New England,OIL,Petroleum,346
+2026-07-03T08,ISNE,ISO New England,OTH,Other,614
+2026-07-03T08,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-03T08,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-03T08,ISNE,ISO New England,SUN,Solar,12
+2026-07-03T08,ISNE,ISO New England,WAT,Hydro,700
+2026-07-03T08,ISNE,ISO New England,WND,Wind,1119
+2026-07-03T09,ISNE,ISO New England,BAT,Battery storage,5
+2026-07-03T09,ISNE,ISO New England,NG,Natural Gas,10241
+2026-07-03T09,ISNE,ISO New England,NUC,Nuclear,3575
+2026-07-03T09,ISNE,ISO New England,OIL,Petroleum,346
+2026-07-03T09,ISNE,ISO New England,OTH,Other,610
+2026-07-03T09,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-03T09,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-03T09,ISNE,ISO New England,SUN,Solar,12
+2026-07-03T09,ISNE,ISO New England,WAT,Hydro,697
+2026-07-03T09,ISNE,ISO New England,WND,Wind,1122
+2026-07-03T10,ISNE,ISO New England,BAT,Battery storage,6
+2026-07-03T10,ISNE,ISO New England,NG,Natural Gas,10034
+2026-07-03T10,ISNE,ISO New England,NUC,Nuclear,3567
+2026-07-03T10,ISNE,ISO New England,OIL,Petroleum,346
+2026-07-03T10,ISNE,ISO New England,OTH,Other,596
+2026-07-03T10,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-03T10,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-03T10,ISNE,ISO New England,SUN,Solar,21
+2026-07-03T10,ISNE,ISO New England,WAT,Hydro,717
+2026-07-03T10,ISNE,ISO New England,WND,Wind,1161
+2026-07-03T11,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-03T11,ISNE,ISO New England,NG,Natural Gas,10255
+2026-07-03T11,ISNE,ISO New England,NUC,Nuclear,3576
+2026-07-03T11,ISNE,ISO New England,OIL,Petroleum,349
+2026-07-03T11,ISNE,ISO New England,OTH,Other,595
+2026-07-03T11,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-03T11,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-03T11,ISNE,ISO New England,SUN,Solar,115
+2026-07-03T11,ISNE,ISO New England,WAT,Hydro,729
+2026-07-03T11,ISNE,ISO New England,WND,Wind,1017
+2026-07-03T12,ISNE,ISO New England,BAT,Battery storage,1
+2026-07-03T12,ISNE,ISO New England,NG,Natural Gas,10733
+2026-07-03T12,ISNE,ISO New England,NUC,Nuclear,3577
+2026-07-03T12,ISNE,ISO New England,OIL,Petroleum,350
+2026-07-03T12,ISNE,ISO New England,OTH,Other,598
+2026-07-03T12,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-03T12,ISNE,ISO New England,SNB,Solar with integrated battery storage,3
+2026-07-03T12,ISNE,ISO New England,SUN,Solar,336
+2026-07-03T12,ISNE,ISO New England,WAT,Hydro,775
+2026-07-03T12,ISNE,ISO New England,WND,Wind,735
+2026-07-03T13,ISNE,ISO New England,BAT,Battery storage,2
+2026-07-03T13,ISNE,ISO New England,NG,Natural Gas,11502
+2026-07-03T13,ISNE,ISO New England,NUC,Nuclear,3568
+2026-07-03T13,ISNE,ISO New England,OIL,Petroleum,349
+2026-07-03T13,ISNE,ISO New England,OTH,Other,616
+2026-07-03T13,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-03T13,ISNE,ISO New England,SNB,Solar with integrated battery storage,7
+2026-07-03T13,ISNE,ISO New England,SUN,Solar,599
+2026-07-03T13,ISNE,ISO New England,WAT,Hydro,775
+2026-07-03T13,ISNE,ISO New England,WND,Wind,588
+2026-07-03T14,ISNE,ISO New England,BAT,Battery storage,25
+2026-07-03T14,ISNE,ISO New England,NG,Natural Gas,10988
+2026-07-03T14,ISNE,ISO New England,NUC,Nuclear,3567
+2026-07-03T14,ISNE,ISO New England,OIL,Petroleum,350
+2026-07-03T14,ISNE,ISO New England,OTH,Other,605
+2026-07-03T14,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-03T14,ISNE,ISO New England,SNB,Solar with integrated battery storage,11
+2026-07-03T14,ISNE,ISO New England,SUN,Solar,806
+2026-07-03T14,ISNE,ISO New England,WAT,Hydro,777
+2026-07-03T14,ISNE,ISO New England,WND,Wind,521
+2026-07-03T15,ISNE,ISO New England,BAT,Battery storage,6
+2026-07-03T15,ISNE,ISO New England,NG,Natural Gas,11281
+2026-07-03T15,ISNE,ISO New England,NUC,Nuclear,3557
+2026-07-03T15,ISNE,ISO New England,OIL,Petroleum,373
+2026-07-03T15,ISNE,ISO New England,OTH,Other,594
+2026-07-03T15,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-03T15,ISNE,ISO New England,SNB,Solar with integrated battery storage,13
+2026-07-03T15,ISNE,ISO New England,SUN,Solar,921
+2026-07-03T15,ISNE,ISO New England,WAT,Hydro,849
+2026-07-03T15,ISNE,ISO New England,WND,Wind,539
+2026-07-03T16,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-03T16,ISNE,ISO New England,NG,Natural Gas,11079
+2026-07-03T16,ISNE,ISO New England,NUC,Nuclear,3541
+2026-07-03T16,ISNE,ISO New England,OIL,Petroleum,438
+2026-07-03T16,ISNE,ISO New England,OTH,Other,598
+2026-07-03T16,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-03T16,ISNE,ISO New England,SNB,Solar with integrated battery storage,14
+2026-07-03T16,ISNE,ISO New England,SUN,Solar,981
+2026-07-03T16,ISNE,ISO New England,WAT,Hydro,897
+2026-07-03T16,ISNE,ISO New England,WND,Wind,632
+2026-07-03T17,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-03T17,ISNE,ISO New England,NG,Natural Gas,11181
+2026-07-03T17,ISNE,ISO New England,NUC,Nuclear,3546
+2026-07-03T17,ISNE,ISO New England,OIL,Petroleum,476
+2026-07-03T17,ISNE,ISO New England,OTH,Other,593
+2026-07-03T17,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-03T17,ISNE,ISO New England,SNB,Solar with integrated battery storage,14
+2026-07-03T17,ISNE,ISO New England,SUN,Solar,1006
+2026-07-03T17,ISNE,ISO New England,WAT,Hydro,905
+2026-07-03T17,ISNE,ISO New England,WND,Wind,858
+2026-07-03T18,ISNE,ISO New England,BAT,Battery storage,6
+2026-07-03T18,ISNE,ISO New England,NG,Natural Gas,11099
+2026-07-03T18,ISNE,ISO New England,NUC,Nuclear,3493
+2026-07-03T18,ISNE,ISO New England,OIL,Petroleum,711
+2026-07-03T18,ISNE,ISO New England,OTH,Other,575
+2026-07-03T18,ISNE,ISO New England,PS,Pumped storage,245
+2026-07-03T18,ISNE,ISO New England,SNB,Solar with integrated battery storage,14
+2026-07-03T18,ISNE,ISO New England,SUN,Solar,987
+2026-07-03T18,ISNE,ISO New England,WAT,Hydro,901
+2026-07-03T18,ISNE,ISO New England,WND,Wind,1066
+2026-07-03T19,ISNE,ISO New England,BAT,Battery storage,8
+2026-07-03T19,ISNE,ISO New England,NG,Natural Gas,11069
+2026-07-03T19,ISNE,ISO New England,NUC,Nuclear,3541
+2026-07-03T19,ISNE,ISO New England,OIL,Petroleum,933
+2026-07-03T19,ISNE,ISO New England,OTH,Other,554
+2026-07-03T19,ISNE,ISO New England,PS,Pumped storage,373
+2026-07-03T19,ISNE,ISO New England,SNB,Solar with integrated battery storage,14
+2026-07-03T19,ISNE,ISO New England,SUN,Solar,1000
+2026-07-03T19,ISNE,ISO New England,WAT,Hydro,977
+2026-07-03T19,ISNE,ISO New England,WND,Wind,1178
+2026-07-03T20,ISNE,ISO New England,BAT,Battery storage,3
+2026-07-03T20,ISNE,ISO New England,NG,Natural Gas,11802
+2026-07-03T20,ISNE,ISO New England,NUC,Nuclear,3526
+2026-07-03T20,ISNE,ISO New England,OIL,Petroleum,995
+2026-07-03T20,ISNE,ISO New England,OTH,Other,559
+2026-07-03T20,ISNE,ISO New England,PS,Pumped storage,926
+2026-07-03T20,ISNE,ISO New England,SNB,Solar with integrated battery storage,13
+2026-07-03T20,ISNE,ISO New England,SUN,Solar,893
+2026-07-03T20,ISNE,ISO New England,WAT,Hydro,958
+2026-07-03T20,ISNE,ISO New England,WND,Wind,1234
+2026-07-03T21,ISNE,ISO New England,BAT,Battery storage,61
+2026-07-03T21,ISNE,ISO New England,NG,Natural Gas,12587
+2026-07-03T21,ISNE,ISO New England,NUC,Nuclear,3526
+2026-07-03T21,ISNE,ISO New England,OIL,Petroleum,1016
+2026-07-03T21,ISNE,ISO New England,OTH,Other,577
+2026-07-03T21,ISNE,ISO New England,PS,Pumped storage,1428
+2026-07-03T21,ISNE,ISO New England,SNB,Solar with integrated battery storage,11
+2026-07-03T21,ISNE,ISO New England,SUN,Solar,766
+2026-07-03T21,ISNE,ISO New England,WAT,Hydro,989
+2026-07-03T21,ISNE,ISO New England,WND,Wind,1273
+2026-07-03T22,ISNE,ISO New England,BAT,Battery storage,187
+2026-07-03T22,ISNE,ISO New England,NG,Natural Gas,13612
+2026-07-03T22,ISNE,ISO New England,NUC,Nuclear,3503
+2026-07-03T22,ISNE,ISO New England,OIL,Petroleum,1126
+2026-07-03T22,ISNE,ISO New England,OTH,Other,581
+2026-07-03T22,ISNE,ISO New England,PS,Pumped storage,1884
+2026-07-03T22,ISNE,ISO New England,SNB,Solar with integrated battery storage,6
+2026-07-03T22,ISNE,ISO New England,SUN,Solar,552
+2026-07-03T22,ISNE,ISO New England,WAT,Hydro,1072
+2026-07-03T22,ISNE,ISO New England,WND,Wind,1212
+2026-07-03T23,ISNE,ISO New England,BAT,Battery storage,218
+2026-07-03T23,ISNE,ISO New England,NG,Natural Gas,13706
+2026-07-03T23,ISNE,ISO New England,NUC,Nuclear,3494
+2026-07-03T23,ISNE,ISO New England,OIL,Petroleum,1471
+2026-07-03T23,ISNE,ISO New England,OTH,Other,570
+2026-07-03T23,ISNE,ISO New England,PS,Pumped storage,1925
+2026-07-03T23,ISNE,ISO New England,SNB,Solar with integrated battery storage,4
+2026-07-03T23,ISNE,ISO New England,SUN,Solar,265
+2026-07-03T23,ISNE,ISO New England,WAT,Hydro,1231
+2026-07-03T23,ISNE,ISO New England,WND,Wind,1173
+2026-07-04T00,ISNE,ISO New England,BAT,Battery storage,221
+2026-07-04T00,ISNE,ISO New England,NG,Natural Gas,13403
+2026-07-04T00,ISNE,ISO New England,NUC,Nuclear,3483
+2026-07-04T00,ISNE,ISO New England,OIL,Petroleum,2013
+2026-07-04T00,ISNE,ISO New England,OTH,Other,542
+2026-07-04T00,ISNE,ISO New England,PS,Pumped storage,1798
+2026-07-04T00,ISNE,ISO New England,SNB,Solar with integrated battery storage,2
+2026-07-04T00,ISNE,ISO New England,SUN,Solar,93
+2026-07-04T00,ISNE,ISO New England,WAT,Hydro,1223
+2026-07-04T00,ISNE,ISO New England,WND,Wind,1069
+2026-07-04T01,ISNE,ISO New England,BAT,Battery storage,66
+2026-07-04T01,ISNE,ISO New England,NG,Natural Gas,13382
+2026-07-04T01,ISNE,ISO New England,NUC,Nuclear,3482
+2026-07-04T01,ISNE,ISO New England,OIL,Petroleum,1737
+2026-07-04T01,ISNE,ISO New England,OTH,Other,563
+2026-07-04T01,ISNE,ISO New England,PS,Pumped storage,1432
+2026-07-04T01,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-04T01,ISNE,ISO New England,SUN,Solar,20
+2026-07-04T01,ISNE,ISO New England,WAT,Hydro,1138
+2026-07-04T01,ISNE,ISO New England,WND,Wind,1034
+2026-07-04T02,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-04T02,ISNE,ISO New England,NG,Natural Gas,13338
+2026-07-04T02,ISNE,ISO New England,NUC,Nuclear,3490
+2026-07-04T02,ISNE,ISO New England,OIL,Petroleum,1284
+2026-07-04T02,ISNE,ISO New England,OTH,Other,613
+2026-07-04T02,ISNE,ISO New England,PS,Pumped storage,604
+2026-07-04T02,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-04T02,ISNE,ISO New England,SUN,Solar,13
+2026-07-04T02,ISNE,ISO New England,WAT,Hydro,979
+2026-07-04T02,ISNE,ISO New England,WND,Wind,989
+2026-07-04T03,ISNE,ISO New England,BAT,Battery storage,10
+2026-07-04T03,ISNE,ISO New England,NG,Natural Gas,12018
+2026-07-04T03,ISNE,ISO New England,NUC,Nuclear,3392
+2026-07-04T03,ISNE,ISO New England,OIL,Petroleum,959
+2026-07-04T03,ISNE,ISO New England,OTH,Other,596
+2026-07-04T03,ISNE,ISO New England,PS,Pumped storage,588
+2026-07-04T03,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-04T03,ISNE,ISO New England,SUN,Solar,12
+2026-07-04T03,ISNE,ISO New England,WAT,Hydro,840
+2026-07-04T03,ISNE,ISO New England,WND,Wind,872
+2026-07-04T04,ISNE,ISO New England,BAT,Battery storage,13
+2026-07-04T04,ISNE,ISO New England,NG,Natural Gas,10952
+2026-07-04T04,ISNE,ISO New England,NUC,Nuclear,3416
+2026-07-04T04,ISNE,ISO New England,OIL,Petroleum,562
+2026-07-04T04,ISNE,ISO New England,OTH,Other,606
+2026-07-04T04,ISNE,ISO New England,PS,Pumped storage,592
+2026-07-04T04,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-04T04,ISNE,ISO New England,SUN,Solar,12
+2026-07-04T04,ISNE,ISO New England,WAT,Hydro,786
+2026-07-04T04,ISNE,ISO New England,WND,Wind,820
+2026-07-04T05,ISNE,ISO New England,BAT,Battery storage,16
+2026-07-04T05,ISNE,ISO New England,NG,Natural Gas,10840
+2026-07-04T05,ISNE,ISO New England,NUC,Nuclear,3558
+2026-07-04T05,ISNE,ISO New England,OIL,Petroleum,384
+2026-07-04T05,ISNE,ISO New England,OTH,Other,643
+2026-07-04T05,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-04T05,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-04T05,ISNE,ISO New England,SUN,Solar,13
+2026-07-04T05,ISNE,ISO New England,WAT,Hydro,699
+2026-07-04T05,ISNE,ISO New England,WND,Wind,805
+2026-07-04T06,ISNE,ISO New England,BAT,Battery storage,42
+2026-07-04T06,ISNE,ISO New England,NG,Natural Gas,10207
+2026-07-04T06,ISNE,ISO New England,NUC,Nuclear,3569
+2026-07-04T06,ISNE,ISO New England,OIL,Petroleum,247
+2026-07-04T06,ISNE,ISO New England,OTH,Other,643
+2026-07-04T06,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-04T06,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-04T06,ISNE,ISO New England,SUN,Solar,13
+2026-07-04T06,ISNE,ISO New England,WAT,Hydro,681
+2026-07-04T06,ISNE,ISO New England,WND,Wind,748
+2026-07-04T07,ISNE,ISO New England,BAT,Battery storage,22
+2026-07-04T07,ISNE,ISO New England,NG,Natural Gas,9658
+2026-07-04T07,ISNE,ISO New England,NUC,Nuclear,3579
+2026-07-04T07,ISNE,ISO New England,OIL,Petroleum,149
+2026-07-04T07,ISNE,ISO New England,OTH,Other,659
+2026-07-04T07,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-04T07,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-04T07,ISNE,ISO New England,SUN,Solar,13
+2026-07-04T07,ISNE,ISO New England,WAT,Hydro,675
+2026-07-04T07,ISNE,ISO New England,WND,Wind,660
+2026-07-04T08,ISNE,ISO New England,BAT,Battery storage,25
+2026-07-04T08,ISNE,ISO New England,NG,Natural Gas,9792
+2026-07-04T08,ISNE,ISO New England,NUC,Nuclear,3587
+2026-07-04T08,ISNE,ISO New England,OIL,Petroleum,82
+2026-07-04T08,ISNE,ISO New England,OTH,Other,665
+2026-07-04T08,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-04T08,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-04T08,ISNE,ISO New England,SUN,Solar,13
+2026-07-04T08,ISNE,ISO New England,WAT,Hydro,745
+2026-07-04T08,ISNE,ISO New England,WND,Wind,712
+2026-07-04T09,ISNE,ISO New England,BAT,Battery storage,12
+2026-07-04T09,ISNE,ISO New England,NG,Natural Gas,9684
+2026-07-04T09,ISNE,ISO New England,NUC,Nuclear,3582
+2026-07-04T09,ISNE,ISO New England,OIL,Petroleum,24
+2026-07-04T09,ISNE,ISO New England,OTH,Other,664
+2026-07-04T09,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-04T09,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-04T09,ISNE,ISO New England,SUN,Solar,13
+2026-07-04T09,ISNE,ISO New England,WAT,Hydro,673
+2026-07-04T09,ISNE,ISO New England,WND,Wind,808
+2026-07-04T10,ISNE,ISO New England,BAT,Battery storage,16
+2026-07-04T10,ISNE,ISO New England,NG,Natural Gas,9544
+2026-07-04T10,ISNE,ISO New England,NUC,Nuclear,3589
+2026-07-04T10,ISNE,ISO New England,OIL,Petroleum,24
+2026-07-04T10,ISNE,ISO New England,OTH,Other,663
+2026-07-04T10,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-04T10,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-04T10,ISNE,ISO New England,SUN,Solar,21
+2026-07-04T10,ISNE,ISO New England,WAT,Hydro,675
+2026-07-04T10,ISNE,ISO New England,WND,Wind,789
+2026-07-04T11,ISNE,ISO New England,BAT,Battery storage,8
+2026-07-04T11,ISNE,ISO New England,NG,Natural Gas,9679
+2026-07-04T11,ISNE,ISO New England,NUC,Nuclear,3587
+2026-07-04T11,ISNE,ISO New England,OIL,Petroleum,24
+2026-07-04T11,ISNE,ISO New England,OTH,Other,668
+2026-07-04T11,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-04T11,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-04T11,ISNE,ISO New England,SUN,Solar,112
+2026-07-04T11,ISNE,ISO New England,WAT,Hydro,668
+2026-07-04T11,ISNE,ISO New England,WND,Wind,704
+2026-07-04T12,ISNE,ISO New England,BAT,Battery storage,8
+2026-07-04T12,ISNE,ISO New England,NG,Natural Gas,9477
+2026-07-04T12,ISNE,ISO New England,NUC,Nuclear,3578
+2026-07-04T12,ISNE,ISO New England,OIL,Petroleum,24
+2026-07-04T12,ISNE,ISO New England,OTH,Other,657
+2026-07-04T12,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-04T12,ISNE,ISO New England,SNB,Solar with integrated battery storage,3
+2026-07-04T12,ISNE,ISO New England,SUN,Solar,314
+2026-07-04T12,ISNE,ISO New England,WAT,Hydro,651
+2026-07-04T12,ISNE,ISO New England,WND,Wind,537
+2026-07-04T13,ISNE,ISO New England,BAT,Battery storage,9
+2026-07-04T13,ISNE,ISO New England,NG,Natural Gas,9633
+2026-07-04T13,ISNE,ISO New England,NUC,Nuclear,3587
+2026-07-04T13,ISNE,ISO New England,OIL,Petroleum,24
+2026-07-04T13,ISNE,ISO New England,OTH,Other,658
+2026-07-04T13,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-04T13,ISNE,ISO New England,SNB,Solar with integrated battery storage,8
+2026-07-04T13,ISNE,ISO New England,SUN,Solar,602
+2026-07-04T13,ISNE,ISO New England,WAT,Hydro,650
+2026-07-04T13,ISNE,ISO New England,WND,Wind,472
+2026-07-04T14,ISNE,ISO New England,BAT,Battery storage,8
+2026-07-04T14,ISNE,ISO New England,NG,Natural Gas,9658
+2026-07-04T14,ISNE,ISO New England,NUC,Nuclear,3582
+2026-07-04T14,ISNE,ISO New England,OIL,Petroleum,24
+2026-07-04T14,ISNE,ISO New England,OTH,Other,657
+2026-07-04T14,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-04T14,ISNE,ISO New England,SNB,Solar with integrated battery storage,11
+2026-07-04T14,ISNE,ISO New England,SUN,Solar,785
+2026-07-04T14,ISNE,ISO New England,WAT,Hydro,655
+2026-07-04T14,ISNE,ISO New England,WND,Wind,522
+2026-07-04T15,ISNE,ISO New England,BAT,Battery storage,18
+2026-07-04T15,ISNE,ISO New England,NG,Natural Gas,10172
+2026-07-04T15,ISNE,ISO New England,NUC,Nuclear,3572
+2026-07-04T15,ISNE,ISO New England,OIL,Petroleum,24
+2026-07-04T15,ISNE,ISO New England,OTH,Other,651
+2026-07-04T15,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-04T15,ISNE,ISO New England,SNB,Solar with integrated battery storage,13
+2026-07-04T15,ISNE,ISO New England,SUN,Solar,850
+2026-07-04T15,ISNE,ISO New England,WAT,Hydro,682
+2026-07-04T15,ISNE,ISO New England,WND,Wind,680
+2026-07-04T16,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-04T16,ISNE,ISO New England,NG,Natural Gas,10734
+2026-07-04T16,ISNE,ISO New England,NUC,Nuclear,3553
+2026-07-04T16,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-04T16,ISNE,ISO New England,OTH,Other,641
+2026-07-04T16,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-04T16,ISNE,ISO New England,SNB,Solar with integrated battery storage,13
+2026-07-04T16,ISNE,ISO New England,SUN,Solar,804
+2026-07-04T16,ISNE,ISO New England,WAT,Hydro,672
+2026-07-04T16,ISNE,ISO New England,WND,Wind,859
+2026-07-04T17,ISNE,ISO New England,BAT,Battery storage,3
+2026-07-04T17,ISNE,ISO New England,NG,Natural Gas,10952
+2026-07-04T17,ISNE,ISO New England,NUC,Nuclear,3547
+2026-07-04T17,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-04T17,ISNE,ISO New England,OTH,Other,641
+2026-07-04T17,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-04T17,ISNE,ISO New England,SNB,Solar with integrated battery storage,11
+2026-07-04T17,ISNE,ISO New England,SUN,Solar,794
+2026-07-04T17,ISNE,ISO New England,WAT,Hydro,667
+2026-07-04T17,ISNE,ISO New England,WND,Wind,993
+2026-07-04T18,ISNE,ISO New England,BAT,Battery storage,10
+2026-07-04T18,ISNE,ISO New England,NG,Natural Gas,11178
+2026-07-04T18,ISNE,ISO New England,NUC,Nuclear,3541
+2026-07-04T18,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-04T18,ISNE,ISO New England,OTH,Other,622
+2026-07-04T18,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-04T18,ISNE,ISO New England,SNB,Solar with integrated battery storage,13
+2026-07-04T18,ISNE,ISO New England,SUN,Solar,881
+2026-07-04T18,ISNE,ISO New England,WAT,Hydro,633
+2026-07-04T18,ISNE,ISO New England,WND,Wind,1011
+2026-07-04T19,ISNE,ISO New England,BAT,Battery storage,6
+2026-07-04T19,ISNE,ISO New England,NG,Natural Gas,10872
+2026-07-04T19,ISNE,ISO New England,NUC,Nuclear,3538
+2026-07-04T19,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-04T19,ISNE,ISO New England,OTH,Other,595
+2026-07-04T19,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-04T19,ISNE,ISO New England,SNB,Solar with integrated battery storage,11
+2026-07-04T19,ISNE,ISO New England,SUN,Solar,809
+2026-07-04T19,ISNE,ISO New England,WAT,Hydro,631
+2026-07-04T19,ISNE,ISO New England,WND,Wind,1101
+2026-07-04T20,ISNE,ISO New England,BAT,Battery storage,5
+2026-07-04T20,ISNE,ISO New England,NG,Natural Gas,10638
+2026-07-04T20,ISNE,ISO New England,NUC,Nuclear,3546
+2026-07-04T20,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-04T20,ISNE,ISO New England,OTH,Other,573
+2026-07-04T20,ISNE,ISO New England,PS,Pumped storage,14
+2026-07-04T20,ISNE,ISO New England,SNB,Solar with integrated battery storage,10
+2026-07-04T20,ISNE,ISO New England,SUN,Solar,746
+2026-07-04T20,ISNE,ISO New England,WAT,Hydro,627
+2026-07-04T20,ISNE,ISO New England,WND,Wind,1115
+2026-07-04T21,ISNE,ISO New England,BAT,Battery storage,34
+2026-07-04T21,ISNE,ISO New England,NG,Natural Gas,11070
+2026-07-04T21,ISNE,ISO New England,NUC,Nuclear,3540
+2026-07-04T21,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-04T21,ISNE,ISO New England,OTH,Other,563
+2026-07-04T21,ISNE,ISO New England,PS,Pumped storage,350
+2026-07-04T21,ISNE,ISO New England,SNB,Solar with integrated battery storage,7
+2026-07-04T21,ISNE,ISO New England,SUN,Solar,635
+2026-07-04T21,ISNE,ISO New England,WAT,Hydro,622
+2026-07-04T21,ISNE,ISO New England,WND,Wind,1212
+2026-07-04T22,ISNE,ISO New England,BAT,Battery storage,56
+2026-07-04T22,ISNE,ISO New England,NG,Natural Gas,11640
+2026-07-04T22,ISNE,ISO New England,NUC,Nuclear,3539
+2026-07-04T22,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-04T22,ISNE,ISO New England,OTH,Other,553
+2026-07-04T22,ISNE,ISO New England,PS,Pumped storage,664
+2026-07-04T22,ISNE,ISO New England,SNB,Solar with integrated battery storage,6
+2026-07-04T22,ISNE,ISO New England,SUN,Solar,421
+2026-07-04T22,ISNE,ISO New England,WAT,Hydro,663
+2026-07-04T22,ISNE,ISO New England,WND,Wind,1113
+2026-07-04T23,ISNE,ISO New England,BAT,Battery storage,59
+2026-07-04T23,ISNE,ISO New England,NG,Natural Gas,12208
+2026-07-04T23,ISNE,ISO New England,NUC,Nuclear,3526
+2026-07-04T23,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-04T23,ISNE,ISO New England,OTH,Other,559
+2026-07-04T23,ISNE,ISO New England,PS,Pumped storage,741
+2026-07-04T23,ISNE,ISO New England,SNB,Solar with integrated battery storage,3
+2026-07-04T23,ISNE,ISO New England,SUN,Solar,218
+2026-07-04T23,ISNE,ISO New England,WAT,Hydro,805
+2026-07-04T23,ISNE,ISO New England,WND,Wind,1033
+2026-07-05T00,ISNE,ISO New England,BAT,Battery storage,18
+2026-07-05T00,ISNE,ISO New England,NG,Natural Gas,12496
+2026-07-05T00,ISNE,ISO New England,NUC,Nuclear,3520
+2026-07-05T00,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-05T00,ISNE,ISO New England,OTH,Other,563
+2026-07-05T00,ISNE,ISO New England,PS,Pumped storage,787
+2026-07-05T00,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-05T00,ISNE,ISO New England,SUN,Solar,71
+2026-07-05T00,ISNE,ISO New England,WAT,Hydro,850
+2026-07-05T00,ISNE,ISO New England,WND,Wind,839
+2026-07-05T01,ISNE,ISO New England,BAT,Battery storage,14
+2026-07-05T01,ISNE,ISO New England,NG,Natural Gas,11988
+2026-07-05T01,ISNE,ISO New England,NUC,Nuclear,3526
+2026-07-05T01,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-05T01,ISNE,ISO New England,OTH,Other,572
+2026-07-05T01,ISNE,ISO New England,PS,Pumped storage,341
+2026-07-05T01,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-05T01,ISNE,ISO New England,SUN,Solar,18
+2026-07-05T01,ISNE,ISO New England,WAT,Hydro,739
+2026-07-05T01,ISNE,ISO New England,WND,Wind,728
+2026-07-05T02,ISNE,ISO New England,BAT,Battery storage,7
+2026-07-05T02,ISNE,ISO New England,NG,Natural Gas,11515
+2026-07-05T02,ISNE,ISO New England,NUC,Nuclear,3482
+2026-07-05T02,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-05T02,ISNE,ISO New England,OTH,Other,567
+2026-07-05T02,ISNE,ISO New England,PS,Pumped storage,336
+2026-07-05T02,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-05T02,ISNE,ISO New England,SUN,Solar,12
+2026-07-05T02,ISNE,ISO New England,WAT,Hydro,679
+2026-07-05T02,ISNE,ISO New England,WND,Wind,604
+2026-07-05T03,ISNE,ISO New England,BAT,Battery storage,5
+2026-07-05T03,ISNE,ISO New England,NG,Natural Gas,11561
+2026-07-05T03,ISNE,ISO New England,NUC,Nuclear,3492
+2026-07-05T03,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-05T03,ISNE,ISO New England,OTH,Other,585
+2026-07-05T03,ISNE,ISO New England,PS,Pumped storage,337
+2026-07-05T03,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-05T03,ISNE,ISO New England,SUN,Solar,13
+2026-07-05T03,ISNE,ISO New England,WAT,Hydro,617
+2026-07-05T03,ISNE,ISO New England,WND,Wind,498
+2026-07-05T04,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-05T04,ISNE,ISO New England,NG,Natural Gas,10470
+2026-07-05T04,ISNE,ISO New England,NUC,Nuclear,3479
+2026-07-05T04,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-05T04,ISNE,ISO New England,OTH,Other,590
+2026-07-05T04,ISNE,ISO New England,PS,Pumped storage,336
+2026-07-05T04,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-05T04,ISNE,ISO New England,SUN,Solar,12
+2026-07-05T04,ISNE,ISO New England,WAT,Hydro,602
+2026-07-05T04,ISNE,ISO New England,WND,Wind,457
+2026-07-05T05,ISNE,ISO New England,BAT,Battery storage,12
+2026-07-05T05,ISNE,ISO New England,NG,Natural Gas,10001
+2026-07-05T05,ISNE,ISO New England,NUC,Nuclear,3591
+2026-07-05T05,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-05T05,ISNE,ISO New England,OTH,Other,601
+2026-07-05T05,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-05T05,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-05T05,ISNE,ISO New England,SUN,Solar,13
+2026-07-05T05,ISNE,ISO New England,WAT,Hydro,581
+2026-07-05T05,ISNE,ISO New England,WND,Wind,396
+2026-07-05T06,ISNE,ISO New England,BAT,Battery storage,13
+2026-07-05T06,ISNE,ISO New England,NG,Natural Gas,9258
+2026-07-05T06,ISNE,ISO New England,NUC,Nuclear,3599
+2026-07-05T06,ISNE,ISO New England,OIL,Petroleum,247
+2026-07-05T06,ISNE,ISO New England,OTH,Other,600
+2026-07-05T06,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-05T06,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-05T06,ISNE,ISO New England,SUN,Solar,13
+2026-07-05T06,ISNE,ISO New England,WAT,Hydro,568
+2026-07-05T06,ISNE,ISO New England,WND,Wind,257
+2026-07-05T07,ISNE,ISO New England,BAT,Battery storage,8
+2026-07-05T07,ISNE,ISO New England,NG,Natural Gas,8879
+2026-07-05T07,ISNE,ISO New England,NUC,Nuclear,3618
+2026-07-05T07,ISNE,ISO New England,OIL,Petroleum,149
+2026-07-05T07,ISNE,ISO New England,OTH,Other,625
+2026-07-05T07,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-05T07,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-05T07,ISNE,ISO New England,SUN,Solar,13
+2026-07-05T07,ISNE,ISO New England,WAT,Hydro,566
+2026-07-05T07,ISNE,ISO New England,WND,Wind,251
+2026-07-05T08,ISNE,ISO New England,BAT,Battery storage,2
+2026-07-05T08,ISNE,ISO New England,NG,Natural Gas,8703
+2026-07-05T08,ISNE,ISO New England,NUC,Nuclear,3628
+2026-07-05T08,ISNE,ISO New England,OIL,Petroleum,82
+2026-07-05T08,ISNE,ISO New England,OTH,Other,607
+2026-07-05T08,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-05T08,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-05T08,ISNE,ISO New England,SUN,Solar,13
+2026-07-05T08,ISNE,ISO New England,WAT,Hydro,565
+2026-07-05T08,ISNE,ISO New England,WND,Wind,189
+2026-07-05T09,ISNE,ISO New England,BAT,Battery storage,3
+2026-07-05T09,ISNE,ISO New England,NG,Natural Gas,8639
+2026-07-05T09,ISNE,ISO New England,NUC,Nuclear,3630
+2026-07-05T09,ISNE,ISO New England,OIL,Petroleum,24
+2026-07-05T09,ISNE,ISO New England,OTH,Other,619
+2026-07-05T09,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-05T09,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-05T09,ISNE,ISO New England,SUN,Solar,13
+2026-07-05T09,ISNE,ISO New England,WAT,Hydro,565
+2026-07-05T09,ISNE,ISO New England,WND,Wind,326
+2026-07-05T10,ISNE,ISO New England,BAT,Battery storage,3
+2026-07-05T10,ISNE,ISO New England,NG,Natural Gas,8298
+2026-07-05T10,ISNE,ISO New England,NUC,Nuclear,3621
+2026-07-05T10,ISNE,ISO New England,OIL,Petroleum,24
+2026-07-05T10,ISNE,ISO New England,OTH,Other,619
+2026-07-05T10,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-05T10,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-05T10,ISNE,ISO New England,SUN,Solar,23
+2026-07-05T10,ISNE,ISO New England,WAT,Hydro,565
+2026-07-05T10,ISNE,ISO New England,WND,Wind,271
+2026-07-05T11,ISNE,ISO New England,BAT,Battery storage,5
+2026-07-05T11,ISNE,ISO New England,NG,Natural Gas,7541
+2026-07-05T11,ISNE,ISO New England,NUC,Nuclear,3637
+2026-07-05T11,ISNE,ISO New England,OIL,Petroleum,24
+2026-07-05T11,ISNE,ISO New England,OTH,Other,600
+2026-07-05T11,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-05T11,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-05T11,ISNE,ISO New England,SUN,Solar,107
+2026-07-05T11,ISNE,ISO New England,WAT,Hydro,567
+2026-07-05T11,ISNE,ISO New England,WND,Wind,354
+2026-07-05T12,ISNE,ISO New England,BAT,Battery storage,2
+2026-07-05T12,ISNE,ISO New England,NG,Natural Gas,7205
+2026-07-05T12,ISNE,ISO New England,NUC,Nuclear,3666
+2026-07-05T12,ISNE,ISO New England,OIL,Petroleum,24
+2026-07-05T12,ISNE,ISO New England,OTH,Other,586
+2026-07-05T12,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-05T12,ISNE,ISO New England,SNB,Solar with integrated battery storage,3
+2026-07-05T12,ISNE,ISO New England,SUN,Solar,245
+2026-07-05T12,ISNE,ISO New England,WAT,Hydro,571
+2026-07-05T12,ISNE,ISO New England,WND,Wind,257
+2026-07-05T13,ISNE,ISO New England,BAT,Battery storage,2
+2026-07-05T13,ISNE,ISO New England,NG,Natural Gas,7356
+2026-07-05T13,ISNE,ISO New England,NUC,Nuclear,3657
+2026-07-05T13,ISNE,ISO New England,OIL,Petroleum,24
+2026-07-05T13,ISNE,ISO New England,OTH,Other,581
+2026-07-05T13,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-05T13,ISNE,ISO New England,SNB,Solar with integrated battery storage,4
+2026-07-05T13,ISNE,ISO New England,SUN,Solar,390
+2026-07-05T13,ISNE,ISO New England,WAT,Hydro,570
+2026-07-05T13,ISNE,ISO New England,WND,Wind,94
+2026-07-05T14,ISNE,ISO New England,BAT,Battery storage,9
+2026-07-05T14,ISNE,ISO New England,NG,Natural Gas,6974
+2026-07-05T14,ISNE,ISO New England,NUC,Nuclear,3656
+2026-07-05T14,ISNE,ISO New England,OIL,Petroleum,24
+2026-07-05T14,ISNE,ISO New England,OTH,Other,593
+2026-07-05T14,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-05T14,ISNE,ISO New England,SNB,Solar with integrated battery storage,7
+2026-07-05T14,ISNE,ISO New England,SUN,Solar,598
+2026-07-05T14,ISNE,ISO New England,WAT,Hydro,574
+2026-07-05T14,ISNE,ISO New England,WND,Wind,68
+2026-07-05T15,ISNE,ISO New England,BAT,Battery storage,16
+2026-07-05T15,ISNE,ISO New England,NG,Natural Gas,7129
+2026-07-05T15,ISNE,ISO New England,NUC,Nuclear,3669
+2026-07-05T15,ISNE,ISO New England,OIL,Petroleum,24
+2026-07-05T15,ISNE,ISO New England,OTH,Other,578
+2026-07-05T15,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-05T15,ISNE,ISO New England,SNB,Solar with integrated battery storage,11
+2026-07-05T15,ISNE,ISO New England,SUN,Solar,817
+2026-07-05T15,ISNE,ISO New England,WAT,Hydro,589
+2026-07-05T15,ISNE,ISO New England,WND,Wind,75
+2026-07-05T16,ISNE,ISO New England,BAT,Battery storage,8
+2026-07-05T16,ISNE,ISO New England,NG,Natural Gas,7848
+2026-07-05T16,ISNE,ISO New England,NUC,Nuclear,3648
+2026-07-05T16,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-05T16,ISNE,ISO New England,OTH,Other,570
+2026-07-05T16,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-05T16,ISNE,ISO New England,SNB,Solar with integrated battery storage,12
+2026-07-05T16,ISNE,ISO New England,SUN,Solar,841
+2026-07-05T16,ISNE,ISO New England,WAT,Hydro,588
+2026-07-05T16,ISNE,ISO New England,WND,Wind,91
+2026-07-05T17,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-05T17,ISNE,ISO New England,NG,Natural Gas,8541
+2026-07-05T17,ISNE,ISO New England,NUC,Nuclear,3621
+2026-07-05T17,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-05T17,ISNE,ISO New England,OTH,Other,568
+2026-07-05T17,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-05T17,ISNE,ISO New England,SNB,Solar with integrated battery storage,14
+2026-07-05T17,ISNE,ISO New England,SUN,Solar,811
+2026-07-05T17,ISNE,ISO New England,WAT,Hydro,593
+2026-07-05T17,ISNE,ISO New England,WND,Wind,127
+2026-07-05T18,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-05T18,ISNE,ISO New England,NG,Natural Gas,8971
+2026-07-05T18,ISNE,ISO New England,NUC,Nuclear,3614
+2026-07-05T18,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-05T18,ISNE,ISO New England,OTH,Other,566
+2026-07-05T18,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-05T18,ISNE,ISO New England,SNB,Solar with integrated battery storage,13
+2026-07-05T18,ISNE,ISO New England,SUN,Solar,848
+2026-07-05T18,ISNE,ISO New England,WAT,Hydro,573
+2026-07-05T18,ISNE,ISO New England,WND,Wind,145
+2026-07-05T19,ISNE,ISO New England,BAT,Battery storage,7
+2026-07-05T19,ISNE,ISO New England,NG,Natural Gas,10235
+2026-07-05T19,ISNE,ISO New England,NUC,Nuclear,3616
+2026-07-05T19,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-05T19,ISNE,ISO New England,OTH,Other,571
+2026-07-05T19,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-05T19,ISNE,ISO New England,SNB,Solar with integrated battery storage,11
+2026-07-05T19,ISNE,ISO New England,SUN,Solar,755
+2026-07-05T19,ISNE,ISO New England,WAT,Hydro,575
+2026-07-05T19,ISNE,ISO New England,WND,Wind,140
+2026-07-05T20,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-05T20,ISNE,ISO New England,NG,Natural Gas,10533
+2026-07-05T20,ISNE,ISO New England,NUC,Nuclear,3569
+2026-07-05T20,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-05T20,ISNE,ISO New England,OTH,Other,563
+2026-07-05T20,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-05T20,ISNE,ISO New England,SNB,Solar with integrated battery storage,10
+2026-07-05T20,ISNE,ISO New England,SUN,Solar,662
+2026-07-05T20,ISNE,ISO New England,WAT,Hydro,555
+2026-07-05T20,ISNE,ISO New England,WND,Wind,116
+2026-07-05T21,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-05T21,ISNE,ISO New England,NG,Natural Gas,11293
+2026-07-05T21,ISNE,ISO New England,NUC,Nuclear,3557
+2026-07-05T21,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-05T21,ISNE,ISO New England,OTH,Other,570
+2026-07-05T21,ISNE,ISO New England,PS,Pumped storage,365
+2026-07-05T21,ISNE,ISO New England,SNB,Solar with integrated battery storage,9
+2026-07-05T21,ISNE,ISO New England,SUN,Solar,526
+2026-07-05T21,ISNE,ISO New England,WAT,Hydro,556
+2026-07-05T21,ISNE,ISO New England,WND,Wind,139
+2026-07-05T22,ISNE,ISO New England,BAT,Battery storage,9
+2026-07-05T22,ISNE,ISO New England,NG,Natural Gas,11160
+2026-07-05T22,ISNE,ISO New England,NUC,Nuclear,3546
+2026-07-05T22,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-05T22,ISNE,ISO New England,OTH,Other,589
+2026-07-05T22,ISNE,ISO New England,PS,Pumped storage,702
+2026-07-05T22,ISNE,ISO New England,SNB,Solar with integrated battery storage,5
+2026-07-05T22,ISNE,ISO New England,SUN,Solar,402
+2026-07-05T22,ISNE,ISO New England,WAT,Hydro,562
+2026-07-05T22,ISNE,ISO New England,WND,Wind,127
+2026-07-05T23,ISNE,ISO New England,BAT,Battery storage,17
+2026-07-05T23,ISNE,ISO New England,NG,Natural Gas,11627
+2026-07-05T23,ISNE,ISO New England,NUC,Nuclear,3552
+2026-07-05T23,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-05T23,ISNE,ISO New England,OTH,Other,598
+2026-07-05T23,ISNE,ISO New England,PS,Pumped storage,924
+2026-07-05T23,ISNE,ISO New England,SNB,Solar with integrated battery storage,3
+2026-07-05T23,ISNE,ISO New England,SUN,Solar,200
+2026-07-05T23,ISNE,ISO New England,WAT,Hydro,757
+2026-07-05T23,ISNE,ISO New England,WND,Wind,110
+2026-07-06T00,ISNE,ISO New England,BAT,Battery storage,14
+2026-07-06T00,ISNE,ISO New England,NG,Natural Gas,11740
+2026-07-06T00,ISNE,ISO New England,NUC,Nuclear,3544
+2026-07-06T00,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-06T00,ISNE,ISO New England,OTH,Other,603
+2026-07-06T00,ISNE,ISO New England,PS,Pumped storage,842
+2026-07-06T00,ISNE,ISO New England,SNB,Solar with integrated battery storage,2
+2026-07-06T00,ISNE,ISO New England,SUN,Solar,66
+2026-07-06T00,ISNE,ISO New England,WAT,Hydro,737
+2026-07-06T00,ISNE,ISO New England,WND,Wind,149
+2026-07-06T01,ISNE,ISO New England,BAT,Battery storage,11
+2026-07-06T01,ISNE,ISO New England,NG,Natural Gas,11947
+2026-07-06T01,ISNE,ISO New England,NUC,Nuclear,3551
+2026-07-06T01,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-06T01,ISNE,ISO New England,OTH,Other,618
+2026-07-06T01,ISNE,ISO New England,PS,Pumped storage,475
+2026-07-06T01,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-06T01,ISNE,ISO New England,SUN,Solar,16
+2026-07-06T01,ISNE,ISO New England,WAT,Hydro,674
+2026-07-06T01,ISNE,ISO New England,WND,Wind,194
+2026-07-06T02,ISNE,ISO New England,BAT,Battery storage,14
+2026-07-06T02,ISNE,ISO New England,NG,Natural Gas,11674
+2026-07-06T02,ISNE,ISO New England,NUC,Nuclear,3547
+2026-07-06T02,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-06T02,ISNE,ISO New England,OTH,Other,616
+2026-07-06T02,ISNE,ISO New England,PS,Pumped storage,337
+2026-07-06T02,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-06T02,ISNE,ISO New England,SUN,Solar,12
+2026-07-06T02,ISNE,ISO New England,WAT,Hydro,667
+2026-07-06T02,ISNE,ISO New England,WND,Wind,284
+2026-07-06T03,ISNE,ISO New England,BAT,Battery storage,8
+2026-07-06T03,ISNE,ISO New England,NG,Natural Gas,10718
+2026-07-06T03,ISNE,ISO New England,NUC,Nuclear,3541
+2026-07-06T03,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-06T03,ISNE,ISO New England,OTH,Other,607
+2026-07-06T03,ISNE,ISO New England,PS,Pumped storage,138
+2026-07-06T03,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-06T03,ISNE,ISO New England,SUN,Solar,12
+2026-07-06T03,ISNE,ISO New England,WAT,Hydro,553
+2026-07-06T03,ISNE,ISO New England,WND,Wind,373
+2026-07-06T04,ISNE,ISO New England,BAT,Battery storage,9
+2026-07-06T04,ISNE,ISO New England,NG,Natural Gas,9452
+2026-07-06T04,ISNE,ISO New England,NUC,Nuclear,3555
+2026-07-06T04,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-06T04,ISNE,ISO New England,OTH,Other,574
+2026-07-06T04,ISNE,ISO New England,PS,Pumped storage,138
+2026-07-06T04,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-06T04,ISNE,ISO New England,SUN,Solar,12
+2026-07-06T04,ISNE,ISO New England,WAT,Hydro,534
+2026-07-06T04,ISNE,ISO New England,WND,Wind,584
+2026-07-06T05,ISNE,ISO New England,BAT,Battery storage,17
+2026-07-06T05,ISNE,ISO New England,NG,Natural Gas,7767
+2026-07-06T05,ISNE,ISO New England,NUC,Nuclear,3626
+2026-07-06T05,ISNE,ISO New England,OTH,Other,581
+2026-07-06T05,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-06T05,ISNE,ISO New England,SNB,Solar with integrated battery storage,2
+2026-07-06T05,ISNE,ISO New England,SUN,Solar,12
+2026-07-06T05,ISNE,ISO New England,WAT,Hydro,525
+2026-07-06T05,ISNE,ISO New England,WND,Wind,643
+2026-07-06T06,ISNE,ISO New England,BAT,Battery storage,24
+2026-07-06T06,ISNE,ISO New England,NG,Natural Gas,7697
+2026-07-06T06,ISNE,ISO New England,NUC,Nuclear,3640
+2026-07-06T06,ISNE,ISO New England,OTH,Other,590
+2026-07-06T06,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-06T06,ISNE,ISO New England,SNB,Solar with integrated battery storage,2
+2026-07-06T06,ISNE,ISO New England,SUN,Solar,12
+2026-07-06T06,ISNE,ISO New England,WAT,Hydro,521
+2026-07-06T06,ISNE,ISO New England,WND,Wind,548
+2026-07-06T07,ISNE,ISO New England,BAT,Battery storage,3
+2026-07-06T07,ISNE,ISO New England,NG,Natural Gas,7410
+2026-07-06T07,ISNE,ISO New England,NUC,Nuclear,3646
+2026-07-06T07,ISNE,ISO New England,OTH,Other,592
+2026-07-06T07,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-06T07,ISNE,ISO New England,SNB,Solar with integrated battery storage,2
+2026-07-06T07,ISNE,ISO New England,SUN,Solar,12
+2026-07-06T07,ISNE,ISO New England,WAT,Hydro,516
+2026-07-06T07,ISNE,ISO New England,WND,Wind,432
+2026-07-06T08,ISNE,ISO New England,BAT,Battery storage,2
+2026-07-06T08,ISNE,ISO New England,NG,Natural Gas,6918
+2026-07-06T08,ISNE,ISO New England,NUC,Nuclear,3643
+2026-07-06T08,ISNE,ISO New England,OTH,Other,581
+2026-07-06T08,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-06T08,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-06T08,ISNE,ISO New England,SUN,Solar,12
+2026-07-06T08,ISNE,ISO New England,WAT,Hydro,514
+2026-07-06T08,ISNE,ISO New England,WND,Wind,417
+2026-07-06T09,ISNE,ISO New England,BAT,Battery storage,6
+2026-07-06T09,ISNE,ISO New England,NG,Natural Gas,6757
+2026-07-06T09,ISNE,ISO New England,NUC,Nuclear,3691
+2026-07-06T09,ISNE,ISO New England,OTH,Other,587
+2026-07-06T09,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-06T09,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-06T09,ISNE,ISO New England,SUN,Solar,12
+2026-07-06T09,ISNE,ISO New England,WAT,Hydro,522
+2026-07-06T09,ISNE,ISO New England,WND,Wind,444
+2026-07-06T10,ISNE,ISO New England,BAT,Battery storage,6
+2026-07-06T10,ISNE,ISO New England,NG,Natural Gas,7146
+2026-07-06T10,ISNE,ISO New England,NUC,Nuclear,3679
+2026-07-06T10,ISNE,ISO New England,OTH,Other,585
+2026-07-06T10,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-06T10,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-06T10,ISNE,ISO New England,SUN,Solar,22
+2026-07-06T10,ISNE,ISO New England,WAT,Hydro,520
+2026-07-06T10,ISNE,ISO New England,WND,Wind,450
+2026-07-06T11,ISNE,ISO New England,BAT,Battery storage,9
+2026-07-06T11,ISNE,ISO New England,NG,Natural Gas,7691
+2026-07-06T11,ISNE,ISO New England,NUC,Nuclear,3653
+2026-07-06T11,ISNE,ISO New England,OTH,Other,586
+2026-07-06T11,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-06T11,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-06T11,ISNE,ISO New England,SUN,Solar,89
+2026-07-06T11,ISNE,ISO New England,WAT,Hydro,511
+2026-07-06T11,ISNE,ISO New England,WND,Wind,440
+2026-07-06T12,ISNE,ISO New England,BAT,Battery storage,5
+2026-07-06T12,ISNE,ISO New England,NG,Natural Gas,8055
+2026-07-06T12,ISNE,ISO New England,NUC,Nuclear,3642
+2026-07-06T12,ISNE,ISO New England,OTH,Other,579
+2026-07-06T12,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-06T12,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-06T12,ISNE,ISO New England,SUN,Solar,196
+2026-07-06T12,ISNE,ISO New England,WAT,Hydro,508
+2026-07-06T12,ISNE,ISO New England,WND,Wind,430
+2026-07-06T13,ISNE,ISO New England,BAT,Battery storage,8
+2026-07-06T13,ISNE,ISO New England,NG,Natural Gas,8309
+2026-07-06T13,ISNE,ISO New England,NUC,Nuclear,3639
+2026-07-06T13,ISNE,ISO New England,OTH,Other,580
+2026-07-06T13,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-06T13,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-06T13,ISNE,ISO New England,SUN,Solar,300
+2026-07-06T13,ISNE,ISO New England,WAT,Hydro,507
+2026-07-06T13,ISNE,ISO New England,WND,Wind,398
+2026-07-06T14,ISNE,ISO New England,BAT,Battery storage,17
+2026-07-06T14,ISNE,ISO New England,NG,Natural Gas,8589
+2026-07-06T14,ISNE,ISO New England,NUC,Nuclear,3622
+2026-07-06T14,ISNE,ISO New England,OTH,Other,566
+2026-07-06T14,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-06T14,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-06T14,ISNE,ISO New England,SUN,Solar,384
+2026-07-06T14,ISNE,ISO New England,WAT,Hydro,502
+2026-07-06T14,ISNE,ISO New England,WND,Wind,387
+2026-07-06T15,ISNE,ISO New England,BAT,Battery storage,10
+2026-07-06T15,ISNE,ISO New England,NG,Natural Gas,8818
+2026-07-06T15,ISNE,ISO New England,NUC,Nuclear,3623
+2026-07-06T15,ISNE,ISO New England,OTH,Other,572
+2026-07-06T15,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-06T15,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-06T15,ISNE,ISO New England,SUN,Solar,407
+2026-07-06T15,ISNE,ISO New England,WAT,Hydro,547
+2026-07-06T15,ISNE,ISO New England,WND,Wind,367
+2026-07-06T16,ISNE,ISO New England,BAT,Battery storage,9
+2026-07-06T16,ISNE,ISO New England,NG,Natural Gas,8743
+2026-07-06T16,ISNE,ISO New England,NUC,Nuclear,3620
+2026-07-06T16,ISNE,ISO New England,OTH,Other,568
+2026-07-06T16,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-06T16,ISNE,ISO New England,SNB,Solar with integrated battery storage,2
+2026-07-06T16,ISNE,ISO New England,SUN,Solar,462
+2026-07-06T16,ISNE,ISO New England,WAT,Hydro,551
+2026-07-06T16,ISNE,ISO New England,WND,Wind,359
+2026-07-06T17,ISNE,ISO New England,BAT,Battery storage,5
+2026-07-06T17,ISNE,ISO New England,NG,Natural Gas,9048
+2026-07-06T17,ISNE,ISO New England,NUC,Nuclear,3618
+2026-07-06T17,ISNE,ISO New England,OTH,Other,562
+2026-07-06T17,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-06T17,ISNE,ISO New England,SNB,Solar with integrated battery storage,2
+2026-07-06T17,ISNE,ISO New England,SUN,Solar,480
+2026-07-06T17,ISNE,ISO New England,WAT,Hydro,563
+2026-07-06T17,ISNE,ISO New England,WND,Wind,357
+2026-07-06T18,ISNE,ISO New England,BAT,Battery storage,2
+2026-07-06T18,ISNE,ISO New England,NG,Natural Gas,9783
+2026-07-06T18,ISNE,ISO New England,NUC,Nuclear,3600
+2026-07-06T18,ISNE,ISO New England,OTH,Other,558
+2026-07-06T18,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-06T18,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-06T18,ISNE,ISO New England,SUN,Solar,439
+2026-07-06T18,ISNE,ISO New England,WAT,Hydro,542
+2026-07-06T18,ISNE,ISO New England,WND,Wind,349
+2026-07-06T19,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-06T19,ISNE,ISO New England,NG,Natural Gas,9708
+2026-07-06T19,ISNE,ISO New England,NUC,Nuclear,3598
+2026-07-06T19,ISNE,ISO New England,OTH,Other,567
+2026-07-06T19,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-06T19,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-06T19,ISNE,ISO New England,SUN,Solar,435
+2026-07-06T19,ISNE,ISO New England,WAT,Hydro,537
+2026-07-06T19,ISNE,ISO New England,WND,Wind,376
+2026-07-06T20,ISNE,ISO New England,BAT,Battery storage,5
+2026-07-06T20,ISNE,ISO New England,NG,Natural Gas,9676
+2026-07-06T20,ISNE,ISO New England,NUC,Nuclear,3590
+2026-07-06T20,ISNE,ISO New England,OTH,Other,558
+2026-07-06T20,ISNE,ISO New England,PS,Pumped storage,18
+2026-07-06T20,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-06T20,ISNE,ISO New England,SUN,Solar,400
+2026-07-06T20,ISNE,ISO New England,WAT,Hydro,542
+2026-07-06T20,ISNE,ISO New England,WND,Wind,420
+2026-07-06T21,ISNE,ISO New England,BAT,Battery storage,175
+2026-07-06T21,ISNE,ISO New England,NG,Natural Gas,8751
+2026-07-06T21,ISNE,ISO New England,NUC,Nuclear,3607
+2026-07-06T21,ISNE,ISO New England,OTH,Other,558
+2026-07-06T21,ISNE,ISO New England,PS,Pumped storage,635
+2026-07-06T21,ISNE,ISO New England,SNB,Solar with integrated battery storage,2
+2026-07-06T21,ISNE,ISO New England,SUN,Solar,344
+2026-07-06T21,ISNE,ISO New England,WAT,Hydro,548
+2026-07-06T21,ISNE,ISO New England,WND,Wind,449
+2026-07-06T22,ISNE,ISO New England,BAT,Battery storage,167
+2026-07-06T22,ISNE,ISO New England,NG,Natural Gas,9167
+2026-07-06T22,ISNE,ISO New England,NUC,Nuclear,3601
+2026-07-06T22,ISNE,ISO New England,OTH,Other,560
+2026-07-06T22,ISNE,ISO New England,PS,Pumped storage,711
+2026-07-06T22,ISNE,ISO New England,SNB,Solar with integrated battery storage,3
+2026-07-06T22,ISNE,ISO New England,SUN,Solar,277
+2026-07-06T22,ISNE,ISO New England,WAT,Hydro,610
+2026-07-06T22,ISNE,ISO New England,WND,Wind,471
+2026-07-06T23,ISNE,ISO New England,BAT,Battery storage,32
+2026-07-06T23,ISNE,ISO New England,NG,Natural Gas,9757
+2026-07-06T23,ISNE,ISO New England,NUC,Nuclear,3583
+2026-07-06T23,ISNE,ISO New England,OTH,Other,574
+2026-07-06T23,ISNE,ISO New England,PS,Pumped storage,681
+2026-07-06T23,ISNE,ISO New England,SNB,Solar with integrated battery storage,2
+2026-07-06T23,ISNE,ISO New England,SUN,Solar,139
+2026-07-06T23,ISNE,ISO New England,WAT,Hydro,814
+2026-07-06T23,ISNE,ISO New England,WND,Wind,466
+2026-07-07T00,ISNE,ISO New England,BAT,Battery storage,21
+2026-07-07T00,ISNE,ISO New England,NG,Natural Gas,9622
+2026-07-07T00,ISNE,ISO New England,NUC,Nuclear,3573
+2026-07-07T00,ISNE,ISO New England,OTH,Other,574
+2026-07-07T00,ISNE,ISO New England,PS,Pumped storage,661
+2026-07-07T00,ISNE,ISO New England,SNB,Solar with integrated battery storage,2
+2026-07-07T00,ISNE,ISO New England,SUN,Solar,70
+2026-07-07T00,ISNE,ISO New England,WAT,Hydro,781
+2026-07-07T00,ISNE,ISO New England,WND,Wind,502
+2026-07-07T01,ISNE,ISO New England,BAT,Battery storage,10
+2026-07-07T01,ISNE,ISO New England,NG,Natural Gas,9427
+2026-07-07T01,ISNE,ISO New England,NUC,Nuclear,3445
+2026-07-07T01,ISNE,ISO New England,OTH,Other,546
+2026-07-07T01,ISNE,ISO New England,PS,Pumped storage,638
+2026-07-07T01,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-07T01,ISNE,ISO New England,SUN,Solar,14
+2026-07-07T01,ISNE,ISO New England,WAT,Hydro,750
+2026-07-07T01,ISNE,ISO New England,WND,Wind,501
+2026-07-07T02,ISNE,ISO New England,BAT,Battery storage,3
+2026-07-07T02,ISNE,ISO New England,NG,Natural Gas,9012
+2026-07-07T02,ISNE,ISO New England,NUC,Nuclear,3429
+2026-07-07T02,ISNE,ISO New England,OTH,Other,539
+2026-07-07T02,ISNE,ISO New England,PS,Pumped storage,635
+2026-07-07T02,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-07T02,ISNE,ISO New England,SUN,Solar,11
+2026-07-07T02,ISNE,ISO New England,WAT,Hydro,505
+2026-07-07T02,ISNE,ISO New England,WND,Wind,609
+2026-07-07T03,ISNE,ISO New England,BAT,Battery storage,14
+2026-07-07T03,ISNE,ISO New England,NG,Natural Gas,7566
+2026-07-07T03,ISNE,ISO New England,NUC,Nuclear,3446
+2026-07-07T03,ISNE,ISO New England,OTH,Other,539
+2026-07-07T03,ISNE,ISO New England,PS,Pumped storage,637
+2026-07-07T03,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-07T03,ISNE,ISO New England,SUN,Solar,11
+2026-07-07T03,ISNE,ISO New England,WAT,Hydro,506
+2026-07-07T03,ISNE,ISO New England,WND,Wind,624
+2026-07-07T04,ISNE,ISO New England,BAT,Battery storage,16
+2026-07-07T04,ISNE,ISO New England,NG,Natural Gas,6414
+2026-07-07T04,ISNE,ISO New England,NUC,Nuclear,3460
+2026-07-07T04,ISNE,ISO New England,OTH,Other,540
+2026-07-07T04,ISNE,ISO New England,PS,Pumped storage,640
+2026-07-07T04,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-07T04,ISNE,ISO New England,SUN,Solar,11
+2026-07-07T04,ISNE,ISO New England,WAT,Hydro,504
+2026-07-07T04,ISNE,ISO New England,WND,Wind,592
+2026-07-07T05,ISNE,ISO New England,BAT,Battery storage,45
+2026-07-07T05,ISNE,ISO New England,NG,Natural Gas,6462
+2026-07-07T05,ISNE,ISO New England,NUC,Nuclear,3667
+2026-07-07T05,ISNE,ISO New England,OTH,Other,584
+2026-07-07T05,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-07T05,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-07T05,ISNE,ISO New England,SUN,Solar,12
+2026-07-07T05,ISNE,ISO New England,WAT,Hydro,488
+2026-07-07T05,ISNE,ISO New England,WND,Wind,577
+2026-07-07T06,ISNE,ISO New England,BAT,Battery storage,7
+2026-07-07T06,ISNE,ISO New England,NG,Natural Gas,5960
+2026-07-07T06,ISNE,ISO New England,NUC,Nuclear,3680
+2026-07-07T06,ISNE,ISO New England,OTH,Other,581
+2026-07-07T06,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-07T06,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-07T06,ISNE,ISO New England,SUN,Solar,12
+2026-07-07T06,ISNE,ISO New England,WAT,Hydro,473
+2026-07-07T06,ISNE,ISO New England,WND,Wind,547
+2026-07-07T07,ISNE,ISO New England,BAT,Battery storage,1
+2026-07-07T07,ISNE,ISO New England,NG,Natural Gas,5443
+2026-07-07T07,ISNE,ISO New England,NUC,Nuclear,3702
+2026-07-07T07,ISNE,ISO New England,OTH,Other,590
+2026-07-07T07,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-07T07,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-07T07,ISNE,ISO New England,SUN,Solar,12
+2026-07-07T07,ISNE,ISO New England,WAT,Hydro,474
+2026-07-07T07,ISNE,ISO New England,WND,Wind,532
+2026-07-07T08,ISNE,ISO New England,BAT,Battery storage,1
+2026-07-07T08,ISNE,ISO New England,NG,Natural Gas,5306
+2026-07-07T08,ISNE,ISO New England,NUC,Nuclear,3722
+2026-07-07T08,ISNE,ISO New England,OTH,Other,586
+2026-07-07T08,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-07T08,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-07T08,ISNE,ISO New England,SUN,Solar,12
+2026-07-07T08,ISNE,ISO New England,WAT,Hydro,468
+2026-07-07T08,ISNE,ISO New England,WND,Wind,502
+2026-07-07T09,ISNE,ISO New England,BAT,Battery storage,0
+2026-07-07T09,ISNE,ISO New England,NG,Natural Gas,5513
+2026-07-07T09,ISNE,ISO New England,NUC,Nuclear,3727
+2026-07-07T09,ISNE,ISO New England,OTH,Other,594
+2026-07-07T09,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-07T09,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-07T09,ISNE,ISO New England,SUN,Solar,12
+2026-07-07T09,ISNE,ISO New England,WAT,Hydro,467
+2026-07-07T09,ISNE,ISO New England,WND,Wind,482
+2026-07-07T10,ISNE,ISO New England,BAT,Battery storage,12
+2026-07-07T10,ISNE,ISO New England,NG,Natural Gas,5691
+2026-07-07T10,ISNE,ISO New England,NUC,Nuclear,3712
+2026-07-07T10,ISNE,ISO New England,OTH,Other,592
+2026-07-07T10,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-07T10,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-07T10,ISNE,ISO New England,SUN,Solar,14
+2026-07-07T10,ISNE,ISO New England,WAT,Hydro,465
+2026-07-07T10,ISNE,ISO New England,WND,Wind,485
+2026-07-07T11,ISNE,ISO New England,BAT,Battery storage,6
+2026-07-07T11,ISNE,ISO New England,NG,Natural Gas,6426
+2026-07-07T11,ISNE,ISO New England,NUC,Nuclear,3700
+2026-07-07T11,ISNE,ISO New England,OTH,Other,580
+2026-07-07T11,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-07T11,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-07T11,ISNE,ISO New England,SUN,Solar,41
+2026-07-07T11,ISNE,ISO New England,WAT,Hydro,468
+2026-07-07T11,ISNE,ISO New England,WND,Wind,465
+2026-07-07T12,ISNE,ISO New England,BAT,Battery storage,8
+2026-07-07T12,ISNE,ISO New England,NG,Natural Gas,7110
+2026-07-07T12,ISNE,ISO New England,NUC,Nuclear,3674
+2026-07-07T12,ISNE,ISO New England,OTH,Other,577
+2026-07-07T12,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-07T12,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-07T12,ISNE,ISO New England,SUN,Solar,99
+2026-07-07T12,ISNE,ISO New England,WAT,Hydro,471
+2026-07-07T12,ISNE,ISO New England,WND,Wind,457
+2026-07-07T13,ISNE,ISO New England,BAT,Battery storage,10
+2026-07-07T13,ISNE,ISO New England,NG,Natural Gas,7164
+2026-07-07T13,ISNE,ISO New England,NUC,Nuclear,3662
+2026-07-07T13,ISNE,ISO New England,OTH,Other,565
+2026-07-07T13,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-07T13,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-07T13,ISNE,ISO New England,SUN,Solar,165
+2026-07-07T13,ISNE,ISO New England,WAT,Hydro,464
+2026-07-07T13,ISNE,ISO New England,WND,Wind,450
+2026-07-07T14,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-07T14,ISNE,ISO New England,NG,Natural Gas,7355
+2026-07-07T14,ISNE,ISO New England,NUC,Nuclear,3653
+2026-07-07T14,ISNE,ISO New England,OTH,Other,564
+2026-07-07T14,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-07T14,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-07T14,ISNE,ISO New England,SUN,Solar,251
+2026-07-07T14,ISNE,ISO New England,WAT,Hydro,474
+2026-07-07T14,ISNE,ISO New England,WND,Wind,432
+2026-07-07T15,ISNE,ISO New England,BAT,Battery storage,2
+2026-07-07T15,ISNE,ISO New England,NG,Natural Gas,7630
+2026-07-07T15,ISNE,ISO New England,NUC,Nuclear,3642
+2026-07-07T15,ISNE,ISO New England,OTH,Other,572
+2026-07-07T15,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-07T15,ISNE,ISO New England,SNB,Solar with integrated battery storage,2
+2026-07-07T15,ISNE,ISO New England,SUN,Solar,351
+2026-07-07T15,ISNE,ISO New England,WAT,Hydro,516
+2026-07-07T15,ISNE,ISO New England,WND,Wind,416
+2026-07-07T16,ISNE,ISO New England,BAT,Battery storage,2
+2026-07-07T16,ISNE,ISO New England,NG,Natural Gas,7893
+2026-07-07T16,ISNE,ISO New England,NUC,Nuclear,3636
+2026-07-07T16,ISNE,ISO New England,OTH,Other,564
+2026-07-07T16,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-07T16,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-07T16,ISNE,ISO New England,SUN,Solar,393
+2026-07-07T16,ISNE,ISO New England,WAT,Hydro,514
+2026-07-07T16,ISNE,ISO New England,WND,Wind,426
+2026-07-07T17,ISNE,ISO New England,BAT,Battery storage,2
+2026-07-07T17,ISNE,ISO New England,NG,Natural Gas,8166
+2026-07-07T17,ISNE,ISO New England,NUC,Nuclear,3639
+2026-07-07T17,ISNE,ISO New England,OTH,Other,546
+2026-07-07T17,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-07T17,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-07T17,ISNE,ISO New England,SUN,Solar,419
+2026-07-07T17,ISNE,ISO New England,WAT,Hydro,510
+2026-07-07T17,ISNE,ISO New England,WND,Wind,421
+2026-07-07T18,ISNE,ISO New England,BAT,Battery storage,1
+2026-07-07T18,ISNE,ISO New England,NG,Natural Gas,8193
+2026-07-07T18,ISNE,ISO New England,NUC,Nuclear,3628
+2026-07-07T18,ISNE,ISO New England,OTH,Other,558
+2026-07-07T18,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-07T18,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-07T18,ISNE,ISO New England,SUN,Solar,417
+2026-07-07T18,ISNE,ISO New England,WAT,Hydro,468
+2026-07-07T18,ISNE,ISO New England,WND,Wind,413
+2026-07-07T19,ISNE,ISO New England,BAT,Battery storage,3
+2026-07-07T19,ISNE,ISO New England,NG,Natural Gas,8486
+2026-07-07T19,ISNE,ISO New England,NUC,Nuclear,3628
+2026-07-07T19,ISNE,ISO New England,OTH,Other,567
+2026-07-07T19,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-07T19,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-07T19,ISNE,ISO New England,SUN,Solar,357
+2026-07-07T19,ISNE,ISO New England,WAT,Hydro,454
+2026-07-07T19,ISNE,ISO New England,WND,Wind,409
+2026-07-07T20,ISNE,ISO New England,BAT,Battery storage,2
+2026-07-07T20,ISNE,ISO New England,NG,Natural Gas,8647
+2026-07-07T20,ISNE,ISO New England,NUC,Nuclear,3595
+2026-07-07T20,ISNE,ISO New England,OTH,Other,561
+2026-07-07T20,ISNE,ISO New England,PS,Pumped storage,145
+2026-07-07T20,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-07T20,ISNE,ISO New England,SUN,Solar,288
+2026-07-07T20,ISNE,ISO New England,WAT,Hydro,452
+2026-07-07T20,ISNE,ISO New England,WND,Wind,319
+2026-07-07T21,ISNE,ISO New England,BAT,Battery storage,31
+2026-07-07T21,ISNE,ISO New England,NG,Natural Gas,8633
+2026-07-07T21,ISNE,ISO New England,NUC,Nuclear,3617
+2026-07-07T21,ISNE,ISO New England,OTH,Other,555
+2026-07-07T21,ISNE,ISO New England,PS,Pumped storage,498
+2026-07-07T21,ISNE,ISO New England,SNB,Solar with integrated battery storage,2
+2026-07-07T21,ISNE,ISO New England,SUN,Solar,246
+2026-07-07T21,ISNE,ISO New England,WAT,Hydro,467
+2026-07-07T21,ISNE,ISO New England,WND,Wind,341
+2026-07-07T22,ISNE,ISO New England,BAT,Battery storage,125
+2026-07-07T22,ISNE,ISO New England,NG,Natural Gas,8757
+2026-07-07T22,ISNE,ISO New England,NUC,Nuclear,3612
+2026-07-07T22,ISNE,ISO New England,OTH,Other,552
+2026-07-07T22,ISNE,ISO New England,PS,Pumped storage,890
+2026-07-07T22,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-07T22,ISNE,ISO New England,SUN,Solar,181
+2026-07-07T22,ISNE,ISO New England,WAT,Hydro,502
+2026-07-07T22,ISNE,ISO New England,WND,Wind,342
+2026-07-07T23,ISNE,ISO New England,BAT,Battery storage,127
+2026-07-07T23,ISNE,ISO New England,NG,Natural Gas,8838
+2026-07-07T23,ISNE,ISO New England,NUC,Nuclear,3597
+2026-07-07T23,ISNE,ISO New England,OTH,Other,542
+2026-07-07T23,ISNE,ISO New England,PS,Pumped storage,1003
+2026-07-07T23,ISNE,ISO New England,SNB,Solar with integrated battery storage,2
+2026-07-07T23,ISNE,ISO New England,SUN,Solar,86
+2026-07-07T23,ISNE,ISO New England,WAT,Hydro,610
+2026-07-07T23,ISNE,ISO New England,WND,Wind,306
+2026-07-08T00,ISNE,ISO New England,BAT,Battery storage,97
+2026-07-08T00,ISNE,ISO New England,NG,Natural Gas,8867
+2026-07-08T00,ISNE,ISO New England,NUC,Nuclear,3597
+2026-07-08T00,ISNE,ISO New England,OTH,Other,550
+2026-07-08T00,ISNE,ISO New England,PS,Pumped storage,1034
+2026-07-08T00,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-08T00,ISNE,ISO New England,SUN,Solar,34
+2026-07-08T00,ISNE,ISO New England,WAT,Hydro,695
+2026-07-08T00,ISNE,ISO New England,WND,Wind,277
+2026-07-08T01,ISNE,ISO New England,BAT,Battery storage,3
+2026-07-08T01,ISNE,ISO New England,NG,Natural Gas,8894
+2026-07-08T01,ISNE,ISO New England,NUC,Nuclear,3595
+2026-07-08T01,ISNE,ISO New England,OTH,Other,534
+2026-07-08T01,ISNE,ISO New England,PS,Pumped storage,912
+2026-07-08T01,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-08T01,ISNE,ISO New England,SUN,Solar,14
+2026-07-08T01,ISNE,ISO New England,WAT,Hydro,738
+2026-07-08T01,ISNE,ISO New England,WND,Wind,221
+2026-07-08T02,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-08T02,ISNE,ISO New England,NG,Natural Gas,8730
+2026-07-08T02,ISNE,ISO New England,NUC,Nuclear,3606
+2026-07-08T02,ISNE,ISO New England,OTH,Other,539
+2026-07-08T02,ISNE,ISO New England,PS,Pumped storage,335
+2026-07-08T02,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-08T02,ISNE,ISO New England,SUN,Solar,12
+2026-07-08T02,ISNE,ISO New England,WAT,Hydro,517
+2026-07-08T02,ISNE,ISO New England,WND,Wind,388
+2026-07-08T03,ISNE,ISO New England,BAT,Battery storage,11
+2026-07-08T03,ISNE,ISO New England,NG,Natural Gas,7643
+2026-07-08T03,ISNE,ISO New England,NUC,Nuclear,3535
+2026-07-08T03,ISNE,ISO New England,OTH,Other,535
+2026-07-08T03,ISNE,ISO New England,PS,Pumped storage,328
+2026-07-08T03,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-08T03,ISNE,ISO New England,SUN,Solar,12
+2026-07-08T03,ISNE,ISO New England,WAT,Hydro,434
+2026-07-08T03,ISNE,ISO New England,WND,Wind,475
+2026-07-08T04,ISNE,ISO New England,BAT,Battery storage,7
+2026-07-08T04,ISNE,ISO New England,NG,Natural Gas,6528
+2026-07-08T04,ISNE,ISO New England,NUC,Nuclear,3569
+2026-07-08T04,ISNE,ISO New England,OTH,Other,522
+2026-07-08T04,ISNE,ISO New England,PS,Pumped storage,331
+2026-07-08T04,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-08T04,ISNE,ISO New England,SUN,Solar,12
+2026-07-08T04,ISNE,ISO New England,WAT,Hydro,411
+2026-07-08T04,ISNE,ISO New England,WND,Wind,456
+2026-07-08T05,ISNE,ISO New England,BAT,Battery storage,6
+2026-07-08T05,ISNE,ISO New England,NG,Natural Gas,6053
+2026-07-08T05,ISNE,ISO New England,NUC,Nuclear,3688
+2026-07-08T05,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-08T05,ISNE,ISO New England,OTH,Other,525
+2026-07-08T05,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-08T05,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-08T05,ISNE,ISO New England,SUN,Solar,12
+2026-07-08T05,ISNE,ISO New England,WAT,Hydro,402
+2026-07-08T05,ISNE,ISO New England,WND,Wind,460
+2026-07-08T06,ISNE,ISO New England,BAT,Battery storage,29
+2026-07-08T06,ISNE,ISO New England,NG,Natural Gas,5795
+2026-07-08T06,ISNE,ISO New England,NUC,Nuclear,3707
+2026-07-08T06,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-08T06,ISNE,ISO New England,OTH,Other,533
+2026-07-08T06,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-08T06,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-08T06,ISNE,ISO New England,SUN,Solar,12
+2026-07-08T06,ISNE,ISO New England,WAT,Hydro,406
+2026-07-08T06,ISNE,ISO New England,WND,Wind,457
+2026-07-08T07,ISNE,ISO New England,BAT,Battery storage,3
+2026-07-08T07,ISNE,ISO New England,NG,Natural Gas,5665
+2026-07-08T07,ISNE,ISO New England,NUC,Nuclear,3706
+2026-07-08T07,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-08T07,ISNE,ISO New England,OTH,Other,535
+2026-07-08T07,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-08T07,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-08T07,ISNE,ISO New England,SUN,Solar,12
+2026-07-08T07,ISNE,ISO New England,WAT,Hydro,409
+2026-07-08T07,ISNE,ISO New England,WND,Wind,430
+2026-07-08T08,ISNE,ISO New England,BAT,Battery storage,3
+2026-07-08T08,ISNE,ISO New England,NG,Natural Gas,5495
+2026-07-08T08,ISNE,ISO New England,NUC,Nuclear,3719
+2026-07-08T08,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-08T08,ISNE,ISO New England,OTH,Other,543
+2026-07-08T08,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-08T08,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-08T08,ISNE,ISO New England,SUN,Solar,12
+2026-07-08T08,ISNE,ISO New England,WAT,Hydro,412
+2026-07-08T08,ISNE,ISO New England,WND,Wind,434
+2026-07-08T09,ISNE,ISO New England,BAT,Battery storage,1
+2026-07-08T09,ISNE,ISO New England,NG,Natural Gas,5459
+2026-07-08T09,ISNE,ISO New England,NUC,Nuclear,3729
+2026-07-08T09,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-08T09,ISNE,ISO New England,OTH,Other,540
+2026-07-08T09,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-08T09,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-08T09,ISNE,ISO New England,SUN,Solar,12
+2026-07-08T09,ISNE,ISO New England,WAT,Hydro,415
+2026-07-08T09,ISNE,ISO New England,WND,Wind,471
+2026-07-08T10,ISNE,ISO New England,BAT,Battery storage,9
+2026-07-08T10,ISNE,ISO New England,NG,Natural Gas,5120
+2026-07-08T10,ISNE,ISO New England,NUC,Nuclear,3731
+2026-07-08T10,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-08T10,ISNE,ISO New England,OTH,Other,523
+2026-07-08T10,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-08T10,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-08T10,ISNE,ISO New England,SUN,Solar,19
+2026-07-08T10,ISNE,ISO New England,WAT,Hydro,432
+2026-07-08T10,ISNE,ISO New England,WND,Wind,470
+2026-07-08T11,ISNE,ISO New England,BAT,Battery storage,13
+2026-07-08T11,ISNE,ISO New England,NG,Natural Gas,5280
+2026-07-08T11,ISNE,ISO New England,NUC,Nuclear,3732
+2026-07-08T11,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-08T11,ISNE,ISO New England,OTH,Other,515
+2026-07-08T11,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-08T11,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-08T11,ISNE,ISO New England,SUN,Solar,99
+2026-07-08T11,ISNE,ISO New England,WAT,Hydro,444
+2026-07-08T11,ISNE,ISO New England,WND,Wind,480
+2026-07-08T12,ISNE,ISO New England,BAT,Battery storage,3
+2026-07-08T12,ISNE,ISO New England,NG,Natural Gas,5348
+2026-07-08T12,ISNE,ISO New England,NUC,Nuclear,3723
+2026-07-08T12,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-08T12,ISNE,ISO New England,OTH,Other,524
+2026-07-08T12,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-08T12,ISNE,ISO New England,SNB,Solar with integrated battery storage,2
+2026-07-08T12,ISNE,ISO New England,SUN,Solar,328
+2026-07-08T12,ISNE,ISO New England,WAT,Hydro,458
+2026-07-08T12,ISNE,ISO New England,WND,Wind,439
+2026-07-08T13,ISNE,ISO New England,BAT,Battery storage,1
+2026-07-08T13,ISNE,ISO New England,NG,Natural Gas,4969
+2026-07-08T13,ISNE,ISO New England,NUC,Nuclear,3716
+2026-07-08T13,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-08T13,ISNE,ISO New England,OTH,Other,519
+2026-07-08T13,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-08T13,ISNE,ISO New England,SNB,Solar with integrated battery storage,4
+2026-07-08T13,ISNE,ISO New England,SUN,Solar,634
+2026-07-08T13,ISNE,ISO New England,WAT,Hydro,441
+2026-07-08T13,ISNE,ISO New England,WND,Wind,423
+2026-07-08T14,ISNE,ISO New England,BAT,Battery storage,6
+2026-07-08T14,ISNE,ISO New England,NG,Natural Gas,4618
+2026-07-08T14,ISNE,ISO New England,NUC,Nuclear,3731
+2026-07-08T14,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-08T14,ISNE,ISO New England,OTH,Other,527
+2026-07-08T14,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-08T14,ISNE,ISO New England,SNB,Solar with integrated battery storage,6
+2026-07-08T14,ISNE,ISO New England,SUN,Solar,875
+2026-07-08T14,ISNE,ISO New England,WAT,Hydro,457
+2026-07-08T14,ISNE,ISO New England,WND,Wind,412
+2026-07-08T15,ISNE,ISO New England,BAT,Battery storage,7
+2026-07-08T15,ISNE,ISO New England,NG,Natural Gas,4660
+2026-07-08T15,ISNE,ISO New England,NUC,Nuclear,3721
+2026-07-08T15,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-08T15,ISNE,ISO New England,OTH,Other,513
+2026-07-08T15,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-08T15,ISNE,ISO New England,SNB,Solar with integrated battery storage,8
+2026-07-08T15,ISNE,ISO New England,SUN,Solar,1011
+2026-07-08T15,ISNE,ISO New England,WAT,Hydro,505
+2026-07-08T15,ISNE,ISO New England,WND,Wind,388
+2026-07-08T16,ISNE,ISO New England,BAT,Battery storage,6
+2026-07-08T16,ISNE,ISO New England,NG,Natural Gas,4932
+2026-07-08T16,ISNE,ISO New England,NUC,Nuclear,3712
+2026-07-08T16,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-08T16,ISNE,ISO New England,OTH,Other,490
+2026-07-08T16,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-08T16,ISNE,ISO New England,SNB,Solar with integrated battery storage,9
+2026-07-08T16,ISNE,ISO New England,SUN,Solar,1069
+2026-07-08T16,ISNE,ISO New England,WAT,Hydro,524
+2026-07-08T16,ISNE,ISO New England,WND,Wind,374
+2026-07-08T17,ISNE,ISO New England,BAT,Battery storage,8
+2026-07-08T17,ISNE,ISO New England,NG,Natural Gas,5504
+2026-07-08T17,ISNE,ISO New England,NUC,Nuclear,3699
+2026-07-08T17,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-08T17,ISNE,ISO New England,OTH,Other,514
+2026-07-08T17,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-08T17,ISNE,ISO New England,SNB,Solar with integrated battery storage,8
+2026-07-08T17,ISNE,ISO New England,SUN,Solar,1071
+2026-07-08T17,ISNE,ISO New England,WAT,Hydro,526
+2026-07-08T17,ISNE,ISO New England,WND,Wind,359
+2026-07-08T18,ISNE,ISO New England,BAT,Battery storage,8
+2026-07-08T18,ISNE,ISO New England,NG,Natural Gas,6484
+2026-07-08T18,ISNE,ISO New England,NUC,Nuclear,3677
+2026-07-08T18,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-08T18,ISNE,ISO New England,OTH,Other,505
+2026-07-08T18,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-08T18,ISNE,ISO New England,SNB,Solar with integrated battery storage,7
+2026-07-08T18,ISNE,ISO New England,SUN,Solar,1052
+2026-07-08T18,ISNE,ISO New England,WAT,Hydro,470
+2026-07-08T18,ISNE,ISO New England,WND,Wind,333
+2026-07-08T19,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-08T19,ISNE,ISO New England,NG,Natural Gas,7778
+2026-07-08T19,ISNE,ISO New England,NUC,Nuclear,3626
+2026-07-08T19,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-08T19,ISNE,ISO New England,OTH,Other,502
+2026-07-08T19,ISNE,ISO New England,PS,Pumped storage,198
+2026-07-08T19,ISNE,ISO New England,SNB,Solar with integrated battery storage,7
+2026-07-08T19,ISNE,ISO New England,SUN,Solar,1001
+2026-07-08T19,ISNE,ISO New England,WAT,Hydro,435
+2026-07-08T19,ISNE,ISO New England,WND,Wind,230
+2026-07-08T20,ISNE,ISO New England,BAT,Battery storage,59
+2026-07-08T20,ISNE,ISO New England,NG,Natural Gas,8782
+2026-07-08T20,ISNE,ISO New England,NUC,Nuclear,3600
+2026-07-08T20,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-08T20,ISNE,ISO New England,OTH,Other,485
+2026-07-08T20,ISNE,ISO New England,PS,Pumped storage,473
+2026-07-08T20,ISNE,ISO New England,SNB,Solar with integrated battery storage,6
+2026-07-08T20,ISNE,ISO New England,SUN,Solar,910
+2026-07-08T20,ISNE,ISO New England,WAT,Hydro,445
+2026-07-08T20,ISNE,ISO New England,WND,Wind,155
+2026-07-08T21,ISNE,ISO New England,BAT,Battery storage,98
+2026-07-08T21,ISNE,ISO New England,NG,Natural Gas,9417
+2026-07-08T21,ISNE,ISO New England,NUC,Nuclear,3586
+2026-07-08T21,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-08T21,ISNE,ISO New England,OTH,Other,462
+2026-07-08T21,ISNE,ISO New England,PS,Pumped storage,1258
+2026-07-08T21,ISNE,ISO New England,SNB,Solar with integrated battery storage,8
+2026-07-08T21,ISNE,ISO New England,SUN,Solar,775
+2026-07-08T21,ISNE,ISO New England,WAT,Hydro,465
+2026-07-08T21,ISNE,ISO New England,WND,Wind,131
+2026-07-08T22,ISNE,ISO New England,BAT,Battery storage,256
+2026-07-08T22,ISNE,ISO New England,NG,Natural Gas,10360
+2026-07-08T22,ISNE,ISO New England,NUC,Nuclear,3562
+2026-07-08T22,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-08T22,ISNE,ISO New England,OTH,Other,466
+2026-07-08T22,ISNE,ISO New England,PS,Pumped storage,1649
+2026-07-08T22,ISNE,ISO New England,SNB,Solar with integrated battery storage,6
+2026-07-08T22,ISNE,ISO New England,SUN,Solar,573
+2026-07-08T22,ISNE,ISO New England,WAT,Hydro,494
+2026-07-08T22,ISNE,ISO New England,WND,Wind,113
+2026-07-08T23,ISNE,ISO New England,BAT,Battery storage,187
+2026-07-08T23,ISNE,ISO New England,NG,Natural Gas,10905
+2026-07-08T23,ISNE,ISO New England,NUC,Nuclear,3542
+2026-07-08T23,ISNE,ISO New England,OIL,Petroleum,148
+2026-07-08T23,ISNE,ISO New England,OTH,Other,460
+2026-07-08T23,ISNE,ISO New England,PS,Pumped storage,1872
+2026-07-08T23,ISNE,ISO New England,SNB,Solar with integrated battery storage,5
+2026-07-08T23,ISNE,ISO New England,SUN,Solar,292
+2026-07-08T23,ISNE,ISO New England,WAT,Hydro,697
+2026-07-08T23,ISNE,ISO New England,WND,Wind,132
+2026-07-09T00,ISNE,ISO New England,BAT,Battery storage,124
+2026-07-09T00,ISNE,ISO New England,NG,Natural Gas,10639
+2026-07-09T00,ISNE,ISO New England,NUC,Nuclear,3538
+2026-07-09T00,ISNE,ISO New England,OIL,Petroleum,389
+2026-07-09T00,ISNE,ISO New England,OTH,Other,462
+2026-07-09T00,ISNE,ISO New England,PS,Pumped storage,1661
+2026-07-09T00,ISNE,ISO New England,SNB,Solar with integrated battery storage,3
+2026-07-09T00,ISNE,ISO New England,SUN,Solar,89
+2026-07-09T00,ISNE,ISO New England,WAT,Hydro,746
+2026-07-09T00,ISNE,ISO New England,WND,Wind,155
+2026-07-09T01,ISNE,ISO New England,BAT,Battery storage,7
+2026-07-09T01,ISNE,ISO New England,NG,Natural Gas,10839
+2026-07-09T01,ISNE,ISO New England,NUC,Nuclear,3558
+2026-07-09T01,ISNE,ISO New England,OIL,Petroleum,48
+2026-07-09T01,ISNE,ISO New England,OTH,Other,462
+2026-07-09T01,ISNE,ISO New England,PS,Pumped storage,1354
+2026-07-09T01,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-09T01,ISNE,ISO New England,SUN,Solar,20
+2026-07-09T01,ISNE,ISO New England,WAT,Hydro,665
+2026-07-09T01,ISNE,ISO New England,WND,Wind,196
+2026-07-09T02,ISNE,ISO New England,BAT,Battery storage,6
+2026-07-09T02,ISNE,ISO New England,NG,Natural Gas,10993
+2026-07-09T02,ISNE,ISO New England,NUC,Nuclear,3551
+2026-07-09T02,ISNE,ISO New England,OIL,Petroleum,48
+2026-07-09T02,ISNE,ISO New England,OTH,Other,468
+2026-07-09T02,ISNE,ISO New England,PS,Pumped storage,619
+2026-07-09T02,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-09T02,ISNE,ISO New England,SUN,Solar,12
+2026-07-09T02,ISNE,ISO New England,WAT,Hydro,598
+2026-07-09T02,ISNE,ISO New England,WND,Wind,244
+2026-07-09T03,ISNE,ISO New England,BAT,Battery storage,18
+2026-07-09T03,ISNE,ISO New England,NG,Natural Gas,9964
+2026-07-09T03,ISNE,ISO New England,NUC,Nuclear,3553
+2026-07-09T03,ISNE,ISO New England,OIL,Petroleum,48
+2026-07-09T03,ISNE,ISO New England,OTH,Other,472
+2026-07-09T03,ISNE,ISO New England,PS,Pumped storage,179
+2026-07-09T03,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-09T03,ISNE,ISO New England,SUN,Solar,12
+2026-07-09T03,ISNE,ISO New England,WAT,Hydro,462
+2026-07-09T03,ISNE,ISO New England,WND,Wind,346
+2026-07-09T04,ISNE,ISO New England,BAT,Battery storage,2
+2026-07-09T04,ISNE,ISO New England,NG,Natural Gas,8681
+2026-07-09T04,ISNE,ISO New England,NUC,Nuclear,3550
+2026-07-09T04,ISNE,ISO New England,OIL,Petroleum,48
+2026-07-09T04,ISNE,ISO New England,OTH,Other,475
+2026-07-09T04,ISNE,ISO New England,PS,Pumped storage,179
+2026-07-09T04,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-09T04,ISNE,ISO New England,SUN,Solar,12
+2026-07-09T04,ISNE,ISO New England,WAT,Hydro,434
+2026-07-09T04,ISNE,ISO New England,WND,Wind,499
+2026-07-09T05,ISNE,ISO New England,BAT,Battery storage,7
+2026-07-09T05,ISNE,ISO New England,NG,Natural Gas,8197
+2026-07-09T05,ISNE,ISO New England,NUC,Nuclear,3633
+2026-07-09T05,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-09T05,ISNE,ISO New England,OTH,Other,475
+2026-07-09T05,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-09T05,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-09T05,ISNE,ISO New England,SUN,Solar,12
+2026-07-09T05,ISNE,ISO New England,WAT,Hydro,408
+2026-07-09T05,ISNE,ISO New England,WND,Wind,610
+2026-07-09T06,ISNE,ISO New England,BAT,Battery storage,10
+2026-07-09T06,ISNE,ISO New England,NG,Natural Gas,7978
+2026-07-09T06,ISNE,ISO New England,NUC,Nuclear,3633
+2026-07-09T06,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-09T06,ISNE,ISO New England,OTH,Other,475
+2026-07-09T06,ISNE,ISO New England,PS,Pumped storage,24
+2026-07-09T06,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-09T06,ISNE,ISO New England,SUN,Solar,12
+2026-07-09T06,ISNE,ISO New England,WAT,Hydro,532
+2026-07-09T06,ISNE,ISO New England,WND,Wind,665
+2026-07-09T07,ISNE,ISO New England,BAT,Battery storage,2
+2026-07-09T07,ISNE,ISO New England,NG,Natural Gas,7750
+2026-07-09T07,ISNE,ISO New England,NUC,Nuclear,3629
+2026-07-09T07,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-09T07,ISNE,ISO New England,OTH,Other,495
+2026-07-09T07,ISNE,ISO New England,PS,Pumped storage,24
+2026-07-09T07,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-09T07,ISNE,ISO New England,SUN,Solar,12
+2026-07-09T07,ISNE,ISO New England,WAT,Hydro,393
+2026-07-09T07,ISNE,ISO New England,WND,Wind,747
+2026-07-09T08,ISNE,ISO New England,BAT,Battery storage,1
+2026-07-09T08,ISNE,ISO New England,NG,Natural Gas,7356
+2026-07-09T08,ISNE,ISO New England,NUC,Nuclear,3636
+2026-07-09T08,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-09T08,ISNE,ISO New England,OTH,Other,500
+2026-07-09T08,ISNE,ISO New England,PS,Pumped storage,24
+2026-07-09T08,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-09T08,ISNE,ISO New England,SUN,Solar,12
+2026-07-09T08,ISNE,ISO New England,WAT,Hydro,386
+2026-07-09T08,ISNE,ISO New England,WND,Wind,805
+2026-07-09T09,ISNE,ISO New England,BAT,Battery storage,2
+2026-07-09T09,ISNE,ISO New England,NG,Natural Gas,7416
+2026-07-09T09,ISNE,ISO New England,NUC,Nuclear,3645
+2026-07-09T09,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-09T09,ISNE,ISO New England,OTH,Other,507
+2026-07-09T09,ISNE,ISO New England,PS,Pumped storage,24
+2026-07-09T09,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-09T09,ISNE,ISO New England,SUN,Solar,2
+2026-07-09T09,ISNE,ISO New England,WAT,Hydro,393
+2026-07-09T09,ISNE,ISO New England,WND,Wind,873
+2026-07-09T10,ISNE,ISO New England,BAT,Battery storage,7
+2026-07-09T10,ISNE,ISO New England,NG,Natural Gas,7350
+2026-07-09T10,ISNE,ISO New England,NUC,Nuclear,3637
+2026-07-09T10,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-09T10,ISNE,ISO New England,OTH,Other,508
+2026-07-09T10,ISNE,ISO New England,PS,Pumped storage,24
+2026-07-09T10,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-09T10,ISNE,ISO New England,SUN,Solar,7
+2026-07-09T10,ISNE,ISO New England,WAT,Hydro,392
+2026-07-09T10,ISNE,ISO New England,WND,Wind,870
+2026-07-09T11,ISNE,ISO New England,BAT,Battery storage,15
+2026-07-09T11,ISNE,ISO New England,NG,Natural Gas,7876
+2026-07-09T11,ISNE,ISO New England,NUC,Nuclear,3642
+2026-07-09T11,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-09T11,ISNE,ISO New England,OTH,Other,516
+2026-07-09T11,ISNE,ISO New England,PS,Pumped storage,24
+2026-07-09T11,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-09T11,ISNE,ISO New England,SUN,Solar,89
+2026-07-09T11,ISNE,ISO New England,WAT,Hydro,392
+2026-07-09T11,ISNE,ISO New England,WND,Wind,771
+2026-07-09T12,ISNE,ISO New England,BAT,Battery storage,13
+2026-07-09T12,ISNE,ISO New England,NG,Natural Gas,8014
+2026-07-09T12,ISNE,ISO New England,NUC,Nuclear,3616
+2026-07-09T12,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-09T12,ISNE,ISO New England,OTH,Other,521
+2026-07-09T12,ISNE,ISO New England,PS,Pumped storage,24
+2026-07-09T12,ISNE,ISO New England,SNB,Solar with integrated battery storage,2
+2026-07-09T12,ISNE,ISO New England,SUN,Solar,302
+2026-07-09T12,ISNE,ISO New England,WAT,Hydro,399
+2026-07-09T12,ISNE,ISO New England,WND,Wind,620
+2026-07-09T13,ISNE,ISO New England,BAT,Battery storage,25
+2026-07-09T13,ISNE,ISO New England,NG,Natural Gas,8040
+2026-07-09T13,ISNE,ISO New England,NUC,Nuclear,3629
+2026-07-09T13,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-09T13,ISNE,ISO New England,OTH,Other,515
+2026-07-09T13,ISNE,ISO New England,PS,Pumped storage,24
+2026-07-09T13,ISNE,ISO New England,SNB,Solar with integrated battery storage,4
+2026-07-09T13,ISNE,ISO New England,SUN,Solar,621
+2026-07-09T13,ISNE,ISO New England,WAT,Hydro,399
+2026-07-09T13,ISNE,ISO New England,WND,Wind,512
+2026-07-09T14,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-09T14,ISNE,ISO New England,NG,Natural Gas,8234
+2026-07-09T14,ISNE,ISO New England,NUC,Nuclear,3626
+2026-07-09T14,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-09T14,ISNE,ISO New England,OTH,Other,530
+2026-07-09T14,ISNE,ISO New England,PS,Pumped storage,24
+2026-07-09T14,ISNE,ISO New England,SNB,Solar with integrated battery storage,7
+2026-07-09T14,ISNE,ISO New England,SUN,Solar,824
+2026-07-09T14,ISNE,ISO New England,WAT,Hydro,414
+2026-07-09T14,ISNE,ISO New England,WND,Wind,452
+2026-07-09T15,ISNE,ISO New England,BAT,Battery storage,8
+2026-07-09T15,ISNE,ISO New England,NG,Natural Gas,8695
+2026-07-09T15,ISNE,ISO New England,NUC,Nuclear,3606
+2026-07-09T15,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-09T15,ISNE,ISO New England,OTH,Other,550
+2026-07-09T15,ISNE,ISO New England,PS,Pumped storage,24
+2026-07-09T15,ISNE,ISO New England,SNB,Solar with integrated battery storage,6
+2026-07-09T15,ISNE,ISO New England,SUN,Solar,947
+2026-07-09T15,ISNE,ISO New England,WAT,Hydro,468
+2026-07-09T15,ISNE,ISO New England,WND,Wind,452
+2026-07-09T16,ISNE,ISO New England,BAT,Battery storage,8
+2026-07-09T16,ISNE,ISO New England,NG,Natural Gas,9623
+2026-07-09T16,ISNE,ISO New England,NUC,Nuclear,3591
+2026-07-09T16,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-09T16,ISNE,ISO New England,OTH,Other,552
+2026-07-09T16,ISNE,ISO New England,PS,Pumped storage,24
+2026-07-09T16,ISNE,ISO New England,SNB,Solar with integrated battery storage,9
+2026-07-09T16,ISNE,ISO New England,SUN,Solar,987
+2026-07-09T16,ISNE,ISO New England,WAT,Hydro,494
+2026-07-09T16,ISNE,ISO New England,WND,Wind,437
+2026-07-09T17,ISNE,ISO New England,BAT,Battery storage,21
+2026-07-09T17,ISNE,ISO New England,NG,Natural Gas,10647
+2026-07-09T17,ISNE,ISO New England,NUC,Nuclear,3571
+2026-07-09T17,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-09T17,ISNE,ISO New England,OTH,Other,563
+2026-07-09T17,ISNE,ISO New England,PS,Pumped storage,24
+2026-07-09T17,ISNE,ISO New England,SNB,Solar with integrated battery storage,6
+2026-07-09T17,ISNE,ISO New England,SUN,Solar,966
+2026-07-09T17,ISNE,ISO New England,WAT,Hydro,496
+2026-07-09T17,ISNE,ISO New England,WND,Wind,420
+2026-07-09T18,ISNE,ISO New England,BAT,Battery storage,19
+2026-07-09T18,ISNE,ISO New England,NG,Natural Gas,11319
+2026-07-09T18,ISNE,ISO New England,NUC,Nuclear,3552
+2026-07-09T18,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-09T18,ISNE,ISO New England,OTH,Other,564
+2026-07-09T18,ISNE,ISO New England,PS,Pumped storage,49
+2026-07-09T18,ISNE,ISO New England,SNB,Solar with integrated battery storage,6
+2026-07-09T18,ISNE,ISO New England,SUN,Solar,892
+2026-07-09T18,ISNE,ISO New England,WAT,Hydro,507
+2026-07-09T18,ISNE,ISO New England,WND,Wind,434
+2026-07-09T19,ISNE,ISO New England,BAT,Battery storage,9
+2026-07-09T19,ISNE,ISO New England,NG,Natural Gas,11714
+2026-07-09T19,ISNE,ISO New England,NUC,Nuclear,3544
+2026-07-09T19,ISNE,ISO New England,OIL,Petroleum,3
+2026-07-09T19,ISNE,ISO New England,OTH,Other,576
+2026-07-09T19,ISNE,ISO New England,PS,Pumped storage,166
+2026-07-09T19,ISNE,ISO New England,SNB,Solar with integrated battery storage,6
+2026-07-09T19,ISNE,ISO New England,SUN,Solar,725
+2026-07-09T19,ISNE,ISO New England,WAT,Hydro,462
+2026-07-09T19,ISNE,ISO New England,WND,Wind,442
+2026-07-09T20,ISNE,ISO New England,BAT,Battery storage,30
+2026-07-09T20,ISNE,ISO New England,NG,Natural Gas,11974
+2026-07-09T20,ISNE,ISO New England,NUC,Nuclear,3542
+2026-07-09T20,ISNE,ISO New England,OIL,Petroleum,9
+2026-07-09T20,ISNE,ISO New England,OTH,Other,580
+2026-07-09T20,ISNE,ISO New England,PS,Pumped storage,209
+2026-07-09T20,ISNE,ISO New England,SNB,Solar with integrated battery storage,6
+2026-07-09T20,ISNE,ISO New England,SUN,Solar,634
+2026-07-09T20,ISNE,ISO New England,WAT,Hydro,440
+2026-07-09T20,ISNE,ISO New England,WND,Wind,472
+2026-07-09T21,ISNE,ISO New England,BAT,Battery storage,163
+2026-07-09T21,ISNE,ISO New England,NG,Natural Gas,10955
+2026-07-09T21,ISNE,ISO New England,NUC,Nuclear,3550
+2026-07-09T21,ISNE,ISO New England,OIL,Petroleum,9
+2026-07-09T21,ISNE,ISO New England,OTH,Other,598
+2026-07-09T21,ISNE,ISO New England,PS,Pumped storage,1479
+2026-07-09T21,ISNE,ISO New England,SNB,Solar with integrated battery storage,6
+2026-07-09T21,ISNE,ISO New England,SUN,Solar,574
+2026-07-09T21,ISNE,ISO New England,WAT,Hydro,480
+2026-07-09T21,ISNE,ISO New England,WND,Wind,501
+2026-07-09T22,ISNE,ISO New England,BAT,Battery storage,119
+2026-07-09T22,ISNE,ISO New England,NG,Natural Gas,11379
+2026-07-09T22,ISNE,ISO New England,NUC,Nuclear,3538
+2026-07-09T22,ISNE,ISO New England,OIL,Petroleum,8
+2026-07-09T22,ISNE,ISO New England,OTH,Other,602
+2026-07-09T22,ISNE,ISO New England,PS,Pumped storage,1668
+2026-07-09T22,ISNE,ISO New England,SNB,Solar with integrated battery storage,5
+2026-07-09T22,ISNE,ISO New England,SUN,Solar,425
+2026-07-09T22,ISNE,ISO New England,WAT,Hydro,561
+2026-07-09T22,ISNE,ISO New England,WND,Wind,484
+2026-07-09T23,ISNE,ISO New England,BAT,Battery storage,124
+2026-07-09T23,ISNE,ISO New England,NG,Natural Gas,11708
+2026-07-09T23,ISNE,ISO New England,NUC,Nuclear,3530
+2026-07-09T23,ISNE,ISO New England,OIL,Petroleum,35
+2026-07-09T23,ISNE,ISO New England,OTH,Other,599
+2026-07-09T23,ISNE,ISO New England,PS,Pumped storage,1765
+2026-07-09T23,ISNE,ISO New England,SNB,Solar with integrated battery storage,4
+2026-07-09T23,ISNE,ISO New England,SUN,Solar,237
+2026-07-09T23,ISNE,ISO New England,WAT,Hydro,731
+2026-07-09T23,ISNE,ISO New England,WND,Wind,506
+2026-07-10T00,ISNE,ISO New England,BAT,Battery storage,79
+2026-07-10T00,ISNE,ISO New England,NG,Natural Gas,11960
+2026-07-10T00,ISNE,ISO New England,NUC,Nuclear,3527
+2026-07-10T00,ISNE,ISO New England,OIL,Petroleum,103
+2026-07-10T00,ISNE,ISO New England,OTH,Other,603
+2026-07-10T00,ISNE,ISO New England,PS,Pumped storage,1397
+2026-07-10T00,ISNE,ISO New England,SNB,Solar with integrated battery storage,2
+2026-07-10T00,ISNE,ISO New England,SUN,Solar,64
+2026-07-10T00,ISNE,ISO New England,WAT,Hydro,723
+2026-07-10T00,ISNE,ISO New England,WND,Wind,541
+2026-07-10T01,ISNE,ISO New England,BAT,Battery storage,11
+2026-07-10T01,ISNE,ISO New England,NG,Natural Gas,12192
+2026-07-10T01,ISNE,ISO New England,NUC,Nuclear,3539
+2026-07-10T01,ISNE,ISO New England,OIL,Petroleum,42
+2026-07-10T01,ISNE,ISO New England,OTH,Other,613
+2026-07-10T01,ISNE,ISO New England,PS,Pumped storage,988
+2026-07-10T01,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-10T01,ISNE,ISO New England,SUN,Solar,7
+2026-07-10T01,ISNE,ISO New England,WAT,Hydro,716
+2026-07-10T01,ISNE,ISO New England,WND,Wind,520
+2026-07-10T02,ISNE,ISO New England,BAT,Battery storage,16
+2026-07-10T02,ISNE,ISO New England,NG,Natural Gas,12403
+2026-07-10T02,ISNE,ISO New England,NUC,Nuclear,3525
+2026-07-10T02,ISNE,ISO New England,OIL,Petroleum,24
+2026-07-10T02,ISNE,ISO New England,OTH,Other,613
+2026-07-10T02,ISNE,ISO New England,PS,Pumped storage,489
+2026-07-10T02,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-10T02,ISNE,ISO New England,SUN,Solar,3
+2026-07-10T02,ISNE,ISO New England,WAT,Hydro,599
+2026-07-10T02,ISNE,ISO New England,WND,Wind,429
+2026-07-10T03,ISNE,ISO New England,BAT,Battery storage,17
+2026-07-10T03,ISNE,ISO New England,NG,Natural Gas,11631
+2026-07-10T03,ISNE,ISO New England,NUC,Nuclear,3546
+2026-07-10T03,ISNE,ISO New England,OIL,Petroleum,16
+2026-07-10T03,ISNE,ISO New England,OTH,Other,621
+2026-07-10T03,ISNE,ISO New England,PS,Pumped storage,138
+2026-07-10T03,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-10T03,ISNE,ISO New England,SUN,Solar,3
+2026-07-10T03,ISNE,ISO New England,WAT,Hydro,544
+2026-07-10T03,ISNE,ISO New England,WND,Wind,407
+2026-07-10T04,ISNE,ISO New England,BAT,Battery storage,7
+2026-07-10T04,ISNE,ISO New England,NG,Natural Gas,10874
+2026-07-10T04,ISNE,ISO New England,NUC,Nuclear,3567
+2026-07-10T04,ISNE,ISO New England,OIL,Petroleum,5
+2026-07-10T04,ISNE,ISO New England,OTH,Other,630
+2026-07-10T04,ISNE,ISO New England,PS,Pumped storage,24
+2026-07-10T04,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-10T04,ISNE,ISO New England,SUN,Solar,3
+2026-07-10T04,ISNE,ISO New England,WAT,Hydro,508
+2026-07-10T04,ISNE,ISO New England,WND,Wind,387
+2026-07-10T05,ISNE,ISO New England,BAT,Battery storage,25
+2026-07-10T05,ISNE,ISO New England,NG,Natural Gas,10268
+2026-07-10T05,ISNE,ISO New England,NUC,Nuclear,3584
+2026-07-10T05,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-10T05,ISNE,ISO New England,OTH,Other,638
+2026-07-10T05,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-10T05,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-10T05,ISNE,ISO New England,SUN,Solar,3
+2026-07-10T05,ISNE,ISO New England,WAT,Hydro,396
+2026-07-10T05,ISNE,ISO New England,WND,Wind,387
+2026-07-10T06,ISNE,ISO New England,BAT,Battery storage,11
+2026-07-10T06,ISNE,ISO New England,NG,Natural Gas,10039
+2026-07-10T06,ISNE,ISO New England,NUC,Nuclear,3595
+2026-07-10T06,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-10T06,ISNE,ISO New England,OTH,Other,628
+2026-07-10T06,ISNE,ISO New England,PS,Pumped storage,24
+2026-07-10T06,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-10T06,ISNE,ISO New England,SUN,Solar,3
+2026-07-10T06,ISNE,ISO New England,WAT,Hydro,581
+2026-07-10T06,ISNE,ISO New England,WND,Wind,392
+2026-07-10T07,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-10T07,ISNE,ISO New England,NG,Natural Gas,9894
+2026-07-10T07,ISNE,ISO New England,NUC,Nuclear,3594
+2026-07-10T07,ISNE,ISO New England,OIL,Petroleum,108
+2026-07-10T07,ISNE,ISO New England,OTH,Other,610
+2026-07-10T07,ISNE,ISO New England,PS,Pumped storage,23
+2026-07-10T07,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-10T07,ISNE,ISO New England,SUN,Solar,3
+2026-07-10T07,ISNE,ISO New England,WAT,Hydro,427
+2026-07-10T07,ISNE,ISO New England,WND,Wind,418
+2026-07-10T08,ISNE,ISO New England,BAT,Battery storage,2
+2026-07-10T08,ISNE,ISO New England,NG,Natural Gas,9593
+2026-07-10T08,ISNE,ISO New England,NUC,Nuclear,3590
+2026-07-10T08,ISNE,ISO New England,OIL,Petroleum,87
+2026-07-10T08,ISNE,ISO New England,OTH,Other,614
+2026-07-10T08,ISNE,ISO New England,PS,Pumped storage,24
+2026-07-10T08,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-10T08,ISNE,ISO New England,SUN,Solar,3
+2026-07-10T08,ISNE,ISO New England,WAT,Hydro,422
+2026-07-10T08,ISNE,ISO New England,WND,Wind,428
+2026-07-10T09,ISNE,ISO New England,BAT,Battery storage,8
+2026-07-10T09,ISNE,ISO New England,NG,Natural Gas,9518
+2026-07-10T09,ISNE,ISO New England,NUC,Nuclear,3582
+2026-07-10T09,ISNE,ISO New England,OIL,Petroleum,87
+2026-07-10T09,ISNE,ISO New England,OTH,Other,603
+2026-07-10T09,ISNE,ISO New England,PS,Pumped storage,24
+2026-07-10T09,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-10T09,ISNE,ISO New England,SUN,Solar,3
+2026-07-10T09,ISNE,ISO New England,WAT,Hydro,405
+2026-07-10T09,ISNE,ISO New England,WND,Wind,398
+2026-07-10T10,ISNE,ISO New England,BAT,Battery storage,26
+2026-07-10T10,ISNE,ISO New England,NG,Natural Gas,9522
+2026-07-10T10,ISNE,ISO New England,NUC,Nuclear,3583
+2026-07-10T10,ISNE,ISO New England,OIL,Petroleum,87
+2026-07-10T10,ISNE,ISO New England,OTH,Other,608
+2026-07-10T10,ISNE,ISO New England,PS,Pumped storage,24
+2026-07-10T10,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-10T10,ISNE,ISO New England,SUN,Solar,6
+2026-07-10T10,ISNE,ISO New England,WAT,Hydro,396
+2026-07-10T10,ISNE,ISO New England,WND,Wind,379
+2026-07-10T11,ISNE,ISO New England,BAT,Battery storage,11
+2026-07-10T11,ISNE,ISO New England,NG,Natural Gas,9876
+2026-07-10T11,ISNE,ISO New England,NUC,Nuclear,3578
+2026-07-10T11,ISNE,ISO New England,OIL,Petroleum,87
+2026-07-10T11,ISNE,ISO New England,OTH,Other,607
+2026-07-10T11,ISNE,ISO New England,PS,Pumped storage,24
+2026-07-10T11,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-10T11,ISNE,ISO New England,SUN,Solar,61
+2026-07-10T11,ISNE,ISO New England,WAT,Hydro,411
+2026-07-10T11,ISNE,ISO New England,WND,Wind,404
+2026-07-10T12,ISNE,ISO New England,BAT,Battery storage,5
+2026-07-10T12,ISNE,ISO New England,NG,Natural Gas,10129
+2026-07-10T12,ISNE,ISO New England,NUC,Nuclear,3570
+2026-07-10T12,ISNE,ISO New England,OIL,Petroleum,87
+2026-07-10T12,ISNE,ISO New England,OTH,Other,601
+2026-07-10T12,ISNE,ISO New England,PS,Pumped storage,24
+2026-07-10T12,ISNE,ISO New England,SNB,Solar with integrated battery storage,2
+2026-07-10T12,ISNE,ISO New England,SUN,Solar,229
+2026-07-10T12,ISNE,ISO New England,WAT,Hydro,432
+2026-07-10T12,ISNE,ISO New England,WND,Wind,377
+2026-07-10T13,ISNE,ISO New England,BAT,Battery storage,6
+2026-07-10T13,ISNE,ISO New England,NG,Natural Gas,9919
+2026-07-10T13,ISNE,ISO New England,NUC,Nuclear,3573
+2026-07-10T13,ISNE,ISO New England,OIL,Petroleum,87
+2026-07-10T13,ISNE,ISO New England,OTH,Other,605
+2026-07-10T13,ISNE,ISO New England,PS,Pumped storage,24
+2026-07-10T13,ISNE,ISO New England,SNB,Solar with integrated battery storage,4
+2026-07-10T13,ISNE,ISO New England,SUN,Solar,505
+2026-07-10T13,ISNE,ISO New England,WAT,Hydro,496
+2026-07-10T13,ISNE,ISO New England,WND,Wind,365
+2026-07-10T14,ISNE,ISO New England,BAT,Battery storage,9
+2026-07-10T14,ISNE,ISO New England,NG,Natural Gas,10171
+2026-07-10T14,ISNE,ISO New England,NUC,Nuclear,3569
+2026-07-10T14,ISNE,ISO New England,OIL,Petroleum,87
+2026-07-10T14,ISNE,ISO New England,OTH,Other,607
+2026-07-10T14,ISNE,ISO New England,PS,Pumped storage,24
+2026-07-10T14,ISNE,ISO New England,SNB,Solar with integrated battery storage,5
+2026-07-10T14,ISNE,ISO New England,SUN,Solar,737
+2026-07-10T14,ISNE,ISO New England,WAT,Hydro,515
+2026-07-10T14,ISNE,ISO New England,WND,Wind,324
+2026-07-10T15,ISNE,ISO New England,BAT,Battery storage,16
+2026-07-10T15,ISNE,ISO New England,NG,Natural Gas,10598
+2026-07-10T15,ISNE,ISO New England,NUC,Nuclear,3562
+2026-07-10T15,ISNE,ISO New England,OIL,Petroleum,86
+2026-07-10T15,ISNE,ISO New England,OTH,Other,577
+2026-07-10T15,ISNE,ISO New England,PS,Pumped storage,127
+2026-07-10T15,ISNE,ISO New England,SNB,Solar with integrated battery storage,5
+2026-07-10T15,ISNE,ISO New England,SUN,Solar,825
+2026-07-10T15,ISNE,ISO New England,WAT,Hydro,544
+2026-07-10T15,ISNE,ISO New England,WND,Wind,297
+2026-07-10T16,ISNE,ISO New England,BAT,Battery storage,13
+2026-07-10T16,ISNE,ISO New England,NG,Natural Gas,11239
+2026-07-10T16,ISNE,ISO New England,NUC,Nuclear,3547
+2026-07-10T16,ISNE,ISO New England,OIL,Petroleum,86
+2026-07-10T16,ISNE,ISO New England,OTH,Other,563
+2026-07-10T16,ISNE,ISO New England,PS,Pumped storage,140
+2026-07-10T16,ISNE,ISO New England,SNB,Solar with integrated battery storage,5
+2026-07-10T16,ISNE,ISO New England,SUN,Solar,799
+2026-07-10T16,ISNE,ISO New England,WAT,Hydro,505
+2026-07-10T16,ISNE,ISO New England,WND,Wind,286
+2026-07-10T17,ISNE,ISO New England,BAT,Battery storage,9
+2026-07-10T17,ISNE,ISO New England,NG,Natural Gas,11305
+2026-07-10T17,ISNE,ISO New England,NUC,Nuclear,3556
+2026-07-10T17,ISNE,ISO New England,OIL,Petroleum,21
+2026-07-10T17,ISNE,ISO New England,OTH,Other,576
+2026-07-10T17,ISNE,ISO New England,PS,Pumped storage,141
+2026-07-10T17,ISNE,ISO New England,SNB,Solar with integrated battery storage,5
+2026-07-10T17,ISNE,ISO New England,SUN,Solar,846
+2026-07-10T17,ISNE,ISO New England,WAT,Hydro,504
+2026-07-10T17,ISNE,ISO New England,WND,Wind,393
+2026-07-10T18,ISNE,ISO New England,BAT,Battery storage,7
+2026-07-10T18,ISNE,ISO New England,NG,Natural Gas,11059
+2026-07-10T18,ISNE,ISO New England,NUC,Nuclear,3541
+2026-07-10T18,ISNE,ISO New England,OIL,Petroleum,21
+2026-07-10T18,ISNE,ISO New England,OTH,Other,577
+2026-07-10T18,ISNE,ISO New England,PS,Pumped storage,139
+2026-07-10T18,ISNE,ISO New England,SNB,Solar with integrated battery storage,6
+2026-07-10T18,ISNE,ISO New England,SUN,Solar,823
+2026-07-10T18,ISNE,ISO New England,WAT,Hydro,459
+2026-07-10T18,ISNE,ISO New England,WND,Wind,458
+2026-07-10T19,ISNE,ISO New England,BAT,Battery storage,6
+2026-07-10T19,ISNE,ISO New England,NG,Natural Gas,11329
+2026-07-10T19,ISNE,ISO New England,NUC,Nuclear,3531
+2026-07-10T19,ISNE,ISO New England,OIL,Petroleum,21
+2026-07-10T19,ISNE,ISO New England,OTH,Other,601
+2026-07-10T19,ISNE,ISO New England,PS,Pumped storage,139
+2026-07-10T19,ISNE,ISO New England,SNB,Solar with integrated battery storage,4
+2026-07-10T19,ISNE,ISO New England,SUN,Solar,788
+2026-07-10T19,ISNE,ISO New England,WAT,Hydro,458
+2026-07-10T19,ISNE,ISO New England,WND,Wind,472
+2026-07-10T20,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-10T20,ISNE,ISO New England,NG,Natural Gas,11477
+2026-07-10T20,ISNE,ISO New England,NUC,Nuclear,3529
+2026-07-10T20,ISNE,ISO New England,OIL,Petroleum,21
+2026-07-10T20,ISNE,ISO New England,OTH,Other,603
+2026-07-10T20,ISNE,ISO New England,PS,Pumped storage,138
+2026-07-10T20,ISNE,ISO New England,SNB,Solar with integrated battery storage,4
+2026-07-10T20,ISNE,ISO New England,SUN,Solar,633
+2026-07-10T20,ISNE,ISO New England,WAT,Hydro,489
+2026-07-10T20,ISNE,ISO New England,WND,Wind,548
+2026-07-10T21,ISNE,ISO New England,BAT,Battery storage,26
+2026-07-10T21,ISNE,ISO New England,NG,Natural Gas,11354
+2026-07-10T21,ISNE,ISO New England,NUC,Nuclear,3552
+2026-07-10T21,ISNE,ISO New England,OIL,Petroleum,21
+2026-07-10T21,ISNE,ISO New England,OTH,Other,596
+2026-07-10T21,ISNE,ISO New England,PS,Pumped storage,975
+2026-07-10T21,ISNE,ISO New England,SNB,Solar with integrated battery storage,3
+2026-07-10T21,ISNE,ISO New England,SUN,Solar,542
+2026-07-10T21,ISNE,ISO New England,WAT,Hydro,510
+2026-07-10T21,ISNE,ISO New England,WND,Wind,675
+2026-07-10T22,ISNE,ISO New England,BAT,Battery storage,130
+2026-07-10T22,ISNE,ISO New England,NG,Natural Gas,11427
+2026-07-10T22,ISNE,ISO New England,NUC,Nuclear,3539
+2026-07-10T22,ISNE,ISO New England,OIL,Petroleum,21
+2026-07-10T22,ISNE,ISO New England,OTH,Other,600
+2026-07-10T22,ISNE,ISO New England,PS,Pumped storage,1476
+2026-07-10T22,ISNE,ISO New England,SNB,Solar with integrated battery storage,5
+2026-07-10T22,ISNE,ISO New England,SUN,Solar,408
+2026-07-10T22,ISNE,ISO New England,WAT,Hydro,564
+2026-07-10T22,ISNE,ISO New England,WND,Wind,572
+2026-07-10T23,ISNE,ISO New England,BAT,Battery storage,130
+2026-07-10T23,ISNE,ISO New England,NG,Natural Gas,11771
+2026-07-10T23,ISNE,ISO New England,NUC,Nuclear,3556
+2026-07-10T23,ISNE,ISO New England,OIL,Petroleum,21
+2026-07-10T23,ISNE,ISO New England,OTH,Other,612
+2026-07-10T23,ISNE,ISO New England,PS,Pumped storage,1334
+2026-07-10T23,ISNE,ISO New England,SNB,Solar with integrated battery storage,6
+2026-07-10T23,ISNE,ISO New England,SUN,Solar,270
+2026-07-10T23,ISNE,ISO New England,WAT,Hydro,691
+2026-07-10T23,ISNE,ISO New England,WND,Wind,490
+2026-07-11T00,ISNE,ISO New England,BAT,Battery storage,137
+2026-07-11T00,ISNE,ISO New England,NG,Natural Gas,12058
+2026-07-11T00,ISNE,ISO New England,NUC,Nuclear,3525
+2026-07-11T00,ISNE,ISO New England,OIL,Petroleum,21
+2026-07-11T00,ISNE,ISO New England,OTH,Other,615
+2026-07-11T00,ISNE,ISO New England,PS,Pumped storage,1104
+2026-07-11T00,ISNE,ISO New England,SNB,Solar with integrated battery storage,3
+2026-07-11T00,ISNE,ISO New England,SUN,Solar,102
+2026-07-11T00,ISNE,ISO New England,WAT,Hydro,688
+2026-07-11T00,ISNE,ISO New England,WND,Wind,441
+2026-07-11T01,ISNE,ISO New England,BAT,Battery storage,20
+2026-07-11T01,ISNE,ISO New England,NG,Natural Gas,12159
+2026-07-11T01,ISNE,ISO New England,NUC,Nuclear,3544
+2026-07-11T01,ISNE,ISO New England,OIL,Petroleum,21
+2026-07-11T01,ISNE,ISO New England,OTH,Other,627
+2026-07-11T01,ISNE,ISO New England,PS,Pumped storage,331
+2026-07-11T01,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-11T01,ISNE,ISO New England,SUN,Solar,23
+2026-07-11T01,ISNE,ISO New England,WAT,Hydro,621
+2026-07-11T01,ISNE,ISO New England,WND,Wind,414
+2026-07-11T02,ISNE,ISO New England,BAT,Battery storage,76
+2026-07-11T02,ISNE,ISO New England,NG,Natural Gas,12137
+2026-07-11T02,ISNE,ISO New England,NUC,Nuclear,3537
+2026-07-11T02,ISNE,ISO New England,OIL,Petroleum,21
+2026-07-11T02,ISNE,ISO New England,OTH,Other,634
+2026-07-11T02,ISNE,ISO New England,PS,Pumped storage,285
+2026-07-11T02,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-11T02,ISNE,ISO New England,SUN,Solar,18
+2026-07-11T02,ISNE,ISO New England,WAT,Hydro,458
+2026-07-11T02,ISNE,ISO New England,WND,Wind,406
+2026-07-11T03,ISNE,ISO New England,BAT,Battery storage,16
+2026-07-11T03,ISNE,ISO New England,NG,Natural Gas,11077
+2026-07-11T03,ISNE,ISO New England,NUC,Nuclear,3496
+2026-07-11T03,ISNE,ISO New England,OIL,Petroleum,21
+2026-07-11T03,ISNE,ISO New England,OTH,Other,634
+2026-07-11T03,ISNE,ISO New England,PS,Pumped storage,282
+2026-07-11T03,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-11T03,ISNE,ISO New England,SUN,Solar,18
+2026-07-11T03,ISNE,ISO New England,WAT,Hydro,430
+2026-07-11T03,ISNE,ISO New England,WND,Wind,422
+2026-07-11T04,ISNE,ISO New England,BAT,Battery storage,15
+2026-07-11T04,ISNE,ISO New England,NG,Natural Gas,10349
+2026-07-11T04,ISNE,ISO New England,NUC,Nuclear,3514
+2026-07-11T04,ISNE,ISO New England,OIL,Petroleum,21
+2026-07-11T04,ISNE,ISO New England,OTH,Other,651
+2026-07-11T04,ISNE,ISO New England,PS,Pumped storage,283
+2026-07-11T04,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-11T04,ISNE,ISO New England,SUN,Solar,18
+2026-07-11T04,ISNE,ISO New England,WAT,Hydro,425
+2026-07-11T04,ISNE,ISO New England,WND,Wind,398
+2026-07-11T05,ISNE,ISO New England,BAT,Battery storage,10
+2026-07-11T05,ISNE,ISO New England,NG,Natural Gas,9188
+2026-07-11T05,ISNE,ISO New England,NUC,Nuclear,3589
+2026-07-11T05,ISNE,ISO New England,OIL,Petroleum,21
+2026-07-11T05,ISNE,ISO New England,OTH,Other,671
+2026-07-11T05,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-11T05,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-11T05,ISNE,ISO New England,SUN,Solar,13
+2026-07-11T05,ISNE,ISO New England,WAT,Hydro,437
+2026-07-11T05,ISNE,ISO New England,WND,Wind,403
+2026-07-11T06,ISNE,ISO New England,BAT,Battery storage,0
+2026-07-11T06,ISNE,ISO New England,NG,Natural Gas,8248
+2026-07-11T06,ISNE,ISO New England,NUC,Nuclear,3631
+2026-07-11T06,ISNE,ISO New England,OIL,Petroleum,23
+2026-07-11T06,ISNE,ISO New England,OTH,Other,674
+2026-07-11T06,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-11T06,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-11T06,ISNE,ISO New England,SUN,Solar,12
+2026-07-11T06,ISNE,ISO New England,WAT,Hydro,449
+2026-07-11T06,ISNE,ISO New England,WND,Wind,423
+2026-07-11T07,ISNE,ISO New England,BAT,Battery storage,7
+2026-07-11T07,ISNE,ISO New England,NG,Natural Gas,7958
+2026-07-11T07,ISNE,ISO New England,NUC,Nuclear,3636
+2026-07-11T07,ISNE,ISO New England,OIL,Petroleum,108
+2026-07-11T07,ISNE,ISO New England,OTH,Other,676
+2026-07-11T07,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-11T07,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-11T07,ISNE,ISO New England,SUN,Solar,12
+2026-07-11T07,ISNE,ISO New England,WAT,Hydro,450
+2026-07-11T07,ISNE,ISO New England,WND,Wind,369
+2026-07-11T08,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-11T08,ISNE,ISO New England,NG,Natural Gas,7493
+2026-07-11T08,ISNE,ISO New England,NUC,Nuclear,3644
+2026-07-11T08,ISNE,ISO New England,OIL,Petroleum,87
+2026-07-11T08,ISNE,ISO New England,OTH,Other,671
+2026-07-11T08,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-11T08,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-11T08,ISNE,ISO New England,SUN,Solar,12
+2026-07-11T08,ISNE,ISO New England,WAT,Hydro,450
+2026-07-11T08,ISNE,ISO New England,WND,Wind,366
+2026-07-11T09,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-11T09,ISNE,ISO New England,NG,Natural Gas,7576
+2026-07-11T09,ISNE,ISO New England,NUC,Nuclear,3656
+2026-07-11T09,ISNE,ISO New England,OIL,Petroleum,87
+2026-07-11T09,ISNE,ISO New England,OTH,Other,662
+2026-07-11T09,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-11T09,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-11T09,ISNE,ISO New England,SUN,Solar,12
+2026-07-11T09,ISNE,ISO New England,WAT,Hydro,444
+2026-07-11T09,ISNE,ISO New England,WND,Wind,276
+2026-07-11T10,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-11T10,ISNE,ISO New England,NG,Natural Gas,7535
+2026-07-11T10,ISNE,ISO New England,NUC,Nuclear,3656
+2026-07-11T10,ISNE,ISO New England,OIL,Petroleum,87
+2026-07-11T10,ISNE,ISO New England,OTH,Other,663
+2026-07-11T10,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-11T10,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-11T10,ISNE,ISO New England,SUN,Solar,24
+2026-07-11T10,ISNE,ISO New England,WAT,Hydro,442
+2026-07-11T10,ISNE,ISO New England,WND,Wind,243
+2026-07-11T11,ISNE,ISO New England,BAT,Battery storage,12
+2026-07-11T11,ISNE,ISO New England,NG,Natural Gas,7456
+2026-07-11T11,ISNE,ISO New England,NUC,Nuclear,3661
+2026-07-11T11,ISNE,ISO New England,OIL,Petroleum,87
+2026-07-11T11,ISNE,ISO New England,OTH,Other,662
+2026-07-11T11,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-11T11,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-11T11,ISNE,ISO New England,SUN,Solar,147
+2026-07-11T11,ISNE,ISO New England,WAT,Hydro,442
+2026-07-11T11,ISNE,ISO New England,WND,Wind,233
+2026-07-11T12,ISNE,ISO New England,BAT,Battery storage,9
+2026-07-11T12,ISNE,ISO New England,NG,Natural Gas,6864
+2026-07-11T12,ISNE,ISO New England,NUC,Nuclear,3661
+2026-07-11T12,ISNE,ISO New England,OIL,Petroleum,87
+2026-07-11T12,ISNE,ISO New England,OTH,Other,664
+2026-07-11T12,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-11T12,ISNE,ISO New England,SNB,Solar with integrated battery storage,3
+2026-07-11T12,ISNE,ISO New England,SUN,Solar,362
+2026-07-11T12,ISNE,ISO New England,WAT,Hydro,455
+2026-07-11T12,ISNE,ISO New England,WND,Wind,144
+2026-07-11T13,ISNE,ISO New England,BAT,Battery storage,1
+2026-07-11T13,ISNE,ISO New England,NG,Natural Gas,6709
+2026-07-11T13,ISNE,ISO New England,NUC,Nuclear,3675
+2026-07-11T13,ISNE,ISO New England,OIL,Petroleum,87
+2026-07-11T13,ISNE,ISO New England,OTH,Other,666
+2026-07-11T13,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-11T13,ISNE,ISO New England,SNB,Solar with integrated battery storage,8
+2026-07-11T13,ISNE,ISO New England,SUN,Solar,580
+2026-07-11T13,ISNE,ISO New England,WAT,Hydro,447
+2026-07-11T13,ISNE,ISO New England,WND,Wind,125
+2026-07-11T14,ISNE,ISO New England,BAT,Battery storage,3
+2026-07-11T14,ISNE,ISO New England,NG,Natural Gas,6448
+2026-07-11T14,ISNE,ISO New England,NUC,Nuclear,3666
+2026-07-11T14,ISNE,ISO New England,OIL,Petroleum,87
+2026-07-11T14,ISNE,ISO New England,OTH,Other,662
+2026-07-11T14,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-11T14,ISNE,ISO New England,SNB,Solar with integrated battery storage,11
+2026-07-11T14,ISNE,ISO New England,SUN,Solar,776
+2026-07-11T14,ISNE,ISO New England,WAT,Hydro,452
+2026-07-11T14,ISNE,ISO New England,WND,Wind,108
+2026-07-11T15,ISNE,ISO New England,BAT,Battery storage,10
+2026-07-11T15,ISNE,ISO New England,NG,Natural Gas,6384
+2026-07-11T15,ISNE,ISO New England,NUC,Nuclear,3677
+2026-07-11T15,ISNE,ISO New England,OIL,Petroleum,86
+2026-07-11T15,ISNE,ISO New England,OTH,Other,654
+2026-07-11T15,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-11T15,ISNE,ISO New England,SNB,Solar with integrated battery storage,13
+2026-07-11T15,ISNE,ISO New England,SUN,Solar,949
+2026-07-11T15,ISNE,ISO New England,WAT,Hydro,498
+2026-07-11T15,ISNE,ISO New England,WND,Wind,173
+2026-07-11T16,ISNE,ISO New England,BAT,Battery storage,5
+2026-07-11T16,ISNE,ISO New England,NG,Natural Gas,6890
+2026-07-11T16,ISNE,ISO New England,NUC,Nuclear,3657
+2026-07-11T16,ISNE,ISO New England,OIL,Petroleum,86
+2026-07-11T16,ISNE,ISO New England,OTH,Other,648
+2026-07-11T16,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-11T16,ISNE,ISO New England,SNB,Solar with integrated battery storage,14
+2026-07-11T16,ISNE,ISO New England,SUN,Solar,965
+2026-07-11T16,ISNE,ISO New England,WAT,Hydro,487
+2026-07-11T16,ISNE,ISO New England,WND,Wind,304
+2026-07-11T17,ISNE,ISO New England,BAT,Battery storage,5
+2026-07-11T17,ISNE,ISO New England,NG,Natural Gas,7355
+2026-07-11T17,ISNE,ISO New England,NUC,Nuclear,3636
+2026-07-11T17,ISNE,ISO New England,OIL,Petroleum,21
+2026-07-11T17,ISNE,ISO New England,OTH,Other,650
+2026-07-11T17,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-11T17,ISNE,ISO New England,SNB,Solar with integrated battery storage,14
+2026-07-11T17,ISNE,ISO New England,SUN,Solar,973
+2026-07-11T17,ISNE,ISO New England,WAT,Hydro,483
+2026-07-11T17,ISNE,ISO New England,WND,Wind,379
+2026-07-11T18,ISNE,ISO New England,BAT,Battery storage,7
+2026-07-11T18,ISNE,ISO New England,NG,Natural Gas,7613
+2026-07-11T18,ISNE,ISO New England,NUC,Nuclear,3635
+2026-07-11T18,ISNE,ISO New England,OIL,Petroleum,21
+2026-07-11T18,ISNE,ISO New England,OTH,Other,645
+2026-07-11T18,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-11T18,ISNE,ISO New England,SNB,Solar with integrated battery storage,12
+2026-07-11T18,ISNE,ISO New England,SUN,Solar,934
+2026-07-11T18,ISNE,ISO New England,WAT,Hydro,459
+2026-07-11T18,ISNE,ISO New England,WND,Wind,408
+2026-07-11T19,ISNE,ISO New England,BAT,Battery storage,3
+2026-07-11T19,ISNE,ISO New England,NG,Natural Gas,8475
+2026-07-11T19,ISNE,ISO New England,NUC,Nuclear,3620
+2026-07-11T19,ISNE,ISO New England,OIL,Petroleum,21
+2026-07-11T19,ISNE,ISO New England,OTH,Other,630
+2026-07-11T19,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-11T19,ISNE,ISO New England,SNB,Solar with integrated battery storage,12
+2026-07-11T19,ISNE,ISO New England,SUN,Solar,878
+2026-07-11T19,ISNE,ISO New England,WAT,Hydro,444
+2026-07-11T19,ISNE,ISO New England,WND,Wind,423
+2026-07-11T20,ISNE,ISO New England,BAT,Battery storage,9
+2026-07-11T20,ISNE,ISO New England,NG,Natural Gas,9580
+2026-07-11T20,ISNE,ISO New England,NUC,Nuclear,3602
+2026-07-11T20,ISNE,ISO New England,OIL,Petroleum,21
+2026-07-11T20,ISNE,ISO New England,OTH,Other,627
+2026-07-11T20,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-11T20,ISNE,ISO New England,SNB,Solar with integrated battery storage,13
+2026-07-11T20,ISNE,ISO New England,SUN,Solar,739
+2026-07-11T20,ISNE,ISO New England,WAT,Hydro,432
+2026-07-11T20,ISNE,ISO New England,WND,Wind,405
+2026-07-11T21,ISNE,ISO New England,BAT,Battery storage,13
+2026-07-11T21,ISNE,ISO New England,NG,Natural Gas,10378
+2026-07-11T21,ISNE,ISO New England,NUC,Nuclear,3538
+2026-07-11T21,ISNE,ISO New England,OIL,Petroleum,21
+2026-07-11T21,ISNE,ISO New England,OTH,Other,616
+2026-07-11T21,ISNE,ISO New England,PS,Pumped storage,259
+2026-07-11T21,ISNE,ISO New England,SNB,Solar with integrated battery storage,10
+2026-07-11T21,ISNE,ISO New England,SUN,Solar,624
+2026-07-11T21,ISNE,ISO New England,WAT,Hydro,437
+2026-07-11T21,ISNE,ISO New England,WND,Wind,403
+2026-07-11T22,ISNE,ISO New England,BAT,Battery storage,29
+2026-07-11T22,ISNE,ISO New England,NG,Natural Gas,10426
+2026-07-11T22,ISNE,ISO New England,NUC,Nuclear,3576
+2026-07-11T22,ISNE,ISO New England,OIL,Petroleum,21
+2026-07-11T22,ISNE,ISO New England,OTH,Other,631
+2026-07-11T22,ISNE,ISO New England,PS,Pumped storage,752
+2026-07-11T22,ISNE,ISO New England,SNB,Solar with integrated battery storage,9
+2026-07-11T22,ISNE,ISO New England,SUN,Solar,429
+2026-07-11T22,ISNE,ISO New England,WAT,Hydro,539
+2026-07-11T22,ISNE,ISO New England,WND,Wind,473
+2026-07-11T23,ISNE,ISO New England,BAT,Battery storage,35
+2026-07-11T23,ISNE,ISO New England,NG,Natural Gas,10578
+2026-07-11T23,ISNE,ISO New England,NUC,Nuclear,3555
+2026-07-11T23,ISNE,ISO New England,OIL,Petroleum,21
+2026-07-11T23,ISNE,ISO New England,OTH,Other,638
+2026-07-11T23,ISNE,ISO New England,PS,Pumped storage,1222
+2026-07-11T23,ISNE,ISO New England,SNB,Solar with integrated battery storage,7
+2026-07-11T23,ISNE,ISO New England,SUN,Solar,207
+2026-07-11T23,ISNE,ISO New England,WAT,Hydro,612
+2026-07-11T23,ISNE,ISO New England,WND,Wind,426
+2026-07-12T00,ISNE,ISO New England,BAT,Battery storage,12
+2026-07-12T00,ISNE,ISO New England,NG,Natural Gas,10428
+2026-07-12T00,ISNE,ISO New England,NUC,Nuclear,3552
+2026-07-12T00,ISNE,ISO New England,OIL,Petroleum,21
+2026-07-12T00,ISNE,ISO New England,OTH,Other,641
+2026-07-12T00,ISNE,ISO New England,PS,Pumped storage,1106
+2026-07-12T00,ISNE,ISO New England,SNB,Solar with integrated battery storage,5
+2026-07-12T00,ISNE,ISO New England,SUN,Solar,94
+2026-07-12T00,ISNE,ISO New England,WAT,Hydro,646
+2026-07-12T00,ISNE,ISO New England,WND,Wind,404
+2026-07-12T01,ISNE,ISO New England,BAT,Battery storage,11
+2026-07-12T01,ISNE,ISO New England,NG,Natural Gas,10410
+2026-07-12T01,ISNE,ISO New England,NUC,Nuclear,3572
+2026-07-12T01,ISNE,ISO New England,OIL,Petroleum,21
+2026-07-12T01,ISNE,ISO New England,OTH,Other,614
+2026-07-12T01,ISNE,ISO New England,PS,Pumped storage,770
+2026-07-12T01,ISNE,ISO New England,SNB,Solar with integrated battery storage,2
+2026-07-12T01,ISNE,ISO New England,SUN,Solar,22
+2026-07-12T01,ISNE,ISO New England,WAT,Hydro,609
+2026-07-12T01,ISNE,ISO New England,WND,Wind,353
+2026-07-12T02,ISNE,ISO New England,BAT,Battery storage,15
+2026-07-12T02,ISNE,ISO New England,NG,Natural Gas,10249
+2026-07-12T02,ISNE,ISO New England,NUC,Nuclear,3572
+2026-07-12T02,ISNE,ISO New England,OIL,Petroleum,21
+2026-07-12T02,ISNE,ISO New England,OTH,Other,618
+2026-07-12T02,ISNE,ISO New England,PS,Pumped storage,320
+2026-07-12T02,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-12T02,ISNE,ISO New England,SUN,Solar,16
+2026-07-12T02,ISNE,ISO New England,WAT,Hydro,436
+2026-07-12T02,ISNE,ISO New England,WND,Wind,394
+2026-07-12T03,ISNE,ISO New England,BAT,Battery storage,23
+2026-07-12T03,ISNE,ISO New England,NG,Natural Gas,9498
+2026-07-12T03,ISNE,ISO New England,NUC,Nuclear,3519
+2026-07-12T03,ISNE,ISO New England,OIL,Petroleum,21
+2026-07-12T03,ISNE,ISO New England,OTH,Other,605
+2026-07-12T03,ISNE,ISO New England,PS,Pumped storage,316
+2026-07-12T03,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-12T03,ISNE,ISO New England,SUN,Solar,16
+2026-07-12T03,ISNE,ISO New England,WAT,Hydro,411
+2026-07-12T03,ISNE,ISO New England,WND,Wind,361
+2026-07-12T04,ISNE,ISO New England,BAT,Battery storage,16
+2026-07-12T04,ISNE,ISO New England,NG,Natural Gas,8627
+2026-07-12T04,ISNE,ISO New England,NUC,Nuclear,3523
+2026-07-12T04,ISNE,ISO New England,OIL,Petroleum,21
+2026-07-12T04,ISNE,ISO New England,OTH,Other,566
+2026-07-12T04,ISNE,ISO New England,PS,Pumped storage,316
+2026-07-12T04,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-12T04,ISNE,ISO New England,SUN,Solar,16
+2026-07-12T04,ISNE,ISO New England,WAT,Hydro,393
+2026-07-12T04,ISNE,ISO New England,WND,Wind,301
+2026-07-12T05,ISNE,ISO New England,BAT,Battery storage,5
+2026-07-12T05,ISNE,ISO New England,NG,Natural Gas,7702
+2026-07-12T05,ISNE,ISO New England,NUC,Nuclear,3640
+2026-07-12T05,ISNE,ISO New England,OTH,Other,587
+2026-07-12T05,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-12T05,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-12T05,ISNE,ISO New England,SUN,Solar,11
+2026-07-12T05,ISNE,ISO New England,WAT,Hydro,402
+2026-07-12T05,ISNE,ISO New England,WND,Wind,275
+2026-07-12T06,ISNE,ISO New England,BAT,Battery storage,13
+2026-07-12T06,ISNE,ISO New England,NG,Natural Gas,7210
+2026-07-12T06,ISNE,ISO New England,NUC,Nuclear,3664
+2026-07-12T06,ISNE,ISO New England,OTH,Other,618
+2026-07-12T06,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-12T06,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-12T06,ISNE,ISO New England,SUN,Solar,9
+2026-07-12T06,ISNE,ISO New England,WAT,Hydro,410
+2026-07-12T06,ISNE,ISO New England,WND,Wind,234
+2026-07-12T07,ISNE,ISO New England,BAT,Battery storage,27
+2026-07-12T07,ISNE,ISO New England,NG,Natural Gas,7358
+2026-07-12T07,ISNE,ISO New England,NUC,Nuclear,3650
+2026-07-12T07,ISNE,ISO New England,OTH,Other,592
+2026-07-12T07,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-12T07,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-12T07,ISNE,ISO New England,SUN,Solar,9
+2026-07-12T07,ISNE,ISO New England,WAT,Hydro,406
+2026-07-12T07,ISNE,ISO New England,WND,Wind,226
+2026-07-12T08,ISNE,ISO New England,BAT,Battery storage,6
+2026-07-12T08,ISNE,ISO New England,NG,Natural Gas,6821
+2026-07-12T08,ISNE,ISO New England,NUC,Nuclear,3677
+2026-07-12T08,ISNE,ISO New England,OTH,Other,576
+2026-07-12T08,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-12T08,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-12T08,ISNE,ISO New England,SUN,Solar,9
+2026-07-12T08,ISNE,ISO New England,WAT,Hydro,400
+2026-07-12T08,ISNE,ISO New England,WND,Wind,273
+2026-07-12T09,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-12T09,ISNE,ISO New England,NG,Natural Gas,6435
+2026-07-12T09,ISNE,ISO New England,NUC,Nuclear,3685
+2026-07-12T09,ISNE,ISO New England,OTH,Other,579
+2026-07-12T09,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-12T09,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-12T09,ISNE,ISO New England,SUN,Solar,9
+2026-07-12T09,ISNE,ISO New England,WAT,Hydro,397
+2026-07-12T09,ISNE,ISO New England,WND,Wind,270
+2026-07-12T10,ISNE,ISO New England,BAT,Battery storage,2
+2026-07-12T10,ISNE,ISO New England,NG,Natural Gas,6422
+2026-07-12T10,ISNE,ISO New England,NUC,Nuclear,3692
+2026-07-12T10,ISNE,ISO New England,OTH,Other,582
+2026-07-12T10,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-12T10,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-12T10,ISNE,ISO New England,SUN,Solar,18
+2026-07-12T10,ISNE,ISO New England,WAT,Hydro,392
+2026-07-12T10,ISNE,ISO New England,WND,Wind,217
+2026-07-12T11,ISNE,ISO New England,BAT,Battery storage,7
+2026-07-12T11,ISNE,ISO New England,NG,Natural Gas,6168
+2026-07-12T11,ISNE,ISO New England,NUC,Nuclear,3705
+2026-07-12T11,ISNE,ISO New England,OTH,Other,582
+2026-07-12T11,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-12T11,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-12T11,ISNE,ISO New England,SUN,Solar,130
+2026-07-12T11,ISNE,ISO New England,WAT,Hydro,396
+2026-07-12T11,ISNE,ISO New England,WND,Wind,230
+2026-07-12T12,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-12T12,ISNE,ISO New England,NG,Natural Gas,5508
+2026-07-12T12,ISNE,ISO New England,NUC,Nuclear,3707
+2026-07-12T12,ISNE,ISO New England,OTH,Other,578
+2026-07-12T12,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-12T12,ISNE,ISO New England,SNB,Solar with integrated battery storage,4
+2026-07-12T12,ISNE,ISO New England,SUN,Solar,381
+2026-07-12T12,ISNE,ISO New England,WAT,Hydro,405
+2026-07-12T12,ISNE,ISO New England,WND,Wind,172
+2026-07-12T13,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-12T13,ISNE,ISO New England,NG,Natural Gas,5249
+2026-07-12T13,ISNE,ISO New England,NUC,Nuclear,3721
+2026-07-12T13,ISNE,ISO New England,OTH,Other,583
+2026-07-12T13,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-12T13,ISNE,ISO New England,SNB,Solar with integrated battery storage,9
+2026-07-12T13,ISNE,ISO New England,SUN,Solar,673
+2026-07-12T13,ISNE,ISO New England,WAT,Hydro,396
+2026-07-12T13,ISNE,ISO New England,WND,Wind,117
+2026-07-12T14,ISNE,ISO New England,BAT,Battery storage,10
+2026-07-12T14,ISNE,ISO New England,NG,Natural Gas,5165
+2026-07-12T14,ISNE,ISO New England,NUC,Nuclear,3723
+2026-07-12T14,ISNE,ISO New England,OTH,Other,575
+2026-07-12T14,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-12T14,ISNE,ISO New England,SNB,Solar with integrated battery storage,12
+2026-07-12T14,ISNE,ISO New England,SUN,Solar,902
+2026-07-12T14,ISNE,ISO New England,WAT,Hydro,400
+2026-07-12T14,ISNE,ISO New England,WND,Wind,107
+2026-07-12T15,ISNE,ISO New England,BAT,Battery storage,7
+2026-07-12T15,ISNE,ISO New England,NG,Natural Gas,5410
+2026-07-12T15,ISNE,ISO New England,NUC,Nuclear,3706
+2026-07-12T15,ISNE,ISO New England,OTH,Other,565
+2026-07-12T15,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-12T15,ISNE,ISO New England,SNB,Solar with integrated battery storage,14
+2026-07-12T15,ISNE,ISO New England,SUN,Solar,1033
+2026-07-12T15,ISNE,ISO New England,WAT,Hydro,439
+2026-07-12T15,ISNE,ISO New England,WND,Wind,138
+2026-07-12T16,ISNE,ISO New England,BAT,Battery storage,8
+2026-07-12T16,ISNE,ISO New England,NG,Natural Gas,5660
+2026-07-12T16,ISNE,ISO New England,NUC,Nuclear,3683
+2026-07-12T16,ISNE,ISO New England,OTH,Other,564
+2026-07-12T16,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-12T16,ISNE,ISO New England,SNB,Solar with integrated battery storage,14
+2026-07-12T16,ISNE,ISO New England,SUN,Solar,1038
+2026-07-12T16,ISNE,ISO New England,WAT,Hydro,439
+2026-07-12T16,ISNE,ISO New England,WND,Wind,189
+2026-07-12T17,ISNE,ISO New England,BAT,Battery storage,15
+2026-07-12T17,ISNE,ISO New England,NG,Natural Gas,6410
+2026-07-12T17,ISNE,ISO New England,NUC,Nuclear,3685
+2026-07-12T17,ISNE,ISO New England,OTH,Other,569
+2026-07-12T17,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-12T17,ISNE,ISO New England,SNB,Solar with integrated battery storage,13
+2026-07-12T17,ISNE,ISO New England,SUN,Solar,969
+2026-07-12T17,ISNE,ISO New England,WAT,Hydro,443
+2026-07-12T17,ISNE,ISO New England,WND,Wind,146
+2026-07-12T18,ISNE,ISO New England,BAT,Battery storage,25
+2026-07-12T18,ISNE,ISO New England,NG,Natural Gas,6827
+2026-07-12T18,ISNE,ISO New England,NUC,Nuclear,3655
+2026-07-12T18,ISNE,ISO New England,OTH,Other,583
+2026-07-12T18,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-12T18,ISNE,ISO New England,SNB,Solar with integrated battery storage,13
+2026-07-12T18,ISNE,ISO New England,SUN,Solar,973
+2026-07-12T18,ISNE,ISO New England,WAT,Hydro,420
+2026-07-12T18,ISNE,ISO New England,WND,Wind,85
+2026-07-12T19,ISNE,ISO New England,BAT,Battery storage,14
+2026-07-12T19,ISNE,ISO New England,NG,Natural Gas,7865
+2026-07-12T19,ISNE,ISO New England,NUC,Nuclear,3638
+2026-07-12T19,ISNE,ISO New England,OTH,Other,579
+2026-07-12T19,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-12T19,ISNE,ISO New England,SNB,Solar with integrated battery storage,13
+2026-07-12T19,ISNE,ISO New England,SUN,Solar,898
+2026-07-12T19,ISNE,ISO New England,WAT,Hydro,404
+2026-07-12T19,ISNE,ISO New England,WND,Wind,35
+2026-07-12T20,ISNE,ISO New England,BAT,Battery storage,16
+2026-07-12T20,ISNE,ISO New England,NG,Natural Gas,8711
+2026-07-12T20,ISNE,ISO New England,NUC,Nuclear,3534
+2026-07-12T20,ISNE,ISO New England,OTH,Other,558
+2026-07-12T20,ISNE,ISO New England,PS,Pumped storage,352
+2026-07-12T20,ISNE,ISO New England,SNB,Solar with integrated battery storage,12
+2026-07-12T20,ISNE,ISO New England,SUN,Solar,847
+2026-07-12T20,ISNE,ISO New England,WAT,Hydro,365
+2026-07-12T20,ISNE,ISO New England,WND,Wind,46
+2026-07-12T21,ISNE,ISO New England,BAT,Battery storage,10
+2026-07-12T21,ISNE,ISO New England,NG,Natural Gas,10179
+2026-07-12T21,ISNE,ISO New England,NUC,Nuclear,3585
+2026-07-12T21,ISNE,ISO New England,OTH,Other,564
+2026-07-12T21,ISNE,ISO New England,PS,Pumped storage,437
+2026-07-12T21,ISNE,ISO New England,SNB,Solar with integrated battery storage,13
+2026-07-12T21,ISNE,ISO New England,SUN,Solar,742
+2026-07-12T21,ISNE,ISO New England,WAT,Hydro,386
+2026-07-12T21,ISNE,ISO New England,WND,Wind,70
+2026-07-12T22,ISNE,ISO New England,BAT,Battery storage,7
+2026-07-12T22,ISNE,ISO New England,NG,Natural Gas,10518
+2026-07-12T22,ISNE,ISO New England,NUC,Nuclear,3561
+2026-07-12T22,ISNE,ISO New England,OTH,Other,563
+2026-07-12T22,ISNE,ISO New England,PS,Pumped storage,964
+2026-07-12T22,ISNE,ISO New England,SNB,Solar with integrated battery storage,10
+2026-07-12T22,ISNE,ISO New England,SUN,Solar,551
+2026-07-12T22,ISNE,ISO New England,WAT,Hydro,413
+2026-07-12T22,ISNE,ISO New England,WND,Wind,81
+2026-07-12T23,ISNE,ISO New England,BAT,Battery storage,19
+2026-07-12T23,ISNE,ISO New England,NG,Natural Gas,10921
+2026-07-12T23,ISNE,ISO New England,NUC,Nuclear,3558
+2026-07-12T23,ISNE,ISO New England,OTH,Other,532
+2026-07-12T23,ISNE,ISO New England,PS,Pumped storage,1419
+2026-07-12T23,ISNE,ISO New England,SNB,Solar with integrated battery storage,7
+2026-07-12T23,ISNE,ISO New England,SUN,Solar,301
+2026-07-12T23,ISNE,ISO New England,WAT,Hydro,526
+2026-07-12T23,ISNE,ISO New England,WND,Wind,90
+2026-07-13T00,ISNE,ISO New England,BAT,Battery storage,16
+2026-07-13T00,ISNE,ISO New England,NG,Natural Gas,11233
+2026-07-13T00,ISNE,ISO New England,NUC,Nuclear,3549
+2026-07-13T00,ISNE,ISO New England,OTH,Other,541
+2026-07-13T00,ISNE,ISO New England,PS,Pumped storage,1467
+2026-07-13T00,ISNE,ISO New England,SNB,Solar with integrated battery storage,5
+2026-07-13T00,ISNE,ISO New England,SUN,Solar,109
+2026-07-13T00,ISNE,ISO New England,WAT,Hydro,604
+2026-07-13T00,ISNE,ISO New England,WND,Wind,92
+2026-07-13T01,ISNE,ISO New England,BAT,Battery storage,14
+2026-07-13T01,ISNE,ISO New England,NG,Natural Gas,10942
+2026-07-13T01,ISNE,ISO New England,NUC,Nuclear,3553
+2026-07-13T01,ISNE,ISO New England,OTH,Other,553
+2026-07-13T01,ISNE,ISO New England,PS,Pumped storage,898
+2026-07-13T01,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-13T01,ISNE,ISO New England,SUN,Solar,40
+2026-07-13T01,ISNE,ISO New England,WAT,Hydro,587
+2026-07-13T01,ISNE,ISO New England,WND,Wind,152
+2026-07-13T02,ISNE,ISO New England,BAT,Battery storage,3
+2026-07-13T02,ISNE,ISO New England,NG,Natural Gas,10837
+2026-07-13T02,ISNE,ISO New England,NUC,Nuclear,3562
+2026-07-13T02,ISNE,ISO New England,OTH,Other,561
+2026-07-13T02,ISNE,ISO New England,PS,Pumped storage,221
+2026-07-13T02,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-13T02,ISNE,ISO New England,SUN,Solar,34
+2026-07-13T02,ISNE,ISO New England,WAT,Hydro,389
+2026-07-13T02,ISNE,ISO New England,WND,Wind,264
+2026-07-13T03,ISNE,ISO New England,BAT,Battery storage,11
+2026-07-13T03,ISNE,ISO New England,NG,Natural Gas,9762
+2026-07-13T03,ISNE,ISO New England,NUC,Nuclear,3586
+2026-07-13T03,ISNE,ISO New England,OTH,Other,590
+2026-07-13T03,ISNE,ISO New England,PS,Pumped storage,142
+2026-07-13T03,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-13T03,ISNE,ISO New England,SUN,Solar,34
+2026-07-13T03,ISNE,ISO New England,WAT,Hydro,371
+2026-07-13T03,ISNE,ISO New England,WND,Wind,383
+2026-07-13T04,ISNE,ISO New England,BAT,Battery storage,5
+2026-07-13T04,ISNE,ISO New England,NG,Natural Gas,8612
+2026-07-13T04,ISNE,ISO New England,NUC,Nuclear,3573
+2026-07-13T04,ISNE,ISO New England,OTH,Other,591
+2026-07-13T04,ISNE,ISO New England,PS,Pumped storage,141
+2026-07-13T04,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-13T04,ISNE,ISO New England,SUN,Solar,34
+2026-07-13T04,ISNE,ISO New England,WAT,Hydro,363
+2026-07-13T04,ISNE,ISO New England,WND,Wind,444
+2026-07-13T05,ISNE,ISO New England,BAT,Battery storage,10
+2026-07-13T05,ISNE,ISO New England,NG,Natural Gas,7721
+2026-07-13T05,ISNE,ISO New England,NUC,Nuclear,3637
+2026-07-13T05,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-13T05,ISNE,ISO New England,OTH,Other,580
+2026-07-13T05,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-13T05,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-13T05,ISNE,ISO New England,SUN,Solar,28
+2026-07-13T05,ISNE,ISO New England,WAT,Hydro,374
+2026-07-13T05,ISNE,ISO New England,WND,Wind,465
+2026-07-13T06,ISNE,ISO New England,BAT,Battery storage,11
+2026-07-13T06,ISNE,ISO New England,NG,Natural Gas,7023
+2026-07-13T06,ISNE,ISO New England,NUC,Nuclear,3652
+2026-07-13T06,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-13T06,ISNE,ISO New England,OTH,Other,578
+2026-07-13T06,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-13T06,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-13T06,ISNE,ISO New England,SUN,Solar,27
+2026-07-13T06,ISNE,ISO New England,WAT,Hydro,379
+2026-07-13T06,ISNE,ISO New England,WND,Wind,441
+2026-07-13T07,ISNE,ISO New England,BAT,Battery storage,17
+2026-07-13T07,ISNE,ISO New England,NG,Natural Gas,6843
+2026-07-13T07,ISNE,ISO New England,NUC,Nuclear,3672
+2026-07-13T07,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-13T07,ISNE,ISO New England,OTH,Other,569
+2026-07-13T07,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-13T07,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-13T07,ISNE,ISO New England,SUN,Solar,28
+2026-07-13T07,ISNE,ISO New England,WAT,Hydro,383
+2026-07-13T07,ISNE,ISO New England,WND,Wind,390
+2026-07-13T08,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-13T08,ISNE,ISO New England,NG,Natural Gas,6595
+2026-07-13T08,ISNE,ISO New England,NUC,Nuclear,3675
+2026-07-13T08,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-13T08,ISNE,ISO New England,OTH,Other,568
+2026-07-13T08,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-13T08,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-13T08,ISNE,ISO New England,SUN,Solar,28
+2026-07-13T08,ISNE,ISO New England,WAT,Hydro,383
+2026-07-13T08,ISNE,ISO New England,WND,Wind,369
+2026-07-13T09,ISNE,ISO New England,BAT,Battery storage,11
+2026-07-13T09,ISNE,ISO New England,NG,Natural Gas,6516
+2026-07-13T09,ISNE,ISO New England,NUC,Nuclear,3685
+2026-07-13T09,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-13T09,ISNE,ISO New England,OTH,Other,573
+2026-07-13T09,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-13T09,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-13T09,ISNE,ISO New England,SUN,Solar,28
+2026-07-13T09,ISNE,ISO New England,WAT,Hydro,381
+2026-07-13T09,ISNE,ISO New England,WND,Wind,378
+2026-07-13T10,ISNE,ISO New England,BAT,Battery storage,2
+2026-07-13T10,ISNE,ISO New England,NG,Natural Gas,7020
+2026-07-13T10,ISNE,ISO New England,NUC,Nuclear,3678
+2026-07-13T10,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-13T10,ISNE,ISO New England,OTH,Other,572
+2026-07-13T10,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-13T10,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-13T10,ISNE,ISO New England,SUN,Solar,36
+2026-07-13T10,ISNE,ISO New England,WAT,Hydro,380
+2026-07-13T10,ISNE,ISO New England,WND,Wind,363
+2026-07-13T11,ISNE,ISO New England,BAT,Battery storage,15
+2026-07-13T11,ISNE,ISO New England,NG,Natural Gas,7531
+2026-07-13T11,ISNE,ISO New England,NUC,Nuclear,3656
+2026-07-13T11,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-13T11,ISNE,ISO New England,OTH,Other,576
+2026-07-13T11,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-13T11,ISNE,ISO New England,SNB,Solar with integrated battery storage,1
+2026-07-13T11,ISNE,ISO New England,SUN,Solar,145
+2026-07-13T11,ISNE,ISO New England,WAT,Hydro,369
+2026-07-13T11,ISNE,ISO New England,WND,Wind,309
+2026-07-13T12,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-13T12,ISNE,ISO New England,NG,Natural Gas,7492
+2026-07-13T12,ISNE,ISO New England,NUC,Nuclear,3649
+2026-07-13T12,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-13T12,ISNE,ISO New England,OTH,Other,584
+2026-07-13T12,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-13T12,ISNE,ISO New England,SNB,Solar with integrated battery storage,3
+2026-07-13T12,ISNE,ISO New England,SUN,Solar,347
+2026-07-13T12,ISNE,ISO New England,WAT,Hydro,376
+2026-07-13T12,ISNE,ISO New England,WND,Wind,248
+2026-07-13T13,ISNE,ISO New England,BAT,Battery storage,5
+2026-07-13T13,ISNE,ISO New England,NG,Natural Gas,7423
+2026-07-13T13,ISNE,ISO New England,NUC,Nuclear,3653
+2026-07-13T13,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-13T13,ISNE,ISO New England,OTH,Other,589
+2026-07-13T13,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-13T13,ISNE,ISO New England,SNB,Solar with integrated battery storage,8
+2026-07-13T13,ISNE,ISO New England,SUN,Solar,615
+2026-07-13T13,ISNE,ISO New England,WAT,Hydro,375
+2026-07-13T13,ISNE,ISO New England,WND,Wind,141
+2026-07-13T14,ISNE,ISO New England,BAT,Battery storage,2
+2026-07-13T14,ISNE,ISO New England,NG,Natural Gas,7513
+2026-07-13T14,ISNE,ISO New England,NUC,Nuclear,3642
+2026-07-13T14,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-13T14,ISNE,ISO New England,OTH,Other,593
+2026-07-13T14,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-13T14,ISNE,ISO New England,SNB,Solar with integrated battery storage,12
+2026-07-13T14,ISNE,ISO New England,SUN,Solar,793
+2026-07-13T14,ISNE,ISO New England,WAT,Hydro,376
+2026-07-13T14,ISNE,ISO New England,WND,Wind,113
+2026-07-13T15,ISNE,ISO New England,BAT,Battery storage,39
+2026-07-13T15,ISNE,ISO New England,NG,Natural Gas,7743
+2026-07-13T15,ISNE,ISO New England,NUC,Nuclear,3637
+2026-07-13T15,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-13T15,ISNE,ISO New England,OTH,Other,583
+2026-07-13T15,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-13T15,ISNE,ISO New England,SNB,Solar with integrated battery storage,12
+2026-07-13T15,ISNE,ISO New England,SUN,Solar,888
+2026-07-13T15,ISNE,ISO New England,WAT,Hydro,416
+2026-07-13T15,ISNE,ISO New England,WND,Wind,173
+2026-07-13T16,ISNE,ISO New England,BAT,Battery storage,11
+2026-07-13T16,ISNE,ISO New England,NG,Natural Gas,8329
+2026-07-13T16,ISNE,ISO New England,NUC,Nuclear,3617
+2026-07-13T16,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-13T16,ISNE,ISO New England,OTH,Other,577
+2026-07-13T16,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-13T16,ISNE,ISO New England,SNB,Solar with integrated battery storage,10
+2026-07-13T16,ISNE,ISO New England,SUN,Solar,946
+2026-07-13T16,ISNE,ISO New England,WAT,Hydro,416
+2026-07-13T16,ISNE,ISO New England,WND,Wind,247
+2026-07-13T17,ISNE,ISO New England,BAT,Battery storage,15
+2026-07-13T17,ISNE,ISO New England,NG,Natural Gas,8771
+2026-07-13T17,ISNE,ISO New England,NUC,Nuclear,3603
+2026-07-13T17,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-13T17,ISNE,ISO New England,OTH,Other,575
+2026-07-13T17,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-13T17,ISNE,ISO New England,SNB,Solar with integrated battery storage,9
+2026-07-13T17,ISNE,ISO New England,SUN,Solar,930
+2026-07-13T17,ISNE,ISO New England,WAT,Hydro,408
+2026-07-13T17,ISNE,ISO New England,WND,Wind,398
+2026-07-13T18,ISNE,ISO New England,BAT,Battery storage,20
+2026-07-13T18,ISNE,ISO New England,NG,Natural Gas,9255
+2026-07-13T18,ISNE,ISO New England,NUC,Nuclear,3594
+2026-07-13T18,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-13T18,ISNE,ISO New England,OTH,Other,565
+2026-07-13T18,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-13T18,ISNE,ISO New England,SNB,Solar with integrated battery storage,11
+2026-07-13T18,ISNE,ISO New England,SUN,Solar,942
+2026-07-13T18,ISNE,ISO New England,WAT,Hydro,346
+2026-07-13T18,ISNE,ISO New England,WND,Wind,549
+2026-07-13T19,ISNE,ISO New England,BAT,Battery storage,6
+2026-07-13T19,ISNE,ISO New England,NG,Natural Gas,9864
+2026-07-13T19,ISNE,ISO New England,NUC,Nuclear,3580
+2026-07-13T19,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-13T19,ISNE,ISO New England,OTH,Other,555
+2026-07-13T19,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-13T19,ISNE,ISO New England,SNB,Solar with integrated battery storage,11
+2026-07-13T19,ISNE,ISO New England,SUN,Solar,913
+2026-07-13T19,ISNE,ISO New England,WAT,Hydro,348
+2026-07-13T19,ISNE,ISO New England,WND,Wind,628
+2026-07-13T20,ISNE,ISO New England,BAT,Battery storage,3
+2026-07-13T20,ISNE,ISO New England,NG,Natural Gas,10658
+2026-07-13T20,ISNE,ISO New England,NUC,Nuclear,3530
+2026-07-13T20,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-13T20,ISNE,ISO New England,OTH,Other,541
+2026-07-13T20,ISNE,ISO New England,PS,Pumped storage,338
+2026-07-13T20,ISNE,ISO New England,SNB,Solar with integrated battery storage,10
+2026-07-13T20,ISNE,ISO New England,SUN,Solar,791
+2026-07-13T20,ISNE,ISO New England,WAT,Hydro,344
+2026-07-13T20,ISNE,ISO New England,WND,Wind,610
+2026-07-13T21,ISNE,ISO New England,BAT,Battery storage,50
+2026-07-13T21,ISNE,ISO New England,NG,Natural Gas,10703
+2026-07-13T21,ISNE,ISO New England,NUC,Nuclear,3538
+2026-07-13T21,ISNE,ISO New England,OIL,Petroleum,0
+2026-07-13T21,ISNE,ISO New England,OTH,Other,545
+2026-07-13T21,ISNE,ISO New England,PS,Pumped storage,1455
+2026-07-13T21,ISNE,ISO New England,SNB,Solar with integrated battery storage,12
+2026-07-13T21,ISNE,ISO New England,SUN,Solar,697
+2026-07-13T21,ISNE,ISO New England,WAT,Hydro,366
+2026-07-13T21,ISNE,ISO New England,WND,Wind,694
+2026-07-13T22,ISNE,ISO New England,BAT,Battery storage,228
+2026-07-13T22,ISNE,ISO New England,NG,Natural Gas,11123
+2026-07-13T22,ISNE,ISO New England,NUC,Nuclear,3523
+2026-07-13T22,ISNE,ISO New England,OIL,Petroleum,39
+2026-07-13T22,ISNE,ISO New England,OTH,Other,540
+2026-07-13T22,ISNE,ISO New England,PS,Pumped storage,1749
+2026-07-13T22,ISNE,ISO New England,SNB,Solar with integrated battery storage,10
+2026-07-13T22,ISNE,ISO New England,SUN,Solar,486
+2026-07-13T22,ISNE,ISO New England,WAT,Hydro,409
+2026-07-13T22,ISNE,ISO New England,WND,Wind,719
+2026-07-13T23,ISNE,ISO New England,BAT,Battery storage,171
+2026-07-13T23,ISNE,ISO New England,NG,Natural Gas,11432
+2026-07-13T23,ISNE,ISO New England,NUC,Nuclear,3525
+2026-07-13T23,ISNE,ISO New England,OIL,Petroleum,4
+2026-07-13T23,ISNE,ISO New England,OTH,Other,543
+2026-07-13T23,ISNE,ISO New England,PS,Pumped storage,1792
+2026-07-13T23,ISNE,ISO New England,SNB,Solar with integrated battery storage,10
+2026-07-13T23,ISNE,ISO New England,SUN,Solar,203
+2026-07-13T23,ISNE,ISO New England,WAT,Hydro,553
+2026-07-13T23,ISNE,ISO New England,WND,Wind,811
+2026-07-14T00,ISNE,ISO New England,BAT,Battery storage,66
+2026-07-14T00,ISNE,ISO New England,NG,Natural Gas,11270
+2026-07-14T00,ISNE,ISO New England,NUC,Nuclear,3529
+2026-07-14T00,ISNE,ISO New England,OIL,Petroleum,5
+2026-07-14T00,ISNE,ISO New England,OTH,Other,545
+2026-07-14T00,ISNE,ISO New England,PS,Pumped storage,1560
+2026-07-14T00,ISNE,ISO New England,SNB,Solar with integrated battery storage,5
+2026-07-14T00,ISNE,ISO New England,SUN,Solar,53
+2026-07-14T00,ISNE,ISO New England,WAT,Hydro,608
+2026-07-14T00,ISNE,ISO New England,WND,Wind,978
+2026-07-14T01,ISNE,ISO New England,BAT,Battery storage,36
+2026-07-14T01,ISNE,ISO New England,NG,Natural Gas,11304
+2026-07-14T01,ISNE,ISO New England,NUC,Nuclear,3538
+2026-07-14T01,ISNE,ISO New England,OIL,Petroleum,4
+2026-07-14T01,ISNE,ISO New England,OTH,Other,554
+2026-07-14T01,ISNE,ISO New England,PS,Pumped storage,1122
+2026-07-14T01,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-14T01,ISNE,ISO New England,SUN,Solar,5
+2026-07-14T01,ISNE,ISO New England,WAT,Hydro,582
+2026-07-14T01,ISNE,ISO New England,WND,Wind,1008
+2026-07-14T02,ISNE,ISO New England,BAT,Battery storage,44
+2026-07-14T02,ISNE,ISO New England,NG,Natural Gas,11377
+2026-07-14T02,ISNE,ISO New England,NUC,Nuclear,3507
+2026-07-14T02,ISNE,ISO New England,OIL,Petroleum,5
+2026-07-14T02,ISNE,ISO New England,OTH,Other,564
+2026-07-14T02,ISNE,ISO New England,PS,Pumped storage,745
+2026-07-14T02,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-14T02,ISNE,ISO New England,SUN,Solar,1
+2026-07-14T02,ISNE,ISO New England,WAT,Hydro,426
+2026-07-14T02,ISNE,ISO New England,WND,Wind,952
+2026-07-14T03,ISNE,ISO New England,BAT,Battery storage,22
+2026-07-14T03,ISNE,ISO New England,NG,Natural Gas,10978
+2026-07-14T03,ISNE,ISO New England,NUC,Nuclear,3547
+2026-07-14T03,ISNE,ISO New England,OIL,Petroleum,4
+2026-07-14T03,ISNE,ISO New England,OTH,Other,579
+2026-07-14T03,ISNE,ISO New England,PS,Pumped storage,73
+2026-07-14T03,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-14T03,ISNE,ISO New England,SUN,Solar,1
+2026-07-14T03,ISNE,ISO New England,WAT,Hydro,388
+2026-07-14T03,ISNE,ISO New England,WND,Wind,821
+2026-07-14T04,ISNE,ISO New England,BAT,Battery storage,8
+2026-07-14T04,ISNE,ISO New England,NG,Natural Gas,9823
+2026-07-14T04,ISNE,ISO New England,NUC,Nuclear,3574
+2026-07-14T04,ISNE,ISO New England,OIL,Petroleum,4
+2026-07-14T04,ISNE,ISO New England,OTH,Other,580
+2026-07-14T04,ISNE,ISO New England,PS,Pumped storage,24
+2026-07-14T04,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-14T04,ISNE,ISO New England,SUN,Solar,1
+2026-07-14T04,ISNE,ISO New England,WAT,Hydro,369
+2026-07-14T04,ISNE,ISO New England,WND,Wind,821
+2026-07-14T05,ISNE,ISO New England,BAT,Battery storage,24
+2026-07-14T05,ISNE,ISO New England,NG,Natural Gas,8844
+2026-07-14T05,ISNE,ISO New England,NUC,Nuclear,3590
+2026-07-14T05,ISNE,ISO New England,OIL,Petroleum,4
+2026-07-14T05,ISNE,ISO New England,OTH,Other,584
+2026-07-14T05,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-14T05,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-14T05,ISNE,ISO New England,SUN,Solar,1
+2026-07-14T05,ISNE,ISO New England,WAT,Hydro,350
+2026-07-14T05,ISNE,ISO New England,WND,Wind,798
+2026-07-14T06,ISNE,ISO New England,BAT,Battery storage,26
+2026-07-14T06,ISNE,ISO New England,NG,Natural Gas,8014
+2026-07-14T06,ISNE,ISO New England,NUC,Nuclear,3609
+2026-07-14T06,ISNE,ISO New England,OIL,Petroleum,5
+2026-07-14T06,ISNE,ISO New England,OTH,Other,585
+2026-07-14T06,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-14T06,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-14T06,ISNE,ISO New England,SUN,Solar,1
+2026-07-14T06,ISNE,ISO New England,WAT,Hydro,361
+2026-07-14T06,ISNE,ISO New England,WND,Wind,873
+2026-07-14T07,ISNE,ISO New England,BAT,Battery storage,7
+2026-07-14T07,ISNE,ISO New England,NG,Natural Gas,8022
+2026-07-14T07,ISNE,ISO New England,NUC,Nuclear,3628
+2026-07-14T07,ISNE,ISO New England,OIL,Petroleum,5
+2026-07-14T07,ISNE,ISO New England,OTH,Other,588
+2026-07-14T07,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-14T07,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-14T07,ISNE,ISO New England,SUN,Solar,1
+2026-07-14T07,ISNE,ISO New England,WAT,Hydro,365
+2026-07-14T07,ISNE,ISO New England,WND,Wind,960
+2026-07-14T08,ISNE,ISO New England,BAT,Battery storage,3
+2026-07-14T08,ISNE,ISO New England,NG,Natural Gas,7747
+2026-07-14T08,ISNE,ISO New England,NUC,Nuclear,3628
+2026-07-14T08,ISNE,ISO New England,OIL,Petroleum,5
+2026-07-14T08,ISNE,ISO New England,OTH,Other,594
+2026-07-14T08,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-14T08,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-14T08,ISNE,ISO New England,SUN,Solar,1
+2026-07-14T08,ISNE,ISO New England,WAT,Hydro,367
+2026-07-14T08,ISNE,ISO New England,WND,Wind,972
+2026-07-14T09,ISNE,ISO New England,BAT,Battery storage,15
+2026-07-14T09,ISNE,ISO New England,NG,Natural Gas,7757
+2026-07-14T09,ISNE,ISO New England,NUC,Nuclear,3631
+2026-07-14T09,ISNE,ISO New England,OIL,Petroleum,5
+2026-07-14T09,ISNE,ISO New England,OTH,Other,587
+2026-07-14T09,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-14T09,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-14T09,ISNE,ISO New England,SUN,Solar,1
+2026-07-14T09,ISNE,ISO New England,WAT,Hydro,368
+2026-07-14T09,ISNE,ISO New England,WND,Wind,953
+2026-07-14T10,ISNE,ISO New England,BAT,Battery storage,5
+2026-07-14T10,ISNE,ISO New England,NG,Natural Gas,8055
+2026-07-14T10,ISNE,ISO New England,NUC,Nuclear,3630
+2026-07-14T10,ISNE,ISO New England,OIL,Petroleum,4
+2026-07-14T10,ISNE,ISO New England,OTH,Other,578
+2026-07-14T10,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-14T10,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-14T10,ISNE,ISO New England,SUN,Solar,10
+2026-07-14T10,ISNE,ISO New England,WAT,Hydro,369
+2026-07-14T10,ISNE,ISO New England,WND,Wind,982
+2026-07-14T11,ISNE,ISO New England,BAT,Battery storage,3
+2026-07-14T11,ISNE,ISO New England,NG,Natural Gas,8156
+2026-07-14T11,ISNE,ISO New England,NUC,Nuclear,3628
+2026-07-14T11,ISNE,ISO New England,OIL,Petroleum,4
+2026-07-14T11,ISNE,ISO New England,OTH,Other,565
+2026-07-14T11,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-14T11,ISNE,ISO New England,SNB,Solar with integrated battery storage,0
+2026-07-14T11,ISNE,ISO New England,SUN,Solar,89
+2026-07-14T11,ISNE,ISO New England,WAT,Hydro,374
+2026-07-14T11,ISNE,ISO New England,WND,Wind,989
+2026-07-14T12,ISNE,ISO New England,BAT,Battery storage,3
+2026-07-14T12,ISNE,ISO New England,NG,Natural Gas,8980
+2026-07-14T12,ISNE,ISO New England,NUC,Nuclear,3617
+2026-07-14T12,ISNE,ISO New England,OIL,Petroleum,7
+2026-07-14T12,ISNE,ISO New England,OTH,Other,562
+2026-07-14T12,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-14T12,ISNE,ISO New England,SNB,Solar with integrated battery storage,3
+2026-07-14T12,ISNE,ISO New England,SUN,Solar,197
+2026-07-14T12,ISNE,ISO New England,WAT,Hydro,382
+2026-07-14T12,ISNE,ISO New England,WND,Wind,1003
+2026-07-14T13,ISNE,ISO New England,BAT,Battery storage,15
+2026-07-14T13,ISNE,ISO New England,NG,Natural Gas,8613
+2026-07-14T13,ISNE,ISO New England,NUC,Nuclear,3602
+2026-07-14T13,ISNE,ISO New England,OIL,Petroleum,45
+2026-07-14T13,ISNE,ISO New England,OTH,Other,543
+2026-07-14T13,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-14T13,ISNE,ISO New England,SNB,Solar with integrated battery storage,6
+2026-07-14T13,ISNE,ISO New England,SUN,Solar,391
+2026-07-14T13,ISNE,ISO New England,WAT,Hydro,383
+2026-07-14T13,ISNE,ISO New England,WND,Wind,1067
+2026-07-14T14,ISNE,ISO New England,BAT,Battery storage,4
+2026-07-14T14,ISNE,ISO New England,NG,Natural Gas,8799
+2026-07-14T14,ISNE,ISO New England,NUC,Nuclear,3609
+2026-07-14T14,ISNE,ISO New England,OIL,Petroleum,90
+2026-07-14T14,ISNE,ISO New England,OTH,Other,571
+2026-07-14T14,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-14T14,ISNE,ISO New England,SNB,Solar with integrated battery storage,11
+2026-07-14T14,ISNE,ISO New England,SUN,Solar,539
+2026-07-14T14,ISNE,ISO New England,WAT,Hydro,383
+2026-07-14T14,ISNE,ISO New England,WND,Wind,1032
+2026-07-14T15,ISNE,ISO New England,BAT,Battery storage,8
+2026-07-14T15,ISNE,ISO New England,NG,Natural Gas,9581
+2026-07-14T15,ISNE,ISO New England,NUC,Nuclear,3590
+2026-07-14T15,ISNE,ISO New England,OIL,Petroleum,129
+2026-07-14T15,ISNE,ISO New England,OTH,Other,565
+2026-07-14T15,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-14T15,ISNE,ISO New England,SNB,Solar with integrated battery storage,12
+2026-07-14T15,ISNE,ISO New England,SUN,Solar,656
+2026-07-14T15,ISNE,ISO New England,WAT,Hydro,428
+2026-07-14T15,ISNE,ISO New England,WND,Wind,952
+2026-07-14T16,ISNE,ISO New England,BAT,Battery storage,5
+2026-07-14T16,ISNE,ISO New England,NG,Natural Gas,10007
+2026-07-14T16,ISNE,ISO New England,NUC,Nuclear,3574
+2026-07-14T16,ISNE,ISO New England,OIL,Petroleum,152
+2026-07-14T16,ISNE,ISO New England,OTH,Other,561
+2026-07-14T16,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-14T16,ISNE,ISO New England,SNB,Solar with integrated battery storage,9
+2026-07-14T16,ISNE,ISO New England,SUN,Solar,801
+2026-07-14T16,ISNE,ISO New England,WAT,Hydro,432
+2026-07-14T16,ISNE,ISO New England,WND,Wind,966
+2026-07-14T17,ISNE,ISO New England,BAT,Battery storage,11
+2026-07-14T17,ISNE,ISO New England,NG,Natural Gas,10593
+2026-07-14T17,ISNE,ISO New England,NUC,Nuclear,3562
+2026-07-14T17,ISNE,ISO New England,OIL,Petroleum,167
+2026-07-14T17,ISNE,ISO New England,OTH,Other,557
+2026-07-14T17,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-14T17,ISNE,ISO New England,SNB,Solar with integrated battery storage,4
+2026-07-14T17,ISNE,ISO New England,SUN,Solar,741
+2026-07-14T17,ISNE,ISO New England,WAT,Hydro,425
+2026-07-14T17,ISNE,ISO New England,WND,Wind,1042
+2026-07-14T18,ISNE,ISO New England,BAT,Battery storage,8
+2026-07-14T18,ISNE,ISO New England,NG,Natural Gas,11091
+2026-07-14T18,ISNE,ISO New England,NUC,Nuclear,3536
+2026-07-14T18,ISNE,ISO New England,OIL,Petroleum,178
+2026-07-14T18,ISNE,ISO New England,OTH,Other,559
+2026-07-14T18,ISNE,ISO New England,PS,Pumped storage,0
+2026-07-14T18,ISNE,ISO New England,SNB,Solar with integrated battery storage,3
+2026-07-14T18,ISNE,ISO New England,SUN,Solar,583
+2026-07-14T18,ISNE,ISO New England,WAT,Hydro,431
+2026-07-14T18,ISNE,ISO New England,WND,Wind,1149
+2026-07-14T19,ISNE,ISO New England,BAT,Battery storage,11
+2026-07-14T19,ISNE,ISO New England,NG,Natural Gas,10543
+2026-07-14T19,ISNE,ISO New England,NUC,Nuclear,3556
+2026-07-14T19,ISNE,ISO New England,OIL,Petroleum,160
+2026-07-14T19,ISNE,ISO New England,OTH,Other,561
+2026-07-14T19,ISNE,ISO New England,PS,Pumped storage,27
+2026-07-14T19,ISNE,ISO New England,SNB,Solar with integrated battery storage,6
+2026-07-14T19,ISNE,ISO New England,SUN,Solar,603
+2026-07-14T19,ISNE,ISO New England,WAT,Hydro,438
+2026-07-14T19,ISNE,ISO New England,WND,Wind,1234
+2026-07-14T20,ISNE,ISO New England,BAT,Battery storage,2
+2026-07-14T20,ISNE,ISO New England,NG,Natural Gas,11111
+2026-07-14T20,ISNE,ISO New England,NUC,Nuclear,3548
+2026-07-14T20,ISNE,ISO New England,OIL,Petroleum,154
+2026-07-14T20,ISNE,ISO New England,OTH,Other,567
+2026-07-14T20,ISNE,ISO New England,PS,Pumped storage,230
+2026-07-14T20,ISNE,ISO New England,SNB,Solar with integrated battery storage,10
+2026-07-14T20,ISNE,ISO New England,SUN,Solar,574
+2026-07-14T20,ISNE,ISO New England,WAT,Hydro,449
+2026-07-14T20,ISNE,ISO New England,WND,Wind,1160
+2026-07-14T21,ISNE,ISO New England,BAT,Battery storage,11
+2026-07-14T21,ISNE,ISO New England,NG,Natural Gas,11324
+2026-07-14T21,ISNE,ISO New England,NUC,Nuclear,3564
+2026-07-14T21,ISNE,ISO New England,OIL,Petroleum,153
+2026-07-14T21,ISNE,ISO New England,OTH,Other,564
+2026-07-14T21,ISNE,ISO New England,PS,Pumped storage,1290
+2026-07-14T21,ISNE,ISO New England,SNB,Solar with integrated battery storage,9
+2026-07-14T21,ISNE,ISO New England,SUN,Solar,479
+2026-07-14T21,ISNE,ISO New England,WAT,Hydro,530
+2026-07-14T21,ISNE,ISO New England,WND,Wind,1186
+2026-07-14T22,ISNE,ISO New England,BAT,Battery storage,194
+2026-07-14T22,ISNE,ISO New England,NG,Natural Gas,11911
+2026-07-14T22,ISNE,ISO New England,NUC,Nuclear,3524
+2026-07-14T22,ISNE,ISO New England,OIL,Petroleum,150
+2026-07-14T22,ISNE,ISO New England,OTH,Other,566
+2026-07-14T22,ISNE,ISO New England,PS,Pumped storage,1654
+2026-07-14T22,ISNE,ISO New England,SNB,Solar with integrated battery storage,7
+2026-07-14T22,ISNE,ISO New England,SUN,Solar,322
+2026-07-14T22,ISNE,ISO New England,WAT,Hydro,602
+2026-07-14T22,ISNE,ISO New England,WND,Wind,1266
+2026-07-14T23,ISNE,ISO New England,BAT,Battery storage,205
+2026-07-14T23,ISNE,ISO New England,NG,Natural Gas,12270
+2026-07-14T23,ISNE,ISO New England,NUC,Nuclear,3517
+2026-07-14T23,ISNE,ISO New England,OIL,Petroleum,140
+2026-07-14T23,ISNE,ISO New England,OTH,Other,563
+2026-07-14T23,ISNE,ISO New England,PS,Pumped storage,1927
+2026-07-14T23,ISNE,ISO New England,SNB,Solar with integrated battery storage,9
+2026-07-14T23,ISNE,ISO New England,SUN,Solar,159
+2026-07-14T23,ISNE,ISO New England,WAT,Hydro,645
+2026-07-14T23,ISNE,ISO New England,WND,Wind,1420
+2026-07-15T00,ISNE,ISO New England,BAT,Battery storage,204
+2026-07-15T00,ISNE,ISO New England,NG,Natural Gas,12230
+2026-07-15T00,ISNE,ISO New England,NUC,Nuclear,3505
+2026-07-15T00,ISNE,ISO New England,OIL,Petroleum,140
+2026-07-15T00,ISNE,ISO New England,OTH,Other,562
+2026-07-15T00,ISNE,ISO New England,PS,Pumped storage,1920
+2026-07-15T00,ISNE,ISO New England,SNB,Solar with integrated battery storage,9
+2026-07-15T00,ISNE,ISO New England,SUN,Solar,159
+2026-07-15T00,ISNE,ISO New England,WAT,Hydro,643
+2026-07-15T00,ISNE,ISO New England,WND,Wind,1416
+2026-07-15T01,ISNE,ISO New England,BAT,Battery storage,201
+2026-07-15T01,ISNE,ISO New England,NG,Natural Gas,12049
+2026-07-15T01,ISNE,ISO New England,NUC,Nuclear,3453
+2026-07-15T01,ISNE,ISO New England,OIL,Petroleum,138
+2026-07-15T01,ISNE,ISO New England,OTH,Other,553
+2026-07-15T01,ISNE,ISO New England,PS,Pumped storage,1892
+2026-07-15T01,ISNE,ISO New England,SNB,Solar with integrated battery storage,9
+2026-07-15T01,ISNE,ISO New England,SUN,Solar,156
+2026-07-15T01,ISNE,ISO New England,WAT,Hydro,633
+2026-07-15T01,ISNE,ISO New England,WND,Wind,1395
+2026-07-15T02,ISNE,ISO New England,BAT,Battery storage,66
+2026-07-15T02,ISNE,ISO New England,NG,Natural Gas,12200
+2026-07-15T02,ISNE,ISO New England,NUC,Nuclear,3454
+2026-07-15T02,ISNE,ISO New England,OIL,Petroleum,139
+2026-07-15T02,ISNE,ISO New England,OTH,Other,563
+2026-07-15T02,ISNE,ISO New England,PS,Pumped storage,973
+2026-07-15T02,ISNE,ISO New England,SNB,Solar with integrated battery storage,9
+2026-07-15T02,ISNE,ISO New England,SUN,Solar,31
+2026-07-15T02,ISNE,ISO New England,WAT,Hydro,557
+2026-07-15T02,ISNE,ISO New England,WND,Wind,1417
+2026-07-15T03,ISNE,ISO New England,BAT,Battery storage,20
+2026-07-15T03,ISNE,ISO New England,NG,Natural Gas,11169
+2026-07-15T03,ISNE,ISO New England,NUC,Nuclear,3343
+2026-07-15T03,ISNE,ISO New England,OIL,Petroleum,135
+2026-07-15T03,ISNE,ISO New England,OTH,Other,546
+2026-07-15T03,ISNE,ISO New England,PS,Pumped storage,942
+2026-07-15T03,ISNE,ISO New England,SNB,Solar with integrated battery storage,9
+2026-07-15T03,ISNE,ISO New England,SUN,Solar,1
+2026-07-15T03,ISNE,ISO New England,WAT,Hydro,413
+2026-07-15T03,ISNE,ISO New England,WND,Wind,1412
